@@ -49,7 +49,7 @@ When ever you read a message like the following in the RPT or server.log file, y
 20:33:12 !!!  Type 'BNGP_SnowCamo_Multicam_GhillieSuit' will be ignored. (Type does not exist. (Typo?))
 ```
 
-## General server settings in _**serverDZ.cfg**_ and _**globals.xml**_
+## General server settings in _**serverDZ.cfg**_ and _**globals.xml**_ (see below: LINK)
 
 ### Server configuration file, parameters
 
@@ -252,3 +252,184 @@ If both items should be possible to be attached, not only one of them, so separa
 	</attachments>
 ```
 Use `<damage min="0.0" max="0.1" />` for pristine loot.
+
+### Item conditions
+
+
+|   condition   |  health  |
+|    :------:   | :------: |
+| prestine      | 71 - 100 |
+| worn          | 41 - 70  |
+| damaged       | 21 - 40  |
+| badly damaged | 1 - 20   |
+| ruined        | 0        |
+
+### Environment light
+
+That can be activeted/deactivated (recommended) in the file **serverDZ.cfg**:
+```
+lightingConfig = 1;		// 0 for bright, 1 for dark; 
+
+Yes, use value 222 for dark and 223 for bright in your server config
+```
+
+If using the **cfggameplay.json**, you have to activate/deactivate the lighting in that file:
+
+![image](https://user-images.githubusercontent.com/1233021/209954234-15974398-f721-4da5-a4e0-32679b42aa7d.png)
+
+### Personal light
+
+`disablePersonalLight = 1;	// to get rid of the self-glow`
+
+If using the **cfggameplay.json**, you have to activate/deactivate personal light in that file:
+
+![image](https://user-images.githubusercontent.com/1233021/209954334-f6760d01-9daa-4916-84cf-2221af375bb9.png)
+
+![image](https://user-images.githubusercontent.com/1233021/209954347-a4e0bc53-5416-4226-834e-870eba916b62.png)
+
+### Adjusting view distance and draw distance
+The view or draw distance is configured in the (local) client, and on the server side. Which ever is the least one, „wins“.
+
+#### DayZ server-side
+
+Change values in the file **serverDZ.cfg**:
+```
+defaultVisibility = 2200;
+defaultObjectViewDistance = 2200;
+```
+#### DayZ client side
+Edit the parameters `viewDistance` and  `preferredObjectViewDistance` in the file **windowsusername_settings.DayZProfile** in the folder **documents/DayZ**.
+
+![image](https://user-images.githubusercontent.com/1233021/209954763-6aea5915-26f5-4975-8f5e-3ec85b58e881.png)
+```
+...
+shadowZDistance=250;				==> just testing with 500 instead of 250 (original); looking to rise the value to about 750/800.
+viewDistance=940.953;				==> set it to 2200
+preferredObjectViewDistance=808.56128;		==> set it to 2200
+...
+```
+### messages.xml
+Check on [Youtube](https://youtu.be/6hf7UHbNIi8), and see on [BIstudio Community](https://community.bistudio.com/wiki/DayZ:Server_Messages) for more information.
+
+You will find an example **messages.xml** file in the folder **mpmissions/dayOfflince.enoch/db**.
+
+**Onconnect:**	Displays a message as soon as a player joins.
+
+**Repeat:**	Repeats the message each x minutes
+
+**Countdown:**	Counts down to 0 minutes, till the message will be displayed
+
+		90, 60, 45, 30, 20, 10, 5, 2, 1 minutes
+
+**Shutdown:**	Only in combination with **countdown**; Is countdown not set, so **shutdown will be ignored!**
+
+**Delay:** 
+
+* Delay in miuntes.
+
+* Can be used with **onconnect**.
+
+* If value = 0, the message will be displayed immediately.
+
+**Repeat:** 	Message will be repeated each x minutes.
+
+Messages must not have more than als 160 characters, and must not have more than 3 variables:
+
+* #name (Name des Servers)
+
+* #port (Port des Servers)
+
+* #tmin (Verbleibende Zeit in Minuten von countdown)
+
+**messages.xml:**
+```xml
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<messages>
+
+	<message>
+		<repeat>15</repeat>
+		<text>You're playing on my server (#name). Thank you .)</text>
+	</message>
+
+	<!-- This is example message for automatic server termination -->
+	<message>
+
+		<!-- no delay -->
+		<delay>0</delay>
+
+		<!-- if the value is larger than 0, then flag Repeat is enabled -->
+		<repeat>0</repeat>
+
+		<!-- if the value is larger than 0, then flag Countdown is enabled,
+			 countdown reaches zero in 10 hours --> 
+		<deadline>600</deadline>
+
+		<!-- disable On connect flag -->
+		<onConnect>0</onConnect>
+
+		<!-- enable Shutdown flag -->
+		<shutdown>1</shutdown>
+
+		<!-- message itself with placeholders -->
+		<text>Hello, #name will shutdown in #tmin minutes.</text>
+
+	</message>
+</messages>
+```
+## Player's spawn loadout (initial player equipment)
+The file **init.c** can be used to set the player's spawn loadout.
+Check on [TDcomm's Youtube](https://steamcommunity.com/workshop/filedetails/discussion/1859688689/1631915072540946108/), examples on [GravityWolfNotAmused Github](https://github.com/GravityWolfNotAmused/SpawnLoadout), [Scalespeeder Github](https://github.com/scalespeeder/DayZ-SpawnLoadoutThingy-Common-Items-and-Kits-One) and [Bealze Github](https://github.com/Bealze/Dayz-Sa/blob/master/Dayz-Server/mpmissions/dayzOffline.chernarusplus/init.c).
+
+That is the configuration I am using on my server:
+```c
+...
+	override void StartingEquipSetup(PlayerBase player, bool clothesChosen)
+	{
+		player.RemoveAllItems();
+
+// DC-branded equipment
+		player.GetInventory().CreateInInventory("DC_Starter_BeanieHat");		// Namalsk: DC_Starter_Winter_BeanieHat
+		player.GetInventory().CreateInInventory("DC_Starter_TShirt");			// Namalsk: DC_Starter_Winter_Hoodie
+		player.GetInventory().CreateInInventory("DC_Starter_Jeans");			// Namalsk: DC_Starter_Winter_Jeans
+		player.GetInventory().CreateInInventory("DC_Starter_Sneakers");			// Namalsk: DC_Starter_Winter_Sneakers
+		player.GetInventory().CreateInInventory("DC_ImpCourierBag");
+		player.GetInventory().CreateInInventory("DC_SodaCan_Pilsner");
+
+		player.GetInventory().CreateInInventory("TunaCan_Opened");
+
+		ItemBase knife = player.GetInventory().CreateInInventory("StoneKnife");
+		ItemBase rags = player.GetInventory().CreateInInventory("Rag");
+		ItemBase watch = player.GetInventory().CreateInInventory("tool_watch2");	// Namalsk, only
+		ItemBase pda = player.GetInventory().CreateInInventory("ItemPDA");		// required: @GearPDA
+			pda.GetInventory().CreateAttachment("Battery9V");
+
+// Assign quickslots 0 to 3
+		player.SetQuickBarEntityShortcut(knife, 0, true);
+		player.SetQuickBarEntityShortcut(rags, 1, true);
+		player.SetQuickBarEntityShortcut(watch, 2, true);
+		player.SetQuickBarEntityShortcut(pda, 3, true);
+
+		player.GetStatWater().Set( 900 );
+		player.GetStatEnergy().Set( 1100 );
+	}
+
+...
+
+```
+### globals.xml
+Source: [Discord](https://d.docs.live.net/e78a9aefdc4e9639/Dokumente/DayZ/Day - Documentation COPY/Discord)
+
+TABELLE EINFÜGEN ...
+
+### tag, value, category, usage name
+
+| parameter | example | description |
+| --- | --- | --- |
+| tag | `<tag name="shelves"/>` | Loot location inside a group; 1 value per item (shelves, floor) |
+| usage | `<usage name="Town"/>` | Attached to or cargo of which object type the item should spawn in. (Coast, Farm, etc.) |
+| value | `<value name="Tier3"/>` | The tier-zone, in which the item can spawn in. |
+
+
+TABELLEN EINFÜGEN ...
+
+
