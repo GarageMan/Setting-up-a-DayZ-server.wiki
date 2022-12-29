@@ -15,3 +15,240 @@ In most cases this message is telling that the versions of the specific mod is d
 
 An important note on Livonia/Enoch tier levels: Unlike Chernarus, Livonia/Enoch only has three (3) tier levels (as of v1.19: a fourth one was added, called "Unique"). Therefore, all entries for Tier4 in the types.xml file must either be deleted or, if there is no other tier level in the corresponding configuration, changed to Tier3. (<value name="Tier4" />). Mixed tier tiers (Tier234, etc.) have been introduced for Namalsk. This always causes problems for me, which is why I replaced this mixed tier again (Tier234 => Tier2, Tier3, Tier4).
 
+# DayZ server, basic setup knowledge, workshops - and more
+
+## XML Basics
+
+**Allways** check your xml files after making changes. Allways!!
+
+The webpage [DayZ Server Customizer](https://dayztypes.pro/) , which is very good in my opinion, deals, among other things, with XML in relation to DayZ XML files.
+
+A great Facebook group dedicated to XML on DayZ: [DayZ Free XML Support Group](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbnNwSmEwUkxnOU42YkdNdWw3Z2pyU1QtWnR2Z3xBQ3Jtc0trUkx5LVJoWW5Lbi1RTzc4UjBWZW9HUzA1OGN3RHlJSjhEUTRMS2V2Zi1WeXJYb3dVMzBMNGVrWkp5SkNBRkJieTE2NTJ2Z0h3bFVxWlJxVWNzcnNYQi04ZVRaY0hNemx5cnFwTTJUOEpMOFoxcUR3Yw&q=https%3A%2F%2Fwww.facebook.com%2Fgroups%2F624520434790883)
+
+To validate changed XML files, always use the following page, for example: [Validate XL files](https://www.xmlvalidation.com/) or  https://jsonformatter.org/xml-formatter.
+
+## JSON Basics
+
+To validate changed JSON files, always use the following page, for example: [JSON Formatter & Validator](https://jsonformatter.curiousconcept.com/).
+
+**Remember:** JSON does not provide any comments (like //).
+
+## Error handling
+
+### Type does not exist. (Typo?)
+
+When ever you read a message like the following in the RPT or server.log file, you have to do the following:
+
+1. Check the config.cpp in the pbo for the class name mentioned. Potentially, the name is written incorrect, or it does not exist!
+
+2. Remove the item from the specific types.xml file
+
+3. If the item exists in the config.cpp, and it is written corretly, then you may have to change the order for loading the types.xml files in the cfgeconomycore.xml file.
+
+```
+20:33:12 !!!  Type 'BNGP_SnowCamo_Multicam_GhillieSuit' will be ignored. (Type does not exist. (Typo?))
+```
+
+## General server settings in _**serverDZ.cfg**_ and _**globals.xml**_
+
+### Server configuration file, parameters
+
+This article deals with the configuration file which is used to configure various game server settings:
+[BI Studio, Server Configuration](https://community.bistudio.com/wiki/DayZ)
+
+### Server name
+
+Change the name of your server in the file **serverDZ.cfg**:
+
+`hostname = "nitrado.net Gameserver - Dovecote @ Namalsk (hardcore)“;`
+
+### Admin password
+
+The admin password in the file **serverDZ.cfg** is in clean text!
+
+`passwordAdmin = "mY6a55w0r6;-)";`
+
+### Server mission
+
+In addition to Chernarus and Livonia/Enoch, there are Deer Isle, Namalsk, etc. 
+
+The corresponding folders must exist on the server (default: Chernarus and Livonia/Enoch; others must be downloaded from the Internet).
+
+The setting is made in the file **serverDZ.cfg** (or with Nitrado via the GUI under "Configuration files").
+
+```
+...
+
+class Missions
+{
+	class DayZ	{
+		template="dayzOffline.enoch";
+			// Vanilla mission: dayzOffline.chernarusplus
+			// DLC mission: dayzOffline.enoch
+	};
+};
+
+...
+```
+
+### Server time acceleration
+```
+serverTimeAcceleration = 1;		// Accelerated Time - The numerical value being a multiplier (0.1-64). 
+					// Thus, in case it is set to 24, time would move 24 times faster than normal. 
+					// An entire day would pass in one hour.
+serverNightTimeAcceleration = 1;	// Accelerated Nigh Time - The numerical value being a multiplier (0.1-64) 
+					// and multiplied by serverTimeAcceleration value.
+					// Thus, in case it is set to 4 and serverTimeAcceleration is set to 2, 
+					// nighttime would move 8 times faster than normal.
+					// An entire night would pass in 3 hours.
+```
+
+**Check my article about the calculation of these two parameters.**
+https://github.com/GarageMan/DayZ-Server-Time-Acceleration
+
+If the night should run faster than the daylight time, so increase the parameter `serverNightTimeAcceleration` from 1 up.
+
+As an example, the parameters for a split of 1:1 (2 hours day, 2 hours night - this is almost too low a ratio in winter):
+```
+serverTimeAcceleration = 6;
+serverNightTimeAcceleration = 1;
+```
+
+### Logon/logoff time
+
+The times for login and logoff can be set in the globals.xml file (default: 15 seconds, set to 5 seconds in this example):
+```xml
+...
+<var name="TimeLogin" type="0" value="5"/>
+<var name="TimeLogout" type="0" value="5"/>
+...
+```
+
+### cfggameplay.json
+
+[documentation on BI studio](https://community.bistudio.com/wiki/DayZ:Object_Spawner)
+
+A quick and dirty description on [Youtube/Scalespeeder](https://www.youtube.com/watch?v=A9aftekgpgs&t=256s&ab_channel=ScalespeederGaming).
+
+Using that file make some server configurations much easier. 
+
+The file **cfggameplay.json** can be located in the mission-folder below `mpmissions`
+
+To activate the usage of cfggameplay.json you have to set ``enableCfgGameplayFile = 1`` in **serverDZ.cfg**.
+
+The values ​​for stamina, weather and so on can be defined here. Above all, however, JSON files can be integrated here, via which objects are spawned.
+That is a much better method for object spawning then the init.c method (refer to [my Github](https://github.com/GarageMan/DayZ-adding-custom-object-using-the-init.c-method/wiki/DayZ,-Adding-custom-objects-using-the-init.c-method) for more information).
+
+If using **cfggameplay.json** for object spawning, so my recommentation is to use a separat folder for these object files, like `custom_json`.
+
+![image](https://user-images.githubusercontent.com/1233021/209949612-e04bea1e-0417-4364-a87b-14986834db9c.png)
+
+![image](https://user-images.githubusercontent.com/1233021/209949647-b312e73f-0879-4370-bdbd-e3649aff7ecb.png)
+
+[Link to the Object Spawner](https://community.bistudio.com/wiki/DayZ:Object_Spawner)
+
+![image](https://user-images.githubusercontent.com/1233021/209949724-542c9b76-65ad-4fad-8ff3-e3271ad85320.png)
+
+Example from BI Studio:
+
+```json
+{
+	"Objects": [
+		{
+			"name": "Land_Wall_Gate_FenR",
+			"pos": [
+				8406.501953125,
+				107.73682403564453,
+				12782.3388671875
+			],
+			"ypr": [
+				0.0,
+				0.0,
+				0.0
+			]
+		},
+		{
+			"name": "Land_Wall_Gate_FenR",
+			"pos": [
+				8422.501953125,
+				107.73682403564453,
+				12782.3388671875
+			],
+			"ypr": [
+				0.0,
+				0.0,
+				0.0
+			]
+		}
+	]
+}
+```
+
+I use this for the builder items and objects that I use to design the Trader Zone and the Black Market. These objects could also be built in via **TraderObject.txt**, but this is then a function of the Mod Trader. If this mod is not used, you would have to look for another solution (e.g. **init.c**) anyway. I find this new function via **cfggameplay.json** to be the most convenient – ​​because you can decide which json files you would like to actually integrate and you can also omit one or the other json file for various occasions (also for test purposes).
+
+### Temperatures
+
+You can adopt the temperatures on your server per month (min/max) in the **cfggameplay.json**, to.
+
+```json
+	"WorldsData":
+	{
+		"lightingConfig": 222,
+		"objectSpawnersArr": ["custom_spawn/Medical_Tents.json"],
+		"environmentMinTemps": [-32, -27, -21, -14,  -7,  -4,  -2,   2,  -3,  -7, -15, -25],
+		"environmentMaxTemps": [-12,  -8,  -3,   0,   2,   5,   7,  11,   8,   5,   2,  -8]
+	},
+```
+
+## types.xml
+
+```
+<type name="name_of_item_as_of_the_pbo">
+
+		<nominal>number</nominal>			: How many items of that name will spawn in at any given time (laying around)
+		<lifetime>time_in_sec</lifetime>		: Time to despawn if dropped
+		<restock>time_in_sec</restock>			: Time to respawn an item after it has been picked up from a spawn point
+		<min>number</min>				: Min amount of that item to be on the map in any given time BEFOR respawning starts!
+		<quantmin>negative_number</quantmin>		: no idea 
+		<quantmax>negative_number</quantmax>		: no idea
+		<cost>number</cost>				: priority to spawn in, importance of item to spawn in
+
+		<flags 
+			count_in_cargo="boolean"		: counts items in cargo = exists in a car => will be counted and spawned in if less than min
+			count_in_hoarder="boolean"		: counts items in hoarder = tents?
+			count_in_map="boolean"			: counts items in map = somewhere on the map - allways 1 (true)
+			count_in_player="boolean"		: counts items in player = in player's hands
+			crafted="boolean"			: counts items in crafted = item must have been crafted, does not spawn in, 
+								  nominal/min are allways zero!!!
+			deloot="boolean"			: counts items in deloot = dynamic event loot, like the FAMAS spawning in by dynamic events 
+								  - can be combined with  nominal and min other than 0!
+		</flags>
+
+		<category name="kind_of_the_item" />		: like weapons, food, clothes, etc.
+		<usage name="Area_usage_of_the_item" />		: like Police, Industrial, Farms, Town, etc. - more than one "usage" line is possible!
+		<tag name="A_tag_for_the_item" />		: like floor, shelves, etc.
+		<value name="Tier_level" />			: The tier level - more than one "value" line is possible
+```
+
+## cfgspawnabletypes.xml
+
+```xml
+	<damage min="0.01" max="0.35" />
+...
+	<cargo preset="ammomilitary" />
+	<attachments chance="1.00">				: 100% chance to spawn with one or the other attachments
+		<item name="attachment_01" chance="0.20" />	: 20% chance this item will be the chosen
+		<item name="attachment_01" chance="0.20" />	: 20% chance this item will be the chosen
+	</attachments>
+```
+If both items should be possible to be attached, not only one of them, so separate them:
+
+```
+	<attachments chance="0.20">				: 20% chance one of the items will spawn
+		<item name="attachment_01" chance=1.00" />	: 100% chance this item will be the chosen
+	</attachments>
+	<attachments chance="0.20">				: 20% chance one of the items will spawn
+		<item name="attachment_02" chance="1.00" />	: 100% chance this item will be the chosen
+	</attachments>
+```
+Use `<damage min="0.0" max="0.1" />` for pristine loot.
