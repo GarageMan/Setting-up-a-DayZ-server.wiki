@@ -49,7 +49,7 @@ When ever you read a message like the following in the RPT or server.log file, y
 20:33:12 !!!  Type 'BNGP_SnowCamo_Multicam_GhillieSuit' will be ignored. (Type does not exist. (Typo?))
 ```
 
-## General server settings in _**serverDZ.cfg**_ and _**globals.xml**_ (see below: LINK)
+## General server settings in _**serverDZ.cfg**_ and _**globals.xml**_ ([see below](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/A-guide-to-setup-a-DayZ-server#globalsxml))
 
 ### Server configuration file, parameters
 
@@ -253,17 +253,17 @@ If both items should be possible to be attached, not only one of them, so separa
 ```
 Use `<damage min="0.0" max="0.1" />` for pristine loot.
 
-### Item conditions
+## Item conditions
 
+| condition | health |
+| :---: | :---: |
+| prestine | 71 - 100 |
+| worn | 41 - 70 |
+| damaged | 21 - 40 |
+| badly damaged | 1 - 20 
+| ruined | 0 |
 
-|   condition   |  health  |
-|    :------:   | :------: |
-| prestine      | 71 - 100 |
-| worn          | 41 - 70  |
-| damaged       | 21 - 40  |
-| badly damaged | 1 - 20   |
-| ruined        | 0        |
-
+## Lighting
 ### Environment light
 
 That can be activeted/deactivated (recommended) in the file **serverDZ.cfg**:
@@ -287,17 +287,17 @@ If using the **cfggameplay.json**, you have to activate/deactivate personal ligh
 
 ![image](https://user-images.githubusercontent.com/1233021/209954347-a4e0bc53-5416-4226-834e-870eba916b62.png)
 
-### Adjusting view distance and draw distance
+## Adjusting view distance and draw distance
 The view or draw distance is configured in the (local) client, and on the server side. Which ever is the least one, „wins“.
 
-#### DayZ server-side
+### DayZ server-side
 
 Change values in the file **serverDZ.cfg**:
 ```
 defaultVisibility = 2200;
 defaultObjectViewDistance = 2200;
 ```
-#### DayZ client side
+### DayZ client side
 Edit the parameters `viewDistance` and  `preferredObjectViewDistance` in the file **windowsusername_settings.DayZProfile** in the folder **documents/DayZ**.
 
 ![image](https://user-images.githubusercontent.com/1233021/209954763-6aea5915-26f5-4975-8f5e-3ec85b58e881.png)
@@ -308,7 +308,7 @@ viewDistance=940.953;				==> set it to 2200
 preferredObjectViewDistance=808.56128;		==> set it to 2200
 ...
 ```
-### messages.xml
+## messages.xml
 Check on [Youtube](https://youtu.be/6hf7UHbNIi8), and see on [BIstudio Community](https://community.bistudio.com/wiki/DayZ:Server_Messages) for more information.
 
 You will find an example **messages.xml** file in the folder **mpmissions/dayOfflince.enoch/db**.
@@ -421,7 +421,7 @@ Source: [Discord](https://d.docs.live.net/e78a9aefdc4e9639/Dokumente/DayZ/Day - 
 
 TABELLE EINFÜGEN ...
 
-### tag, value, category, usage name
+## tag, value, category, usage name
 
 | parameter | example | description |
 | --- | --- | --- |
@@ -432,4 +432,4 @@ TABELLE EINFÜGEN ...
 
 TABELLEN EINFÜGEN ...
 
-
+##
