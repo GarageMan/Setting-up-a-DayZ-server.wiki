@@ -186,7 +186,7 @@ Example from BI Studio:
 
 I use this for the builder items and objects that I use to design the Trader Zone and the Black Market. These objects could also be built in via **TraderObject.txt**, but this is then a function of the Mod Trader. If this mod is not used, you would have to look for another solution (e.g. **init.c**) anyway. I find this new function via **cfggameplay.json** to be the most convenient – ​​because you can decide which json files you would like to actually integrate and you can also omit one or the other json file for various occasions (also for test purposes).
 
-### Temperatures
+#### Temperatures
 
 You can adopt the temperatures on your server per month (min/max) in the **cfggameplay.json**, to.
 
