@@ -429,7 +429,174 @@ TABELLE EINFÜGEN ...
 | usage | `<usage name="Town"/>` | Attached to or cargo of which object type the item should spawn in. (Coast, Farm, etc.) |
 | value | `<value name="Tier3"/>` | The tier-zone, in which the item can spawn in. |
 
+### containers
 
-TABELLEN EINFÜGEN ...
+| Namalsk | Chernarus | 
+| --- | --- |
+| Around | loot | 
+| AroundAndOn | lootFactory | 
+| Backpack | lootFloor | 
+| Bags | lootgalery | 
+| BottomFloor | lootGround | 
+| BottomStorage | lootroom | 
+| FireExt | lootShelves | 
+| FirstFloor | lootweapons | 
+| Floor | - | 
+| FloorCivilian | - |
+| FloorCivWeapons | - | 
+| FloorIndustrial | - | 
+| FloorNShelves | - | 
+| FullMilitary | - |  
+| Ground | - |  
+| HeliportLeftovers | - |  
+| Inside | - | 
+| InsideAndOn | - | 
+| InsideMilitary | - | 
+| InsideMix | - | 
+| lootFloor | - | 
+| lootshelves | - |  
+| MilitaryRifles | - | 
+| MixedMilitary | - | 
+| Outside | - | 
+| Platform | - | 
+| Rifles | - |  
+| RiflesPistols | - | 
+| Roof | - | 
+| SecondFloor | - | 
+| SniperPost | - | 
+| Storage | - | 
+| StorageArmory | - | 
+| StorageLab | - |  
+| StorageMed | - |  
+| StorageMil | - | 
+| ThirdFloor | - | 
+| Tools | - |  
+| UnderRoof | - |  
+| UpperFloors | - |  
+| UpperStorage | - | 
+| Weapons | - | 
 
-##
+## Server wipe
+
+1. Stop your server.
+
+2. Navigate to mpmissions → your currently running mission 
+
+3. Delete the folder **/storage_XXXXX** where XXXXX is your server ID (Server ID is found at the end of your server's gamepanel URL)
+
+4. Restart the server
+
+## Increase Zombie spawn
+
+**db/events.xml** If an event is triggerd, then the objects **children** will spawn in.
+
+Conditions are:
+
+`<nominal>` The Spawner tries 50 to activate 50 events.
+
+`<min/max>`: A minimum of 25 and a maximum of 100 events should take place.
+
+`Children min, max` The exent should spawn in between 0 and 80 Zombies of the given type.
+
+`<lifetime>` Time in seconds after the spawn the item will remain on the map, IF it is outside of the `cleanradius`
+
+`<restock>` If set to 0, then CE tries to spawn in mass; if set to a positive value (seconds), then this is the time before **ONE** item will be spawned in again.
+
+`<saferadius>` Necessary distance (in meter) between player and spawn point to trigger the spawn in.
+
+`<distanceradius>` Distance (in meter) between items of simular type. For example, Zombie spawn will not work in towns, if the distance is below 50m!
+
+`<cleanupradius>` Zombie will despawn after `lifetime`, if player left that radius.
+
+
+**db/globals.xml** `ZombieMaxCount` defines the maximum number of zombies on the server.
+
+**env/zombie_teritories.xml** Controlls the number of zombie events, as soon as the disctance to an event coordinate fall bewlo the radius. The number of events is between `dmin` and `dmax`.
+
+## mapgrouppos.xml
+
+In order to spawn loot in buildings that are placed on the map via **cfggameplay.json** or the `DayZ Editor Loader`, the respective building (object) must be entered into the **mapgrouppos.xml** are listed.
+
+**Example:** A barracks should be on the coast of Namalsk
+
+Place and align the barracks according to your desire with the `DayZ Editor`. Export the data as JSON, save it in the folder `custom_JSON` and reference it in **cfggameplay.json**.
+
+Make sure that the alignment in the JSON and XML files is arranged differently:
+
+1. JSON-file: Y P R, plus the `a` - You have to calculate the a-value!
+2. XML-file: R P Y
+
+Scalespeeder offers a small Excel tool on his [Github](https://github.com/scalespeeder/DayZ-DayZ-YPR-To-A-Calculator-For-Mapgrouppos)- or you can export the data directly to the `DayZ Editor` as a **mapgrouppos** file!
+
+![image](https://user-images.githubusercontent.com/1233021/209964492-f72db044-b15f-433e-b6a2-52f7054ec095.png)
+
+![image](https://user-images.githubusercontent.com/1233021/209964503-c6eb780d-f1c6-4a22-a346-c0503052f2e5.png)
+
+![image](https://user-images.githubusercontent.com/1233021/209964515-9abc8bea-3f6b-48f5-b786-09975be0c5a5.png)
+
+![image](https://user-images.githubusercontent.com/1233021/209964533-fb7de9bc-00a9-4ef2-8cf0-88ad9a2cc772.png)
+
+![image](https://user-images.githubusercontent.com/1233021/209964545-d72bf59b-3675-4dd0-9ad9-ad284a42f09b.png)
+
+![image](https://user-images.githubusercontent.com/1233021/209964559-5cf78f45-f4d0-4914-b99d-088c27ba7003.png)
+
+**Copy the JSON-file to your server:**
+
+![image](https://user-images.githubusercontent.com/1233021/209964638-51760ce1-d341-41e6-8999-e54272399ecf.png)
+
+```json
+Namalsk_Barrack_Coast_North.json
+
+{
+    "Objects": [
+        {
+            "name": "Land_Mil_Barracks2",	<== Dieses Objekt sollte Loot spawnen
+            "pos": [
+                8516.037109375,
+                20.774145126342775,
+                11092.6083984375
+            ],
+            "ypr": [
+                44.99996566772461,		<== Y(aw) = Rotation
+                -0.0,				<== P(itch) = front/back
+                -0.0				<== R(ole) = left/right
+            ]
+        },
+        {
+            "name": "bldr_Platform1_Stairs_20",	<== Dieses Objekt soll kein Loot spawnen (möglich wäre es)
+            "pos": [
+                8520.669921875,
+                18.209999084472658,
+                11085.5
+            ],
+            "ypr": [
+                45.0,
+                0.0,
+                0.0
+            ]
+        }
+    ]
+}
+```
+
+**Add the link to the **cfggameplay.json file:**
+```json
+	"WorldsData":
+	{
+		"lightingConfig": 222,
+		"objectSpawnersArr": ["custom_JSON/Namalsk_Barrack_Coast_North.json"]
+	},
+```
+The data of the xml file, which as been exported from the xml file created by the `DayZ Editor` has to be added to the **mapgroupspos.xml** file:
+```xml
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<map>
+	<group name="Land_Mil_Barracks2" pos="8516.037109 20.774145 11092.608398" rpy="-0.000000 -0.000000 44.999966" a="45"/>
+	<group name="bldr_Platform1_Stairs_20" pos="8520.669922 18.209999 11085.500000" rpy="0.000000 0.000000 45.000000" a="45"/>
+...
+</map>
+```
+
+
+
+
