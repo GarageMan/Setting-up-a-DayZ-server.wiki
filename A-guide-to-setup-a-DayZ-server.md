@@ -715,10 +715,10 @@ Auf Chernarus und Livonia/Enoch ist dies ohne weiteres möglich, da alle Vorbere
 	</event>
 
 ...
-
-<!-- StaticChristmasTree (statischer Event) -->
-
+```
 CHECK ON [Discord](https://discord.com/channels/701154567173439550/790677065945972766/790677081716817991)
+```xml
+<!-- StaticChristmasTree (statischer Event) -->
 
 	<event name="StaticChristmasTree">
 		<nominal>13</nominal>
