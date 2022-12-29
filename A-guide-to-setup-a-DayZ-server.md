@@ -607,7 +607,8 @@ He offers a nice tiny tool on his [Dicord](https://discord.com/channels/89044772
 **Important** It is possible to spawn in objects using that JSON-file, which are consistant, but the orientation of the objects cannot be defined!
 
 Example: Gaspump
-```json
+
+```
 {
 	„Areas“:[
 		{
@@ -616,9 +617,10 @@ Example: Gaspump
 			„Data“:{
 				„Pos“:[ 3690.978027, 0, 5995.591797]
 			}
-		},
+		}
 
 ```
+
 Alternativally, the **traderconfig.txt** of [Dr. Jones](https://steamcommunity.com/profiles/76561198067570516) can be used - that offers the posibility to configure the orientation of each object.
 
 An other way it to use the `DayZ Editor` to create a JSON file. Copy/paste that file into the folder `/custome_json`.Install the [DayZ Editor Loader](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/A-guide-to-setup-a-DayZ-server/_edit#_@DayZ_Editor_Loader_1) plus the required **Dabs Framework**.
@@ -633,6 +635,109 @@ I make backups of the following folders at least once a week:
 1. `/mpmissions/Namalsk`
 2. `/config`
 
+## Seasonal events
 
+### Xmass
+Zur Bereitstellung auf dem Server müssen nur zwei Events (ein dynamischer und ein statischer) aktiviert werden. Zusätzlich können die Spawn Events angepasst werden, also die Anzahl der Weihnachtsbäume mit Geschenkpaketen und die Häufigkeit der Santa Claus-Crashes.
+
+Auf Chernarus und Livonia/Enoch ist dies ohne weiteres möglich, da alle Vorbereitungen bereits getroffen wurden:
+
+```xml
+<!-- types.xml -->
+	
+	<type name="ChristmasTree_Green">		<!-- Watch out: This is the GREEN tree, not the normal one, which is brownish -->
+		<nominal>0</nominal>
+		<lifetime>3</lifetime>
+		<restock>0</restock>
+		<min>0</min>
+		<quantmin>-1</quantmin>
+		<quantmax>-1</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+	</type>
+
+...
+
+	<type name="Wreck_SantasSleigh">
+		<nominal>0</nominal>
+		<lifetime>3</lifetime>
+		<restock>0</restock>
+		<min>0</min>
+		<quantmin>-1</quantmin>
+		<quantmax>-1</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+	</type>
+
+...
+
+<!-- (spawning in the giftboxes) -->
+
+	<type name="GiftBox_Large_1">
+		<nominal>15</nominal>
+		<lifetime>7200</lifetime>
+		<restock>0</restock>
+		<min>10</min>
+		<quantmin>-1</quantmin>
+		<quantmax>-1</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="containers"/>
+		<tag name="floor"/>
+		<tag name="shelves"/>
+		<usage name="Town"/>
+		<usage name="Village"/>
+		<usage name="SeasonalEvent"/>
+	</type>
+```
+
+```xml
+<!-- events.xml -->
+<!-- StaticSantaCrash (dynamischer Event) -->
+
+	<event name="StaticSantaCrash">
+		<nominal>8</nominal>
+		<min>8</min>
+		<max>8</max>
+		<lifetime>2100</lifetime>
+		<restock>0</restock>
+		<saferadius>1000</saferadius>
+		<distanceradius>1000</distanceradius>
+		<cleanupradius>1000</cleanupradius>
+		<secondary>InfectedSanta</secondary>
+		<flags deletable="1" init_random="0" remove_damaged="0"/>
+		<position>fixed</position>
+		<limit>child</limit>
+		<active>1</active>							<!-- here, the event will be activated by setting avtive=1 -->
+		<children>
+			<child lootmax="15" lootmin="15" max="2" min="1" type="Wreck_SantasSleigh"/>
+		</children>
+	</event>
+
+...
+
+<!-- StaticChristmasTree (statischer Event) -->
+
+CHECK ON [Discord](https://discord.com/channels/701154567173439550/790677065945972766/790677081716817991)
+
+	<event name="StaticChristmasTree">
+		<nominal>13</nominal>
+		<min>0</min>
+		<max>0</max>
+		<lifetime>86400</lifetime>
+		<restock>0</restock>
+		<saferadius>100</saferadius>
+		<distanceradius>5</distanceradius>
+		<cleanupradius>2500</cleanupradius>
+		<flags deletable="0" init_random="0" remove_damaged="1"/>
+		<position>uniform</position>
+		<limit>child</limit>
+		<active>1</active>							<!-- here, the event will be activated by setting avtive=1 -->
+		<children>
+			<child lootmax="0" lootmin="0" max="13" min="6" type="ChristmasTree_Green"/>
+		</children>
+	</event>
+
+```
 
 
