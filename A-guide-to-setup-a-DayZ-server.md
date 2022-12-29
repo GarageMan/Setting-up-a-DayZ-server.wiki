@@ -14,3 +14,4 @@ If the client reports that a PBO is missing (and the server specifies the mods),
 In most cases this message is telling that the versions of the specific mod is different between server and client. Give the server owner a hint - he/she might not have recognized in time a version update on that workshop/mod.
 
 An important note on Livonia/Enoch tier levels: Unlike Chernarus, Livonia/Enoch only has three (3) tier levels (as of v1.19: a fourth one was added, called "Unique"). Therefore, all entries for Tier4 in the types.xml file must either be deleted or, if there is no other tier level in the corresponding configuration, changed to Tier3. (<value name="Tier4" />). Mixed tier tiers (Tier234, etc.) have been introduced for Namalsk. This always causes problems for me, which is why I replaced this mixed tier again (Tier234 => Tier2, Tier3, Tier4).
+
