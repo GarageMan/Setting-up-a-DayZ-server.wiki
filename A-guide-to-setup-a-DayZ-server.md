@@ -596,6 +596,42 @@ The data of the xml file, which as been exported from the xml file created by th
 ...
 </map>
 ```
+##mapgroupprotp.xml
+Create additional relative loot spawn positions to specific object (like the Resident Evil house) by following [Josie Garfunkle’s tutorial on Youtube](https://youtu.be/N4eAJN_CmBk).
+
+https://replit.com/@DonSibley/DayZLootSpawnCalculator
+
+He offers a nice tiny tool on his [Dicord](https://discord.com/channels/890447724661604383/910278272514920488/910279675367002113), which calculates the relative parameters.
+
+##cfgeffectedareas.json
+**Important** It is possible to spawn in objects using that JSON-file, which are consistant, but the orientation of the objects cannot be defined!
+
+Example: Gaspump
+```json
+{
+	„Areas“:[
+		{
+			„AreaName“:“Green_MNT“,
+			„Type“:“Land_FuelStation_Feed“,
+			„Data“:{
+				„Pos“:[ 3690.978027, 0, 5995.591797]
+			}
+		},
+
+```
+Alternativally, the **traderconfig.txt** of [Dr. Jones](https://steamcommunity.com/profiles/76561198067570516) can be used - that offers the posibility to configure the orientation of each object.
+
+An other way it to use the `DayZ Editor` to create a JSON file. Copy/paste that file into the folder `/custome_json`.Install the [DayZ Editor Loader](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/A-guide-to-setup-a-DayZ-server/_edit#_@DayZ_Editor_Loader_1) plus the required **Dabs Framework**.
+
+Check that [video on Youtube](https://youtu.be/3FVZq4q1LqQ) about how to implement working gas pumps.
+
+## Server backup
+
+My recommendation is to make local backups of all your server configuration files. Nitrado make backup, but these are not based on single files, but on volumes. So, a restore will be possible only for the whole server!
+
+I make backups of the following folders at least once a week:
+1. `/mpmissions/Namalsk`
+2. `/config`
 
 
 
