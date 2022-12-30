@@ -33,7 +33,7 @@ Source: [DonSibiley’s PasteBin](https://pastebin.com/H8B8acd2)
 	<pos x="4250.75" z="7515.21" a="0" />
 ...
 ```
-**cfgspawnabletypes.xml** (the loot to spawn in at that specific event places)
+**cfgspawnabletypes.xml** (the loot to spawn in at these specific event places)
 ```xml
 <type name="Fireplace">
 	<cargo chance="1.00">
