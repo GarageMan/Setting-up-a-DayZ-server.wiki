@@ -6,6 +6,8 @@
 
 [Custom locations](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Custom-locations)
 
+[  Wiki: Resident Evil 4 House](https://github.com/GarageMan/residentEvil4House-mapgroupproto)
+
 [Static events](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Static-events)
 
 [Dynamic events](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Dynamic-events)
