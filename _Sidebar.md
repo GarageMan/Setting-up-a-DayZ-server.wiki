@@ -8,6 +8,8 @@
 
 [Static events](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Static-events)
 
+[Dynamic events](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Dynamic-events)
+
 [Tools](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Tools)
 
 [Sources and further links](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Sources-and-further-links)
