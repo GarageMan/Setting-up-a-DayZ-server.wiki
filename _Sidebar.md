@@ -2,6 +2,6 @@
 
 [Basics about using types.xml and cfgspawnabletypes.xml](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Basics-about-using-types.xml-and-cfgspawnabletypes.xml)
 
-
+[DayZ server, basic setup knowledge and more](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/DayZ-server,-basic-setup-knowledge-and-more)
 
 [Tools](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Tools)
