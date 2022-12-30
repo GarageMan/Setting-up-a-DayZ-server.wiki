@@ -6,6 +6,8 @@
 
 [Custom locations](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Custom-locations)
 
+[Static events](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Static-events)
+
 [Tools](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Tools)
 
 [Sources and further links](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Sources-and-further-links)
