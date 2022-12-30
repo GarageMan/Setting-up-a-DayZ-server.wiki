@@ -31,6 +31,28 @@ When ever you read a message like the following in the RPT or server.log file, y
 ```
 20:33:12 !!!  Type 'BNGP_SnowCamo_Multicam_GhillieSuit' will be ignored. (Type does not exist. (Typo?))
 ```
+### Unknown categoy: 'vehicleparts':
+
+Root cause: Obviously, the category `vehiclesparts` in the files **types.xml** and **mapgroupproto.xml** are written differently, which is, of cause, wrong.
+
+Solution: Exchange each and any `vehicleparts` with `vehiclesparts` in the file **mapgroupproto.xml** (38 pcs as of Jaunary 23, 2022)
+
+### Cars despawn after restart
+
+Root cause: The time to Life in the file **types.xml** is too low. Set the value to 3.888.000, and the car will live (allmost) for ever. ;-)
+
+```xml
+	<type name="OffroadHatchback">
+		<nominal>0</nominal>
+		<lifetime>3</lifetime>			<!-- change that value to 3888000 -->
+		<restock>1800</restock>
+		<min>0</min>
+		<quantmin>-1</quantmin>
+		<quantmax>-1</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+	</type>
+```
 
 ## General server settings in _**serverDZ.cfg**_ and _**globals.xml**_ ([see below](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/A-guide-to-setup-a-DayZ-server#globalsxml))
 
@@ -61,7 +83,6 @@ The setting is made in the file **serverDZ.cfg** (or with Nitrado via the GUI un
 
 ```
 ...
-
 class Missions
 {
 	class DayZ	{
@@ -70,7 +91,6 @@ class Missions
 			// DLC mission: dayzOffline.enoch
 	};
 };
-
 ...
 ```
 
