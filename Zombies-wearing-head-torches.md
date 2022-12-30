@@ -1,5 +1,5 @@
 Unexpected lights during night time makes the game much more interesting!
-i have "enabled" the Zombies to wear (working) white and red looming head torches (25% chance) - it looks amazing from a distance when the Zs are walking randomly through cities :-)
+i have "enabled" the Zombies to wear (working) white and red looming head torches (10% chance) - it looks amazing from a distance when the Zs are walking randomly through cities :-)
 
 **cfgramdompresets.xml**
 
