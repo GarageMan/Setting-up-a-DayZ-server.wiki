@@ -1,5 +1,3 @@
-# Basics about the use of types.xml and cfgspawnabletypes.xml
-
 Adding workshops aka mod to your DayZ server leads to adding items, which are defined in the file **types.xml**, the condition and potential attachments are defined in the file **cfgspawnabletypes.xml**
 
 Follow the rule: Do not change these two files! It is not necessary.
