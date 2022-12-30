@@ -1,5 +1,7 @@
 [A guide to setting up a DayZ server](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/A-guide-to-setup-a-DayZ-server)
 [DayZ server, basic setup knowledge and more](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/DayZ-server,-basic-setup-knowledge-and-more)
 
+[Static Events](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Static-events)
+[Dynamic Events]()
 [Tools](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Tools)
 [Sources and further links](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Sources-and-further-links)
