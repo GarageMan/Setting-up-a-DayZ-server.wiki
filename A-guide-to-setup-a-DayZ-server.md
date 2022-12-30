@@ -419,7 +419,35 @@ That is the configuration I am using on my server:
 ### globals.xml
 Source: [Discord](https://d.docs.live.net/e78a9aefdc4e9639/Dokumente/DayZ/Day - Documentation COPY/Discord)
 
-TABELLE EINFÜGEN ...
+Variable | Type | Default | Description |
+| --- | --- | :---: | --- |
+| AnimalMaxCount | Integer | 200 | Maximal limit of spawned animals (not ambient) across all zones in map |
+| CleanupAvoidance | Integer | 100 | (m) Distance from player required for item deletion |
+| CleanupLifetimeDeadAnimal | Integer | 1200 | (sec) Default lifetime for dead animals |
+| CleanupLifetimeDeadInfected | Integer | 330 | (sec) Default lifetime for dead infected |
+| CleanupLifetimeDeadPlayer | Integer | 3600 | (sec) Default lifetime for dead player |
+| CleanupLifetimeDefault | Integer | 45 | (sec) Default lifetime for entities with no specific economy setup, but damage >= 1.0 (ie. dead) |
+| CleanupLifetimeLimit | Integer | 50 | How many items can be deleted at once during standard cleanup |
+| CleanupLifetimeRuined | Integer | 330 | (sec) Default lifetime for ruined loot |
+| FlagRefreshFrequency | Integer | 432000 | (sec) Items lifetime will be refreshed with this frequency. |
+| FlagRefreshMaxDuration | Integer | 3456000 | (sec) How long the flag will be refreshing items. |
+| IdleModeCountdown | Integer | 60 | (sec) Activate economy idle mode on empty server after given time |
+| IdleModeStartup | Integer | 1 | Enable economy idle mode on server startup |
+| InitialSpawn | Integer | 100 | (%) How much loot will be spawned on server initial start (without storage). |
+| LootProxyPlacement | Integer | 1 | Allow dispatch containers to receive the loot.  |
+| RespawnAttempt | Integer | 2 | How many attempts are performed during single item respawn |
+| RespawnLimit | Integer | 20 | How many items of one type can be spawned at once |
+| RespawnTypes | Integer | 12 | How many different types can be respawned at once |
+| RestartSpawn | Integer | 0 | (%) How much loot should be respawned during restart to nominal |
+| SpawnInitial | Integer | 1200 | How many initial test are allowed for item spawn |
+| TimeHopping | Integer | 60 | (sec) penalty time for server hoppers |
+| TimeLogin | Integer | 15 | (sec) default login time |
+| TimeLogout | Integer | 15 | (sec) default logout time |
+| TimePenalty | Integer | 20 | (sec) penalty time for player that is still in play session |
+| ZombieMaxCount | Integer | 1000 | Maximal limit of spawned zombies across all zones in map |
+| ZoneSpawnDist | Integer | 300 | (m) Distance to invoke infected spawn in nearby zone (dynamic infected) |
+| WorldWetTempUpdate | Integer | 1 | Allow update of wetness and temperature values on all items in the world. |
+| FoodDecay | Integer | 1 | Allow decay on food (requires WorldWetTempUpdate set to 1). |
 
 ## tag, value, category, usage name
 
@@ -429,58 +457,157 @@ TABELLE EINFÜGEN ...
 | usage | `<usage name="Town"/>` | Attached to or cargo of which object type the item should spawn in. (Coast, Farm, etc.) |
 | value | `<value name="Tier3"/>` | The tier-zone, in which the item can spawn in. |
 
+### category name
+
+| Namalsk | Chernarus | Livonia |
+| --- | --- | --- |
+|  |  | bags |
+| books | books |  |
+| clothes | clothes | clothes |
+| containers | containers | containers |
+| explosives | explosives | explosives |
+| food | food | food |
+|  |  | lore |
+|  |  | pistols |
+|  |  | rifles |
+| tools  | tools | tools |
+| vehiclesparts | vehiclesparts | vehiclesparts |
+| weapons | weapons | weapons |
+|  |  | lore |
+|  |  | lantia |
+
+### usage name
+Namalsk is using `tag name` instead of `usage name`
+
+| Chernarus | Livonia | Namalsk |
+| --- | --- | --- |
+| Military | Military |  |
+| Police | Police |  |
+| Medic | Medic |  |
+| Firefighter | Firefighter |  |
+| Industrial | Industrial |  |
+| Farm | Farm |  |
+| Coast | Coast |  |
+| Town | Town |  |
+| Village | Village |  |
+| Hunting | Hunting |  |
+| Office | Office |  |
+| School | School |  |
+| Prison | Prison |  |
+| SeasonalEvent | SeasonalEvent |  |
+| ContaminatedArea | ContaminatedArea |  |
+| Lunapark |  |  |
+|  | Special |  |
+|  | Lunapark |  |
+|  | Underground |  |
+| TownVillage | TownVillage |  |
+| TownVillageOfficeSchool | TownVillageOfficeSchool | 
+
+### tag name
+
+| Chernarus | Livonia | Namalsk |
+| --- | --- | --- |
+| floor | floor | military |
+| shelves | shelves | civilian |
+| ground | ground | hunting |
+|  |  | police |
+|  |  | industrial |
+|  |  | farm |
+|  |  | medical |
+|  |  | firefighter |
+|  |  | fishing |
+|  |  | seaice |
+|  |  | seasonalevent |
+
+### value name
+**Do not use `value name` on Namalsk, but `user name`!**
+
+| Chernarus | Livonia | Namalsk |
+| --- | --- | --- |
+| Tier1 | Tier1 | Tier1 |
+| Tier2 | Tier2 | Tier2 |
+| Tier3 | Tier3 | Tier3 |
+| Tier4 |  | Tier4 |
+|  |  | Tier5 |
+|  |  | Tier6 |
+|  |  | Tier7 |
+| Unique | Unique |  |
+
+### user name
+
+| Chernarus | Livonia | Namalsk |
+| --- | --- | --- |
+|  |  | Tier1 |
+|  |  | Tier2 |
+|  |  | Tier3 |
+|  |  | Tier4 |
+|  |  | Tier5 |
+|  |  | Tier6 |
+|  |  | Tier7 |
+| Tier12 | Tier12 | Tier12 |
+| Tier23 | Tier23 | Tier23 |
+| Tier34 |  | Tier34 |
+|  |  | Tier45 |
+|  |  | Tier56 |
+|  |  | Tier67 |
+| Tier123 | Tier123 | Tier123 |
+| Tier234 |  | Tier234 |
+|  |  | Tier345 |
+|  |  | Tier456 |
+| Tier1234 |  | Tier1243 |
+
 ### containers
 
-| Namalsk | Chernarus | 
-| --- | --- |
-| Around | loot | 
-| AroundAndOn | lootFactory | 
-| Backpack | lootFloor | 
-| Bags | lootgalery | 
-| BottomFloor | lootGround | 
-| BottomStorage | lootroom | 
-| FireExt | lootShelves | 
-| FirstFloor | lootweapons | 
-| Floor | - | 
-| FloorCivilian | - |
-| FloorCivWeapons | - | 
-| FloorIndustrial | - | 
-| FloorNShelves | - | 
-| FullMilitary | - |  
-| Ground | - |  
-| HeliportLeftovers | - |  
-| Inside | - | 
-| InsideAndOn | - | 
-| InsideMilitary | - | 
-| InsideMix | - | 
-| lootFloor | - | 
-| lootshelves | - |  
-| MilitaryRifles | - | 
-| MixedMilitary | - | 
-| Outside | - | 
-| Platform | - | 
-| Rifles | - |  
-| RiflesPistols | - | 
-| Roof | - | 
-| SecondFloor | - | 
-| SniperPost | - | 
-| Storage | - | 
-| StorageArmory | - | 
-| StorageLab | - |  
-| StorageMed | - |  
-| StorageMil | - | 
-| ThirdFloor | - | 
-| Tools | - |  
-| UnderRoof | - |  
-| UpperFloors | - |  
-| UpperStorage | - | 
-| Weapons | - | 
+| Chernarus | Livonia | Namalsk |
+| --- | --- | --- |
+| loot | loot | Around |
+| lootFactory | lootFactory | AroundAndOn |
+| lootFloor | lootFloor | Backpack |
+| lootgalery | lootgalery | Bags |
+| lootGround | lootGround | BottomFloor |
+| lootroom | lootroom | BottomStorage |
+| lootShelves | lootshelves | FireExt |
+| lootweapons | lootweapons | FirstFloor |
+|  | lootTools | Floor |
+|  | lootFood | FloorCivilian |
+|  |  | FloorCivWeapons |
+|  |  | FloorIndustrial |
+|  |  | FloorNShelves |
+|  |  | FullMilitary |
+|  |  | Ground |
+|  |  | HeliportLeftovers |
+|  |  | Inside |
+|  |  | InsideAndOn |
+|  |  | InsideMilitary |
+|  |  | InsideMix  |
+|  |  | lootFloor |
+|  |  | lootshelves |
+|  |  | MilitaryRifles |
+|  |  | MixedMilitary |
+|  |  | Outside |
+|  |  | Platform |
+|  |  | Rifles |
+|  |  | RiflesPistols |
+|  |  | Roof |
+|  |  | SecondFloor |
+|  |  | SniperPost |
+|  |  | Storage |
+|  |  | StorageArmory |
+|  |  | StorageLab |
+|  |  | StorageMed |
+|  |  | StorageMil |
+|  |  | ThirdFloor |
+|  |  | Tools |
+|  |  | UnderRoof |
+|  |  | UpperFloors |
+|  |  | UpperStorage |
+|  |  | Weapons  |
 
 ## Server wipe
 
 1. Stop your server.
 
-2. Navigate to mpmissions → your currently running mission 
+2. Navigate to mpmissions -> your currently running mission 
 
 3. Delete the folder **/storage_XXXXX** where XXXXX is your server ID (Server ID is found at the end of your server's gamepanel URL)
 
