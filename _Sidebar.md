@@ -12,6 +12,10 @@
 
 [Zombies wearing head torches](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Zombies-wearing-head-torches)
 
+[Wiki: Build your own DayZ loading screen slide show](https://github.com/GarageMan/DayZ-Create-loading-screen-slide-show/wiki/Modify-the-Steam-workshop-%E2%80%9CFree_Loading_Slideshow%E2%80%9D-to-create-your-own-slide-show-for-your-server)
+
+[Wiki: Server files for workshop "Nehr's Lada, Namalsk"](https://github.com/GarageMan/Nehr_Lada_Namalsk_Files)
+
 [Tools](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Tools)
 
 [Sources and further links](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Sources-and-further-links)
