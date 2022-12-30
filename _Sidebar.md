@@ -10,6 +10,8 @@
 
 [Dynamic events](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Dynamic-events)
 
+[Zombies wearing head torches](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Zombies-wearing-head-torches)
+
 [Tools](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Tools)
 
 [Sources and further links](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Sources-and-further-links)
