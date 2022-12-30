@@ -1,7 +1,7 @@
 Unexpected lights during night time makes the game much more interesting!
 i have "enabled" the Zombies to wear (working) white and red looming head torches (10% chance) - it looks amazing from a distance when the Zs are walking randomly through cities :-)
 
-**cfgramdompresets.xml**
+Just extend the **cfgramdompresets.xml** by the following snipet:
 
 ```xml
 <!-- Zomby Headtorches added by Garageman -->
@@ -12,9 +12,8 @@ i have "enabled" the Zombies to wear (working) white and red looming head torche
 <!-- Zomby Headtorches end -->
 ```
 
-**cfgspawnabletypes.xml**
-
-Add that line to any Zmb-preset:
+Change the Zombies preset in the file **cfgspawnabletypes.xml**:
+(Add that line to any Zmb-preset you want to be able to wear a head torch by random)
 
 ```xml
 		<attachments preset="Zmb_headtorch" />	<!-- added by Garageman -->
