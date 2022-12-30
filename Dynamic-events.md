@@ -175,3 +175,7 @@ The positions of the dynamic events are definied in the file **cfgeventspawns.xm
 <event name=“StaticContaminatedArea“> 
 ...
 ```
+
+## Namalsk, adding dynamic event "Bonfire"
+
+[Namalsk-Add-dynamic-Bonfire-events](https://github.com/GarageMan/Namalsk-Add-dynamic-Bonfire-events)
