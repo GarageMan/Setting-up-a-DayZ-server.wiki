@@ -41,22 +41,32 @@ READ THE **README_TUTORIAL.txt** in the folder `DayZ-Expansion-Missions-master/`
 
 The at-sign (@) sould impress, that this is the name of a workshop. The folder allways has the same name (in my DayZ environment).
 
-@DayZ-Expansion-Licensed ([2116157322](https://steamcommunity.com/sharedfiles/filedetails/?id=2116157322))
-Key: Expansion.bikey
-No more files to note.
+**@DayZ-Expansion-Licensed ([2116157322](https://steamcommunity.com/sharedfiles/filedetails/?id=2116157322))**
 
-@DayZ-Expansion-Bundle ([2572331007](https://steamcommunity.com/sharedfiles/filedetails/?id=2572331007))
-Key: Expansion.bikey - that has not to be copied again.
-No more files to note.
+ - Key: Expansion.bikey
 
-@DayZ-Expansion-AI ([2792982069](https://steamcommunity.com/sharedfiles/filedetails/?id=2792982069))
-Key: Expansion.bikey - that has not to be copied again.
-No more files to note.
+ - No more files to note.
 
-@CF ([1559212036](https://steamcommunity.com/sharedfiles/filedetails/?id=1559212036))
-Key: Jacob_Mango_V3.bikey
-No more files to note.
+**@DayZ-Expansion-Bundle ([2572331007](https://steamcommunity.com/sharedfiles/filedetails/?id=2572331007))**
 
-@DF ([2545327648](https://steamcommunity.com/sharedfiles/filedetails/?id=2545327648))
-Key: InclementDab.bikey
-No more files to note.
+ - Key: Expansion.bikey - that has not to be copied again.
+
+ - No more files to note.
+
+**@DayZ-Expansion-AI ([2792982069](https://steamcommunity.com/sharedfiles/filedetails/?id=2792982069))**
+
+ - Key: Expansion.bikey - that has not to be copied again.
+
+ - No more files to note.
+
+**@CF ([1559212036](https://steamcommunity.com/sharedfiles/filedetails/?id=1559212036))**
+
+ - Key: Jacob_Mango_V3.bikey
+
+ - No more files to note.
+
+**@DF ([2545327648](https://steamcommunity.com/sharedfiles/filedetails/?id=2545327648))**
+
+ - Key: InclementDab.bikey
+
+ - No more files to note.
