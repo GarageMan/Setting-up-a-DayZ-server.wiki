@@ -2,17 +2,21 @@
 
 Easy to do, just follow the steps below.
 
-## Spawn areas on Banov
-
-![image](https://user-images.githubusercontent.com/1233021/210233020-5921a7a0-1f51-4632-984f-16d9d1e3c9b2.png)
+Read the documentation about Banov, and register for their Discord server.
 
 ## Server preparation
 
-1. Download the mission files from [Github](https://github.com/KubeloLive/Banov) and extract the content to your mission folder:
+1. Download the mission files from [Github](https://github.com/KubeloLive/Banov)
 
+<img width="1000px"
+     src="https://user-images.githubusercontent.com/1233021/210233867-82e0e62f-8159-4f2b-a393-2a8f9e62207c.png" />
 
+2. and extract the content to your mission folder `empty.banov`:
 
-2. Edit the serverDZ.cfg file:
+<img width="500px"
+     src="https://user-images.githubusercontent.com/1233021/210234203-0c100f42-dc94-4338-96dd-1a219ba0d562.png" />
+
+3. Edit the serverDZ.cfg file:
 ```
 class Missions
 {
@@ -23,9 +27,10 @@ class Missions
 };
 ```
 
-2. Use the starting parameter `@Banov;` on your server.
+4. Use the starting parameter `@Banov;` on your server.
 
-![image](https://user-images.githubusercontent.com/1233021/210232902-23c492fa-1ff1-4383-b25e-7999059980ae.png)
+<img width="500px"
+     src="https://user-images.githubusercontent.com/1233021/210232902-23c492fa-1ff1-4383-b25e-7999059980ae.png" />
 
 ## Client and server preparations
 
@@ -33,10 +38,90 @@ class Missions
 
 2. Copy/Paste the workshop to your server
 
+<img width="500px"
+     src="https://user-images.githubusercontent.com/1233021/210233238-d935285b-e0d4-46b3-a7a9-743050a50f33.png" />
+==> Copy / Paste ==>
+<img width="500px"
+     src="https://user-images.githubusercontent.com/1233021/210233307-12039c97-a5a0-4943-82e1-e1d73fc62393.png" />
+
  - Copy the key `BANOV.bikey` to the folder **keys**
 
-![image](https://user-images.githubusercontent.com/1233021/210233238-d935285b-e0d4-46b3-a7a9-743050a50f33.png)
-==>
-![image](https://user-images.githubusercontent.com/1233021/210233307-12039c97-a5a0-4943-82e1-e1d73fc62393.png)
+## Spawn areas on Banov
 
-3.   
+<img width="1000px"
+     src="https://user-images.githubusercontent.com/1233021/210233020-5921a7a0-1f51-4632-984f-16d9d1e3c9b2.png" />
+
+## Add more Zombies (Spawnababuka)
+
+Use the workshop @SpawnerBubaka ([2482312670](https://steamcommunity.com/sharedfiles/filedetails/?id=2482312670)) with the json file posted in the workshop’s comments ([G-Drive](https://drive.google.com/file/d/1TyDGkUA4OS6b8vy0wRV0_2ac9uw0fny_/view?usp=sharing)).
+
+That will add zombie spawns at vey unexpected places on Banov!!! HIGHLY RECOMMENDED BY ME!
+
+## Winter on Banov
+
+Subscribe to the Steam workshops, and copy/paste the content AND keys to your server.
+
+1. @Winter_Banov ([2599190826](https://steamcommunity.com/sharedfiles/filedetails/?id=2599190826)), 
+
+2. @WinterChernarus ([1597140327](https://steamcommunity.com/sharedfiles/filedetails/?id=1597140327)), and 
+
+3. @WinterLivonia ([1984446692](https://steamcommunity.com/sharedfiles/filedetails/?id=1984446692)).
+
+Add the workshop names to the starting parameters for your server:
+
+
+I have added `@ColdChernarus` and `@Namalsk_Survival` (plus the **types_dzn.xml** from **Namalsk (hardcore)** with some light modifications for the use on non-Namalsk servers).
+
+I am using the original Namalsk **init.c** instead of the Banov version, and set the game date to mid of December (fixed):
+
+```
+// init.c
+...
+	if ( month < 12 )
+	{
+		year = 2011;
+		month = 12;
+		day = 21;
+		GetGame().GetWorld().SetDate( year, month, day, hour, minute );
+	}
+
+...
+		if ( m_EventManagerServer )
+		{
+			m_EventManagerServer.OnInitServer( true, 550, 1000, 2 );
+			m_EventManagerServer.RegisterEvent( Aurora, 0.85 );
+			m_EventManagerServer.RegisterEvent( Blizzard, 0.8 );
+			m_EventManagerServer.RegisterEvent( ExtremeCold, 0.6 );
+			m_EventManagerServer.RegisterEvent( Snowfall, 0.8 );
+			m_EventManagerServer.RegisterEvent( HeavyFog, 0.8 );
+		}
+	}
+...
+
+```
+
+I changed the temperatur-settings in **cfggameplay.json**:
+
+```json
+// cfggameplay.json
+
+...
+		"environmentMinTemps": [-10, -14, -9, 4, 9, 14, 18, 17, 12, 3, -12, -16],
+		"environmentMaxTemps": [0, -2, 5, 14, 19, 24, 26, 30, 21, 12, 2, -1]
+...
+
+```
+
+### @ColdChernarus ([2328820510](https://steamcommunity.com/sharedfiles/filedetails/?id=2328820510))
+
+If you're hosting a server with WinterChernarus & NamalskSurvival you need do change the 1s to 0s in the file WinterChernarus.json:
+```json
+// interChernarus.json
+
+{
+    "Force winter months": 0,
+    "Use modded body temperature": 0
+}
+
+```
+Read more in the [workshop’s comments on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2328820510).
