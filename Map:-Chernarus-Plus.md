@@ -2,7 +2,9 @@
 
 # Chernarus Plus w/ DayZ Expansion
 
-## Instructions
+You have to copy the server mission files, and five workshops.
+
+## General snstructions
 
 [Github](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki)
 
@@ -10,7 +12,10 @@
 
 [Youtube Tutorial](https://www.youtube.com/watch?v=xwqJ0nIiYb0&ab_channel=TheWomberchomby)
 
-## Mission files
+## Mission files (server)
+
+These are the files needed to run the Chernarus Plus Expansion on your server.
+Copy the files from the github to a new folder called `expansion.chernarusplus` in the folder `mpmissions`.
 
 [Download Mission Files](https://github.com/ExpansionModTeam/DayZ-Expansion-Missions) 
 
@@ -20,9 +25,11 @@
 <img width="750px"
      src="https://user-images.githubusercontent.com/1233021/210222943-1fecfd59-2e62-47d3-982e-b4d298f4f06a.png" />
 
-## Required workshops
+## Required workshops (server, and the clients)
 
 The following workshops are required to run DayZ Expansion on Chernarus Plus!
+
+The clients will load these workshops when launched via the DayZ Launcher.
 
 READ THE **README_TUTORIAL.txt** in the folder `DayZ-Expansion-Missions-master/` before starting!!!!
 
