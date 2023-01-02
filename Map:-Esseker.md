@@ -2,6 +2,8 @@
 
 That workshop will, unfortunately, no longer developed on. Obviously, the designer's server has been hacked and encrypted.
 
+A copy of the repo has been saved by InclementDab.
+
 1. Download the mission files from InclementDab's [Github](https://github.com/InclementDab/Esseker-Server) to `mpmissions\dayzOffline.esseker`
 2.1 Subscribe and download the workshop **@Esseker** [2462896799](https://steamcommunity.com/sharedfiles/filedetails/?id=2462896799) 
 2.2 Copy the workshopfiles and the key to your server
