@@ -1,8 +1,10 @@
 # Esseker
-Dieser Workshop wird leider nicht weiter entwickelt - offenbar wurden dem Entwickler die Daten durch einen Hacker unzugänglich gemacht.
 
-1. Von Github die mpmissions-files laden, mpmissions\dayzOffline.esseker
-2. Den Workshop **@Esseker** [2462896799](https://steamcommunity.com/sharedfiles/filedetails/?id=2462896799) abonnieren und auf den Server kopieren
-3. Startparameter `@Esseker;` verwenden
-4. Ggf. globals.xml anpassen
-5. Ggf. init.c anpassen
+That workshop will, unfortunately, no longer developed on. Obviously, the designer's server has been hacked and encrypted.
+
+1. Download the mission files from InclementDab's [Github](https://github.com/InclementDab/Esseker-Server) to `mpmissions\dayzOffline.esseker`
+2.1 Subscribe and download the workshop **@Esseker** [2462896799](https://steamcommunity.com/sharedfiles/filedetails/?id=2462896799) 
+2.2 Copy the workshopfiles and the key to your server
+3. Add the starting paramenter `@Esseker;`
+4. Possibly, change/adapt parameters/values in the file **globals.xml**
+5. Possibly, change the file **init.c**
