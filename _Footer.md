@@ -33,6 +33,8 @@
 
 [Workshops (my selection)](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Workshop-(my-selection))
 
+[Winter workshops](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Winter-workshops)
+
 ***
 
 [Static events](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Static-events)
