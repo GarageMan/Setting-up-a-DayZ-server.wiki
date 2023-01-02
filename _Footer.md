@@ -15,6 +15,8 @@ LINK TO OUR DISCORD
 
 [Map: Livonia Enoch](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Map:-Livonia-Enoch)
 
+[Map: Namalsk (hardcore)](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Map:-Namalsk-(hardcore))
+
 [Map: Deer Isle](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Map:-Deer-Isle)
 
 [Map: Esseker](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Map:-Esseker)
