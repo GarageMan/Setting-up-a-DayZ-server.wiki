@@ -1,8 +1,7 @@
 # Vanilla Chernarus Plus
 
 There is nothing to do, except taking care for the correct mission name in the file **serverDZ.cfg** refering to the mission folder:
-
-```
+```cfg
 class Missions
 {
 	class DayZ
@@ -11,13 +10,11 @@ class Missions
 	};
 };
 ```
-
 Take a look at the file **globals.xml** for login and logoff timer (e.g.)
 ```xml
     <var name="TimeLogin" type="0" value="15"/>
     <var name="TimeLogout" type="0" value="15"/>
 ```
-
 You can change values in the file **types.xml** for loot spawn, you can change the event setting in **events.xml**, etc.
 But nothing of that is realy needed to start your Chernarus Plus server. It is all set up!
 
@@ -53,7 +50,6 @@ Copy the files from the github to a new folder called `expansion.chernarusplus` 
 (Your server folders content should look like the screenshots above.)
 
 Edit the file **serverDZ.cfg** and set the correct mission name:
-
 ```
 class Missions
 {
@@ -63,7 +59,6 @@ class Missions
 	};
 };
 ```
-
 ## Required workshops (server, and the clients)
 
 The following workshops are required to run DayZ Expansion on Chernarus Plus!
@@ -131,5 +126,4 @@ The at-sign (@) sould impress, that this is the name of a workshop. The folder a
 (Your server folder content should look like the above screenshot.)
 
 ### Trader files
-
 Download community market files from [Github](https://github.com/ExpansionModTeam/DayZ-Expansion-Missions)
