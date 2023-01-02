@@ -76,7 +76,7 @@ I have added `@ColdChernarus` and `@Namalsk_Survival` (plus the **types_dzn.xml*
 
 I am using the original Namalsk **init.c** instead of the Banov version, and set the game date to mid of December (fixed):
 
-```
+```c
 // init.c
 ...
 	if ( month < 12 )
@@ -86,7 +86,6 @@ I am using the original Namalsk **init.c** instead of the Banov version, and set
 		day = 21;
 		GetGame().GetWorld().SetDate( year, month, day, hour, minute );
 	}
-
 ...
 		if ( m_EventManagerServer )
 		{
@@ -99,19 +98,13 @@ I am using the original Namalsk **init.c** instead of the Banov version, and set
 		}
 	}
 ...
-
 ```
 
 I changed the temperatur-settings in **cfggameplay.json**:
 
 ```json
-// cfggameplay.json
-
-...
 		"environmentMinTemps": [-10, -14, -9, 4, 9, 14, 18, 17, 12, 3, -12, -16],
 		"environmentMaxTemps": [0, -2, 5, 14, 19, 24, 26, 30, 21, 12, 2, -1]
-...
-
 ```
 
 ### @ColdChernarus ([2328820510](https://steamcommunity.com/sharedfiles/filedetails/?id=2328820510))
@@ -124,6 +117,5 @@ If you're hosting a server with WinterChernarus & NamalskSurvival you need do ch
     "Force winter months": 0,
     "Use modded body temperature": 0
 }
-
 ```
 Read more in the [workshop’s comments on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2328820510).
