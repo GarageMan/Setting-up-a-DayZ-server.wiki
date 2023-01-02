@@ -81,6 +81,31 @@ Root cause: The time to Life in the file **types.xml** is too low. Set the value
 		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
 	</type>
 ```
+### Namalsk hardcore, fences, gates, watchtowers, etc. are despawning very soon
+
+That happens because the lifetime settings for these objects in the hardcore version of Namalsk are set to a few seconds only - base building is not in focus of the hardcore version!
+
+Mitigate that by rising the value of the lifetime to something like 3888000 seconds, so the object will last "forever".
+
+```xml
+...	
+	<type name="Fence">
+		<lifetime>3888000</lifetime>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0" /> 
+	</type>
+	<type name="TerritoryFlag">
+		<lifetime>3888000</lifetime>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0" />
+	</type>
+...
+	<type name="Watchtower">
+		<lifetime>3888000</lifetime>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0" /> 
+	</type>
+...
+```
+
+Remember, that you may have to add nails, hammer, etc. to the hardcore's **types.xml** (just copy/paste from the regulare version, or from Chernarus).
 
 ## General server settings in _**serverDZ.cfg**_ and _**globals.xml**_ ([see below](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/A-guide-to-setup-a-DayZ-server#globalsxml))
 
@@ -154,7 +179,6 @@ The times for login and logoff can be set in the globals.xml file (default: 15 s
 <var name="TimeLogout" type="0" value="5"/>
 ...
 ```
-
 ### cfggameplay.json
 
 [documentation on BI studio](https://community.bistudio.com/wiki/DayZ:Object_Spawner)
