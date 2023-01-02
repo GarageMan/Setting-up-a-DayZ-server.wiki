@@ -1,6 +1,11 @@
-Our Dovecote server: https://www.battlemetrics.com/servers/dayz/15709793
+**Our Dovecote server: https://www.battlemetrics.com/servers/dayz/15709793**
 
-Our Discord: https://discord.gg/nEHzuqEa5R
+<div align="left">
+    <a href="https://discord.gg/nEHzuqEa5R">
+        <img width="50" src="https://user-images.githubusercontent.com/1233021/210210923-4701ce51-2aed-4684-aa75-aa4204852170.png" />
+    </a>
+
+</div>
 
 ***
 
