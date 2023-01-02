@@ -115,7 +115,6 @@ Use `<restock>10</restock>` and play with the number, try 11, 12, etc. with five
 ```
 ... plus three more events of the same kind (No_2 to No_4)
 ### cfgeventspawns.xml
-
 Add four coordinates for each air strike in one city (here: lumber mill, Chernarus).
 Four groups of coordinates, so four different restock times.
 ```xml
@@ -177,5 +176,4 @@ The positions of the dynamic events are definied in the file **cfgeventspawns.xm
 ```
 
 ## Namalsk, adding dynamic event "Bonfire"
-
 [Namalsk-Add-dynamic-Bonfire-events](https://github.com/GarageMan/Namalsk-Add-dynamic-Bonfire-events)
