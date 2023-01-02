@@ -1,10 +1,33 @@
 # Vanilla Chernarus Plus
 
+There is nothing to do, except taking care for the correct mission name in the file **serverDZ.cfg** refering to the mission folder:
+
+```
+class Missions
+{
+	class DayZ
+	{
+		template="dayzOffline.chernarusplus";
+	};
+};
+```
+
+Take a look at the file **globals.xml** for login and logoff timer (e.g.)
+```xml
+    <var name="TimeLogin" type="0" value="15"/>
+    <var name="TimeLogout" type="0" value="15"/>
+```
+
+You can change values in the file **types.xml** for loot spawn, you can change the event setting in **events.xml**, etc.
+But nothing of that is realy needed to start your Chernarus Plus server. It is all set up!
+
 # Chernarus Plus w/ DayZ Expansion
 
 You have to copy the server mission files, and five workshops.
 
-## General snstructions
+The trader will be available, the AIs running arround, the player missions ready to accept, etc. Nothing else has to be configured to run the Expansion on DayZ!
+
+## General instructions
 
 [Github](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki)
 
@@ -25,6 +48,20 @@ Copy the files from the github to a new folder called `expansion.chernarusplus` 
 <img width="750px"
      src="https://user-images.githubusercontent.com/1233021/210222943-1fecfd59-2e62-47d3-982e-b4d298f4f06a.png" />
 
+(Your server folder content should look like above screenshot)
+
+Edit the file **serverDZ.cfg** and set the correct mission name:
+
+```
+class Missions
+{
+	class DayZ
+	{
+		template="expansion.chernarusplus";
+	};
+};
+```
+
 ## Required workshops (server, and the clients)
 
 The following workshops are required to run DayZ Expansion on Chernarus Plus!
@@ -33,11 +70,14 @@ The clients will load these workshops when launched via the DayZ Launcher.
 
 READ THE **README_TUTORIAL.txt** in the folder `DayZ-Expansion-Missions-master/` before starting!!!!
 
-0. Subscribe to the five workshops listed below. The content of the workshops will be "installed" on your client in the folder 
-1. Allways copy/paste the key(s) from the workshops's key-folder to the server's key folder.
-2. copy/paste the workshops's name (like: `@CF` followed by a semicolon `;` to the starting parameters in your server configuration page of your hoster:
+1. Subscribe to the five workshops listed below. The content of the workshops will be "installed" on your client in the folder 
+2. Allways copy/paste the key(s) from the workshops's key-folder to the server's key folder.
+3. Copy/paste the workshops's name (like: `@CF` followed by a semicolon `;` to the starting parameters in your server configuration page of your hoster:
 
-![image](https://user-images.githubusercontent.com/1233021/210222757-12e73af9-ce16-4dfc-b6bc-a4cff84ff556.png)
+<img width="1000px"
+     src="https://user-images.githubusercontent.com/1233021/210229671-95628dd2-236c-422d-8cc6-3f81de9de763.png" />
+
+(Your local folder content should look like above screenshot)
 
 The at-sign (@) sould impress, that this is the name of a workshop. The folder allways has the same name (in my DayZ environment).
 
@@ -70,3 +110,8 @@ The at-sign (@) sould impress, that this is the name of a workshop. The folder a
  - Key: InclementDab.bikey
 
  - No more files to note.
+
+<img width="500px"
+     src="https://user-images.githubusercontent.com/1233021/210230590-d8c28a5b-8c02-4951-b417-fc253c68825f.png" />
+
+(Your server folder content should look like above screenshot)
