@@ -13,6 +13,8 @@ LINK TO OUR DISCORD
 
 [Map: Chernarus](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Map:-Chernarus)
 
+[Map: Livonia Enoch](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Map:-Livonia-Enoch)
+
 [Map: Deer Isle](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Map:-Deer-Isle)
 
 [Map: Esseker](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Map:-Esseker)
