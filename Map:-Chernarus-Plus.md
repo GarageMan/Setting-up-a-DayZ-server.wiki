@@ -1,10 +1,8 @@
-# All about installing and setting up Chernarus Plus
+# Vanilla Chernarus Plus
 
-## Vanilla Chernarus Plus
+# Chernarus Plus w/ DayZ Expansion
 
-## Chernarus Plus w/ DayZ Expansion
-
-### Instructions
+## Instructions
 
 [Github](https://github.com/salutesh/DayZ-Expansion-Scripts/wiki)
 
@@ -22,7 +20,7 @@
 <img width="750px"
      src="https://user-images.githubusercontent.com/1233021/210222943-1fecfd59-2e62-47d3-982e-b4d298f4f06a.png" />
 
-### Required workshops
+## Required workshops
 
 The following workshops are required to run DayZ Expansion on Chernarus Plus!
 
