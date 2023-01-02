@@ -295,8 +295,8 @@ Just add the path and filename in the `objectSpawnersArr`:
 		"lightingConfig": 222,
 		"objectSpawnersArr": ["custom_spawn/Medical_Tents.json"],
 ```
-### mapgroupsspos.xml
-To allow items to spawn in at the new locations/inside the new objects, the coordinates have to be added to the **mapgroupsspos.xml**.
+### mapgrouppos.xml
+To allow items to spawn in at the new locations/inside the new objects, the coordinates have to be added to the **mapgrouppos.xml**.
 This data can be generated with the `DayZ Editor` by using the export function "to MapGroupPos (*.xml)".
 ```xml
 ...
@@ -404,20 +404,26 @@ Remember, that Namalsk uses different category names than Chernarus or Livonia.
 ...
 ```
 ## Camping Site
-1. Load the workshop `@BuilderItems` to your server. The camping site uses some of the elements provided by that workshop.
+1. Subscribe and load the workshop `@BuilderItems` to your server. The camping site uses some of the elements provided by that workshop.
 
 2. Ensure the file **cfggameplay.json** exists in the mpmission folder.
 
-3. Ensure the variable `enableCfgGameplayFile = 1;` is within your **serverDZ.cfg** file.
+3. Ensure the variable `enableCfgGameplayFile = 1;` is part of your **serverDZ.cfg** file.
 
 4. One new file, and three file extensions are necessary for the custom site:
 
-4.1. The json-file defining the objects and their locations.
-4.2. The init.c must be extended to load that `json`-file.
+4.1. Create the `json`-file defining the objects and their locations.
+
+4.2. The **cfggameplay.json**-file must be extended to load that object-file.
+
 4.3. The relative spawn points for loot to spawn in has to be added to the **mapgroupsspos.xml**
+
 4.4. If wanted: Zombie spawn point(s) to be added in the file **zombies_territories.xml**
+
 ### 4.1. Camping_Site2.json - The json-file
+
 4.1.1 Call that file **Camping_Site2.json**
+
 4.1.2 Store it in the folder `custom_locations`:
 ```json
 {
@@ -1027,8 +1033,14 @@ Remember, that Namalsk uses different category names than Chernarus or Livonia.
 	]
 }
 ```
-### mapgrouppos.xml snipet
-Add the following lines to your **mapgrouppos.xml**-file:
+
+### 4.2. cfggameplay.json - launch the json-file
+Add the location and filename of the object file (`json`) to the **cfggameplay.xml**:
+```xml
+		"objectSpawnersArr": ["custom_locations/Camping_Site2.json"],
+```
+### 4.3. mapgroupsspos.xml - loot to spawn in
+Add the following snipet to your **mapgrouppos.xml**-file:
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <map>
@@ -1076,7 +1088,79 @@ Add the following lines to your **mapgrouppos.xml**-file:
 	<group name="land_camp_house_winter" pos="5764.160156 37.900002 10220.099609" rpy="0.000000 0.000000 -48.202595" a="138.203"/>
 </map>
 ```
-### zombie_territories.xml - Add spawn location for Zombies`
+### 4.4. zombies_territories.xml - The new spawnlocation(s) for Zombies
+Add the following `xml`-snipet/line to your zombies_territories.xml file located in the folder `mpmissions/hardcore.namalsk/env`:
 ```xml
 		<zone name="InfectedCivil" smin="4" smax="8" dmin="4" dmax="6" x="5774.14" z="10221.3" r="100"/>
+```
+## Medical items in school, city of Vorkuta
+Since there are only a few medical facilities on Namalsk, I think spawning medical elements in the school would be a nice idea. I would prefer it if this were only possible in the school's chemistry room - but, currently, I don't have the knowledge about that. If necessary, this can be implemented using a container; compare the following code snipet:
+```xml
+...
+<!-- mapgroupproto.xml Chernarus -->
+	<group name="Land_City_School" lootmax="40">
+		<container name="Storage" lootmax="35">
+			<category name="tools" />
+			<category name="food" />
+			<category name="containers" />
+			<category name="clothes" />
+			<category name="bags" />
+			<tag name="civilian" />
+...
+    <group name="Land_Medical_Tent_Big" 
+...
+    <group name="Land_Medical_Tent_Shower"
+...
+```
+### container for object 'school'
+The coordinates of the one and only school (city of Vorkuta) on Namalsk are configured in **mapgrouppos.xml**. The reference name is `Land_City_School`.
+```xml
+...
+	<group name="Land_City_School" pos="6816.391113 20.800653 11227.292969" rpy="-0.033754 -0.065874 117.130318" a="-27.130329" />
+...
+```
+The file **mapgroupproto.xml** are defined two containers (Namalsk; on Chernarus three containers are defined):
+```xml
+...
+	<group name="Land_City_School" lootmax="40">
+		<container name="Storage" lootmax="35">
+			<category name="tools" />
+			<category name="food" />
+			<category name="containers" />
+			<category name="clothes" />
+			<category name="bags" />
+			<tag name="civilian" />
+...
+		<container name="Weapons" lootmax="5">
+			<category name="rifles" />
+			<category name="pistols" />
+			<category name="weapons" />
+			<tag name="civilian" />
+...
+```
+In each container the relative spawn points are defined.
+So, it should be possible to create an own container only for the chemical room of the school to spawn in items.
+This container should look like:
+```xml
+		<container name="Storage" lootmax="35">
+			<category name="tools" />
+			<category name="containers" />
+			<category name="clothes" />
+			<category name="bags" />
+			<tag name="medical" />
+
+
+		<usage name="Medic" />
+		<container name="lootFloor" lootmax="15">
+			<category name="tools" />
+			<category name="clothes" />
+			<tag name=“medical“ />
+...
+```
+For medical items the following values are used in the file **types.xml**:
+```xml
+		<usage />
+		<value />
+		<category name="tools" />
+		<tag name="medical" />
 ```
