@@ -2,7 +2,9 @@
 
 Easy to do, just follow the steps below.
 
-Read the documentation about Banov, and register for their Discord server.
+Read the documentation about Banov on [Github](https://github.com/KubeloLive/Banov), and register for their [Discord](https://discord.gg/dayz-banov-638061185106837504) server.
+
+Check out Scalespeeder's video on [Youtube](https://youtu.be/nDo7fBfiQ-g).
 
 ## Server preparation
 
