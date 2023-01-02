@@ -23,6 +23,8 @@ LINK TO OUR DISCORD
 
 [Map: Esseker](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Map:-Esseker)
 
+[Workshops (my selection)](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Workshop-(my-selection))
+
 [Static events](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Static-events)
 
 [Dynamic events](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Dynamic-events)
