@@ -15,7 +15,7 @@
 
 [DayZ server, basic setup knowledge and more](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/DayZ-server,-basic-setup-knowledge-and-more)
 
-[Map: Chernarus](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Map:-Chernarus)
+[Map: Chernarus Plus](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Map:-Chernarus-Plus)
 
 [Map: Livonia Enoch](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Map:-Livonia-Enoch)
 
