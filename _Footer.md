@@ -15,6 +15,8 @@
 
 [DayZ server, basic setup knowledge and more](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/DayZ-server,-basic-setup-knowledge-and-more)
 
+***
+
 [Map: Chernarus Plus](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Map:-Chernarus-Plus)
 
 [Map: Livonia Enoch](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Map:-Livonia-Enoch)
@@ -27,13 +29,19 @@
 
 [Map: Esseker](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Map:-Esseker)
 
+***
+
 [Workshops (my selection)](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Workshop-(my-selection))
+
+***
 
 [Static events](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Static-events)
 
 [Dynamic events](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Dynamic-events)
 
 [Zombies wearing head torches](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Zombies-wearing-head-torches)
+
+***
 
 [Wiki: Build your own DayZ loading screen](https://github.com/GarageMan/dayz_create_loading_screen)
 
@@ -44,6 +52,8 @@
 [...Wiki: Resident Evil 4 House](https://github.com/GarageMan/residentEvil4House-mapgroupproto)
 
 [Wiki: Server files for workshop "Nehr's Lada, Namalsk"](https://github.com/GarageMan/Nehr_Lada_Namalsk_Files)
+
+***
 
 [Tools](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Tools)
 
