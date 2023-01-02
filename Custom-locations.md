@@ -9,7 +9,6 @@ In order for these a) to appear/spawn in, and b) for loot to spawn in, various c
 ### Medical_Tents.json
 
 The following file has been created using the `DayZ Editor` by exporting the data to Object Spawner (*.json):
-
 ```json
 {
 	"Objects": [
@@ -301,7 +300,6 @@ Just add the path and filename in the `objectSpawnersArr`:
 	{
 		"lightingConfig": 222,
 		"objectSpawnersArr": ["custom_spawn/Medical_Tents.json"],
-
 ```
 
 ### mapgroupsspos.xml
@@ -441,7 +439,6 @@ Since there are only a few medical facilities on Namalsk, I think spawning medic
 ...
     <group name="Land_Medical_Tent_Shower"
 ...
-
 ```
 
 ### container for object 'school'
@@ -497,4 +494,3 @@ For medical items the following values are used in the file **types.xml**:
 		<category name="tools" />
 		<tag name="medical" />
 ```
-
