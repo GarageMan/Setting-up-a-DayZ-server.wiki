@@ -420,11 +420,11 @@ Remember, that Namalsk uses different category names than Chernarus or Livonia.
 
 4.4. If wanted: Zombie spawn point(s) to be added in the file **zombies_territories.xml**
 
-### 4.1. Camping_Site2.json - The json-file
+### Camping_Site2.json - The json-file
 
-4.1.1 Call that file **Camping_Site2.json**
+1. Call that file **Camping_Site2.json**
 
-4.1.2 Store it in the folder `custom_locations`:
+2. Store it in the folder `custom_locations`:
 ```json
 {
 	"Objects": [
@@ -1034,12 +1034,12 @@ Remember, that Namalsk uses different category names than Chernarus or Livonia.
 }
 ```
 
-### 4.2. cfggameplay.json - launch the json-file
+### cfggameplay.json - launch the json-file
 Add the location and filename of the object file (`json`) to the **cfggameplay.xml**:
 ```xml
 		"objectSpawnersArr": ["custom_locations/Camping_Site2.json"],
 ```
-### 4.3. mapgroupsspos.xml - loot to spawn in
+### mapgroupsspos.xml - loot to spawn in
 Add the following snipet to your **mapgrouppos.xml**-file:
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
@@ -1088,7 +1088,7 @@ Add the following snipet to your **mapgrouppos.xml**-file:
 	<group name="land_camp_house_winter" pos="5764.160156 37.900002 10220.099609" rpy="0.000000 0.000000 -48.202595" a="138.203"/>
 </map>
 ```
-### 4.4. zombies_territories.xml - The new spawnlocation(s) for Zombies
+### zombies_territories.xml - The new spawnlocation(s) for Zombies
 Add the following `xml`-snipet/line to your zombies_territories.xml file located in the folder `mpmissions/hardcore.namalsk/env`:
 ```xml
 		<zone name="InfectedCivil" smin="4" smax="8" dmin="4" dmax="6" x="5774.14" z="10221.3" r="100"/>
