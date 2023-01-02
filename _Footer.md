@@ -1,6 +1,6 @@
 Our Dovecote server: https://www.battlemetrics.com/servers/dayz/15709793
 
-Our Discord: [1055512898786574346](https://discord.gg/7KnjmyQ2)](https://discord.gg/nEHzuqEa5R)
+Our Discord: https://discord.gg/nEHzuqEa5R
 
 ***
 
