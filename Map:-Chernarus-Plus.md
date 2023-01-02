@@ -71,13 +71,25 @@ The clients will load these workshops when launched via the DayZ Launcher.
 READ THE **README_TUTORIAL.txt** in the folder `DayZ-Expansion-Missions-master/` before starting!!!!
 
 1. Subscribe to the five workshops listed below. The content of the workshops will be "installed" on your client in the folder 
-2. Allways copy/paste the key(s) from the workshops's key-folder to the server's key folder.
-3. Copy/paste the workshops's name (like: `@CF` followed by a semicolon `;` to the starting parameters in your server configuration page of your hoster:
 
 <img width="1000px"
      src="https://user-images.githubusercontent.com/1233021/210229671-95628dd2-236c-422d-8cc6-3f81de9de763.png" />
 
 (Your local folder content should look like the above screenshot.)
+
+2. Allways copy/paste the key(s) from the workshops's key-folder to the server's key folder.
+
+<img width="1000px"
+     src="https://user-images.githubusercontent.com/1233021/210231967-f3e138d3-04ad-49c9-bf51-d756c453d5fa.png" />
+
+(Your key folder content should look like the above screenshot.)
+
+3. Copy/paste the workshops's name (like: `@CF` followed by a semicolon `;` to the starting parameters in your server configuration page of your hoster:
+
+`@CF;@DF;@DayZ-Expansion-Bundle;@DayZ-Expansion-Licensed;@DayZ-Expansion-AI;`
+
+<img width="1000px"
+     src="https://user-images.githubusercontent.com/1233021/210231420-2f9a97ab-a74b-41c1-bf85-de997f195fc7.png" />
 
 The at-sign (@) sould impress, that this is the name of a workshop. The folder allways has the same name (in my DayZ environment).
 
