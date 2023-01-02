@@ -1,13 +1,9 @@
 # Custom locations on Namalsk
-
 ## Medical Tents, city of Vorkuta
-
 There are no medical facilities on Namalsk, except the one hospital on Tara isle. So, I set up some medical tents and showers in the city of Vorkuta, and in both military camps.
 
 In order for these a) to appear/spawn in, and b) for loot to spawn in, various configurations must be made.
-
 ### Medical_Tents.json
-
 The following file has been created using the `DayZ Editor` by exporting the data to Object Spawner (*.json):
 ```json
 {
@@ -289,9 +285,7 @@ The following file has been created using the `DayZ Editor` by exporting the dat
 	]
 }
 ```
-
 ### cfggameplay.json
-
 The file **Medical_Tents.json** will be used in the **cfggameplay.json** file. That allows spawning objects.
 Just add the path and filename in the `objectSpawnersArr`:
 
@@ -301,12 +295,9 @@ Just add the path and filename in the `objectSpawnersArr`:
 		"lightingConfig": 222,
 		"objectSpawnersArr": ["custom_spawn/Medical_Tents.json"],
 ```
-
 ### mapgroupsspos.xml
-
 To allow items to spawn in at the new locations/inside the new objects, the coordinates have to be added to the **mapgroupsspos.xml**.
 This data can be generated with the `DayZ Editor` by using the export function "to MapGroupPos (*.xml)".
-
 ```xml
 ...
 	<group name="Land_Medical_Tent_Big" pos="7315.069824 45.470001 10558.000000" rpy="0.400000 0.400000 -88.499992" a="178.5"/>
@@ -321,12 +312,10 @@ This data can be generated with the `DayZ Editor` by using the export function "
 	<group name="Land_Medical_Tent_Shower" pos="6763.819824 16.650000 11283.700195" rpy="0.233010 -0.131744 26.999893" a="63.0001"/>
 ...
 ```
-
 ### mapgroupproto.xml
-
 The last action to take is adding the relative spawnpoints for each new object. These are the point for loot to spawn in.
 If the used objects are currently not part of the map (like Namalsk), you simply have to copy/paste the data from the Chernarus or Livonia file.
-Remember, that Namalsk uses different category names than Chernarus&Livonia do.
+Remember, that Namalsk uses different category names than Chernarus or Livonia.
 ```xml
 	<group name="Land_Medical_Tent_Shower" lootmax="4">			<!-- lootmax controls the number of items -->
 		<usage name="Medic" />
@@ -414,83 +403,680 @@ Remember, that Namalsk uses different category names than Chernarus&Livonia do.
 	</group>
 ...
 ```
-
 ## Camping Site
+1. Load the workshop `@BuilderItems` to your server. The camping site uses some of the elements provided by that workshop.
 
-TO BE ADDED
+2. Ensure the file **cfggameplay.json** exists in the mpmission folder.
 
-## Medical items in school, city of Vorkuta
+3. Ensure the variable `enableCfgGameplayFile = 1;` is within your **serverDZ.cfg** file.
 
-Since there are only a few medical facilities on Namalsk, I think spawning medical elements in the school would be a nice idea. I would prefer it if this were only possible in the school's chemistry room - but, currently, I don't have the knowledge about that. If necessary, this can be implemented using a container; compare the following code snipet:
-```xml
-...
-<!-- mapgroupproto.xml Chernarus -->
+4. One new file, and three file extensions are necessary for the custom site:
 
-	<group name="Land_City_School" lootmax="40">
-		<container name="Storage" lootmax="35">
-			<category name="tools" />
-			<category name="food" />
-			<category name="containers" />
-			<category name="clothes" />
-			<category name="bags" />
-			<tag name="civilian" />
-...
-    <group name="Land_Medical_Tent_Big" 
-...
-    <group name="Land_Medical_Tent_Shower"
-...
+4.1. The json-file defining the objects and their locations.
+4.2. The init.c must be extended to load that `json`-file.
+4.3. The relative spawn points for loot to spawn in has to be added to the **mapgroupsspos.xml**
+4.4. If wanted: Zombie spawn point(s) to be added in the file **zombies_territories.xml**
+### 4.1. Camping_Site2.json - The json-file
+4.1.1 Call that file **Camping_Site2.json**
+4.1.2 Store it in the folder `custom_locations`:
+```json
+{
+	"Objects": [
+		{
+			"name": "StaticObj_Wall_Tin6_2_4",
+			"pos": [
+				5783.5078125,
+				35.66862106323242,
+				10223.5908203125
+			],
+			"ypr": [
+				-126.00006103515625,
+				0.0,
+				-0.0
+			],
+			"scale": 1.0
+		},
+		{
+			"name": "StaticObj_Wall_Tin6_1_4",
+			"pos": [
+				5785.8994140625,
+				35.42119216918945,
+				10220.435546875
+			],
+			"ypr": [
+				-126.00006103515625,
+				0.0,
+				-0.0
+			],
+			"scale": 1.0
+		},
+		{
+			"name": "bldr_wall_fen1_5",
+			"pos": [
+				5788.546875,
+				35.189632415771487,
+				10216.794921875
+			],
+			"ypr": [
+				54.379703521728519,
+				0.0,
+				0.0
+			],
+			"scale": 0.9999999403953552
+		},
+		{
+			"name": "bldr_wall_fen1_5",
+			"pos": [
+				5787.96533203125,
+				35.15116500854492,
+				10213.375
+			],
+			"ypr": [
+				144.80628967285157,
+				0.0,
+				0.0
+			],
+			"scale": 1.0
+		},
+		{
+			"name": "bldr_wall_fen1_5",
+			"pos": [
+				5783.99951171875,
+				35.182682037353519,
+				10210.5693359375
+			],
+			"ypr": [
+				144.80628967285157,
+				0.0,
+				0.0
+			],
+			"scale": 1.0
+		},
+		{
+			"name": "bldr_wall_fen1_5",
+			"pos": [
+				5779.9609375,
+				36.106197357177737,
+				10207.640625
+			],
+			"ypr": [
+				-36.395233154296878,
+				0.0,
+				0.0
+			],
+			"scale": 0.9999964237213135
+		},
+		{
+			"name": "bldr_wall_fen1_5",
+			"pos": [
+				5775.97021484375,
+				36.099998474121097,
+				10204.7001953125
+			],
+			"ypr": [
+				-35.53189468383789,
+				0.0,
+				0.0
+			],
+			"scale": 1.0
+		},
+		{
+			"name": "bldr_wall_fen1_5",
+			"pos": [
+				5771.85986328125,
+				36.189998626708987,
+				10201.7001953125
+			],
+			"ypr": [
+				-34.077293395996097,
+				0.0,
+				0.0
+			],
+			"scale": 1.0
+		},
+		{
+			"name": "bldr_wall_fen1_5",
+			"pos": [
+				5768.08984375,
+				36.33829879760742,
+				10202.099609375
+			],
+			"ypr": [
+				46.841400146484378,
+				0.0,
+				0.0
+			],
+			"scale": 1.0
+		},
+		{
+			"name": "bldr_wall_vilvar2_4_2",
+			"pos": [
+				5778.65087890625,
+				35.17509841918945,
+				10230.029296875
+			],
+			"ypr": [
+				-126.02698516845703,
+				0.0,
+				0.0
+			],
+			"scale": 1.0
+		},
+		{
+			"name": "bldr_Wall_Tin6_2_4",
+			"pos": [
+				5776.35009765625,
+				35.5673942565918,
+				10233.3154296875
+			],
+			"ypr": [
+				-125.51763153076172,
+				-0.0,
+				-0.0
+			],
+			"scale": 0.9999984502792358
+		},
+		{
+			"name": "bldr_wall_tin_4_2",
+			"pos": [
+				5762.3291015625,
+				35.1409797668457,
+				10231.1865234375
+			],
+			"ypr": [
+				130.01930236816407,
+				0.0,
+				0.0
+			],
+			"scale": 0.9999988675117493
+		},
+		{
+			"name": "bldr_wall_tin_4_2",
+			"pos": [
+				5764.8544921875,
+				35.15266799926758,
+				10234.1923828125
+			],
+			"ypr": [
+				130.01930236816407,
+				0.0,
+				0.0
+			],
+			"scale": 0.9999988079071045
+		},
+		{
+			"name": "bldr_wall_tin_4_2",
+			"pos": [
+				5767.4091796875,
+				35.143741607666019,
+				10237.25
+			],
+			"ypr": [
+				130.01930236816407,
+				0.0,
+				0.0
+			],
+			"scale": 0.9999988079071045
+		},
+		{
+			"name": "bldr_wall_tin_4_2",
+			"pos": [
+				5759.72412109375,
+				35.14467239379883,
+				10228.15625
+			],
+			"ypr": [
+				130.01930236816407,
+				0.0,
+				0.0
+			],
+			"scale": 0.9999988079071045
+		},
+		{
+			"name": "StaticObj_Wall_Tin6_1_4",
+			"pos": [
+				5773.92431640625,
+				35.48499298095703,
+				10236.5654296875
+			],
+			"ypr": [
+				-126.40503692626953,
+				0.0,
+				-0.0
+			],
+			"scale": 0.9999967217445374
+		},
+		{
+			"name": "bldr_wall_vilvar2_4_2",
+			"pos": [
+				5770.6962890625,
+				35.1253662109375,
+				10238.44921875
+			],
+			"ypr": [
+				-172.9547576904297,
+				0.0,
+				0.0
+			],
+			"scale": 0.9999988079071045
+		},
+		{
+			"name": "bldr_Wall_Tin6_2_4",
+			"pos": [
+				5757.0400390625,
+				35.61360168457031,
+				10225.2001953125
+			],
+			"ypr": [
+				136.5229949951172,
+				0.0,
+				0.0
+			],
+			"scale": 1.0
+		},
+		{
+			"name": "bldr_wall_fen1_5",
+			"pos": [
+				5764.87158203125,
+				36.3234748840332,
+				10205.8955078125
+			],
+			"ypr": [
+				53.27960205078125,
+				0.0,
+				0.0
+			],
+			"scale": 0.9999947547912598
+		},
+		{
+			"name": "bldr_wall_fen1_5",
+			"pos": [
+				5757.2998046875,
+				35.040000915527347,
+				10216.099609375
+			],
+			"ypr": [
+				49.045501708984378,
+				0.0,
+				0.0
+			],
+			"scale": 0.9999999403953552
+		},
+		{
+			"name": "bldr_wall_tin_4_2",
+			"pos": [
+				5754.1923828125,
+				35.16634750366211,
+				10219.333984375
+			],
+			"ypr": [
+				44.178680419921878,
+				0.0,
+				0.0
+			],
+			"scale": 0.9999969005584717
+		},
+		{
+			"name": "bldr_wall_tin_4_2",
+			"pos": [
+				5754.07763671875,
+				35.18032455444336,
+				10222.3564453125
+			],
+			"ypr": [
+				130.01930236816407,
+				0.0,
+				0.0
+			],
+			"scale": 0.9999988079071045
+		},
+		{
+			"name": "StaticObj_Wall_Fen4_Pole",
+			"pos": [
+				5755.66015625,
+				34.849998474121097,
+				10218.0
+			],
+			"ypr": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"scale": 1.0
+		},
+		{
+			"name": "bldr_prop_Barrel_Yellow",
+			"pos": [
+				5758.5498046875,
+				36.02000045776367,
+				10214.0
+			],
+			"ypr": [
+				0.0,
+				-6.999999046325684,
+				-1.5
+			],
+			"scale": 1.0
+		},
+		{
+			"name": "bldr_prop_BarrelHoles_Red",
+			"pos": [
+				5762.31982421875,
+				36.637001037597659,
+				10208.099609375
+			],
+			"ypr": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"scale": 1.0
+		},
+		{
+			"name": "Land_Misc_Well_Pump_Blue",
+			"pos": [
+				5771.5,
+				35.702945709228519,
+				10217.7998046875
+			],
+			"ypr": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"scale": 1.0
+		},
+		{
+			"name": "bldr_prop_Barrel_Yellow",
+			"pos": [
+				5763.2099609375,
+				36.7515983581543,
+				10208.099609375
+			],
+			"ypr": [
+				135.0,
+				0.0,
+				0.0
+			],
+			"scale": 1.0
+		},
+		{
+			"name": "bldr_prop_BarrelHoles_Yellow",
+			"pos": [
+				5762.7490234375,
+				35.318115234375,
+				10208.7900390625
+			],
+			"ypr": [
+				53.999996185302737,
+				0.0,
+				0.0
+			],
+			"scale": 0.9999999403953552
+		},
+		{
+			"name": "BarrelHoles_Blue",
+			"pos": [
+				5759.2001953125,
+				36.099998474121097,
+				10213.599609375
+			],
+			"ypr": [
+				0.0,
+				-5.699999809265137,
+				0.09999996423721314
+			],
+			"scale": 1.0
+		},
+		{
+			"name": "bldr_Misc_WoodenCrate_5x",
+			"pos": [
+				5769.890625,
+				37.42432403564453,
+				10201.5400390625
+			],
+			"ypr": [
+				53.99998474121094,
+				-0.0,
+				-0.0
+			],
+			"scale": 1.0
+		},
+		{
+			"name": "bldr_Misc_WoodenCrate_3x",
+			"pos": [
+				5768.84423828125,
+				37.30574035644531,
+				10203.134765625
+			],
+			"ypr": [
+				-20.556045532226564,
+				-0.0,
+				-0.0
+			],
+			"scale": 1.0
+		},
+		{
+			"name": "StaticObj_Garbage_Pile5",
+			"pos": [
+				5777.62939453125,
+				35.114227294921878,
+				10239.1416015625
+			],
+			"ypr": [
+				-7.641700744628906,
+				-0.0,
+				-0.0
+			],
+			"scale": 0.9999990463256836
+		},
+		{
+			"name": "Land_Wreck_Uaz_DE",
+			"pos": [
+				5770.47216796875,
+				35.6115608215332,
+				10237.189453125
+			],
+			"ypr": [
+				-82.05207824707031,
+				0.0,
+				0.0
+			],
+			"scale": 0.9999979734420776
+		},
+		{
+			"name": "bldr_misc_drainage",
+			"pos": [
+				5774.564453125,
+				35.88395690917969,
+				10212.0283203125
+			],
+			"ypr": [
+				0.0,
+				-0.0,
+				-0.0
+			],
+			"scale": 0.9999992847442627
+		},
+		{
+			"name": "bldr_misc_pallets3",
+			"pos": [
+				5762.05126953125,
+				37.607723236083987,
+				10206.404296875
+			],
+			"ypr": [
+				53.999969482421878,
+				-0.0,
+				-0.0
+			],
+			"scale": 0.9999992251396179
+		},
+		{
+			"name": "bldr_misc_tirepile",
+			"pos": [
+				5766.90185546875,
+				40.958595275878909,
+				10204.60546875
+			],
+			"ypr": [
+				8.999993324279786,
+				-0.0,
+				-0.0
+			],
+			"scale": 0.9999992847442627
+		},
+		{
+			"name": "land_ala_warehouse_small",
+			"pos": [
+				5770.25390625,
+				36.934600830078128,
+				10229.31640625
+			],
+			"ypr": [
+				-36.999332427978519,
+				0.0,
+				0.0
+			],
+			"scale": 0.9999983310699463
+		},
+		{
+			"name": "land_misc_barel_fire_3",
+			"pos": [
+				5769.47802734375,
+				35.2464599609375,
+				10227.6494140625
+			],
+			"ypr": [
+				0.0,
+				-0.0,
+				-0.0
+			],
+			"scale": 0.9999992847442627
+		},
+		{
+			"name": "Land_Slum_House3",
+			"pos": [
+				5769.14013671875,
+				37.963924407958987,
+				10208.900390625
+			],
+			"ypr": [
+				53.9998893737793,
+				0.0,
+				0.0
+			],
+			"scale": 1.0
+		},
+		{
+			"name": "land_camp_house_winter",
+			"pos": [
+				5779.89990234375,
+				37.234222412109378,
+				10217.0
+			],
+			"ypr": [
+				139.220947265625,
+				0.0,
+				0.0
+			],
+			"scale": 0.9999998807907105
+		},
+		{
+			"name": "Land_Wall_FenForest_Gate",
+			"pos": [
+				5780.30615234375,
+				35.66441345214844,
+				10227.84765625
+			],
+			"ypr": [
+				53.999969482421878,
+				-0.0,
+				-0.0
+			],
+			"scale": 0.9999996423721314
+		},
+		{
+			"name": "StaticObj_Wall_FenForest_5_D",
+			"pos": [
+				5781.83740234375,
+				35.620609283447269,
+				10224.9541015625
+			],
+			"ypr": [
+				-125.99992370605469,
+				0.0,
+				-0.0
+			],
+			"scale": 0.9999995827674866
+		},
+		{
+			"name": "land_camp_house_winter",
+			"pos": [
+				5764.16015625,
+				37.900001525878909,
+				10220.099609375
+			],
+			"ypr": [
+				-48.20259475708008,
+				0.0,
+				0.0
+			],
+			"scale": 0.9999814033508301
+		}
+	]
+}
 ```
-
-### container for object 'school'
-
-The coordinates of the one and only school (city of Vorkuta) on Namalsk are configured in **mapgrouppos.xml**. The reference name is `Land_City_School`.
+### mapgrouppos.xml snipet
+Add the following lines to your **mapgrouppos.xml**-file:
 ```xml
-...
-	<group name="Land_City_School" pos="6816.391113 20.800653 11227.292969" rpy="-0.033754 -0.065874 117.130318" a="-27.130329" />
-...
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<map>
+	<group name="StaticObj_Wall_Tin6_2_4" pos="5783.507813 35.668621 10223.590820" rpy="-0.000000 0.000000 -126.000061" a="-144"/>
+	<group name="StaticObj_Wall_Tin6_1_4" pos="5785.899414 35.421192 10220.435547" rpy="-0.000000 0.000000 -126.000061" a="-144"/>
+	<group name="bldr_wall_fen1_5" pos="5788.546875 35.189632 10216.794922" rpy="0.000000 0.000000 54.379704" a="35.6203"/>
+	<group name="bldr_wall_fen1_5" pos="5787.965332 35.151165 10213.375000" rpy="0.000000 0.000000 144.806290" a="-54.8063"/>
+	<group name="bldr_wall_fen1_5" pos="5783.999512 35.182682 10210.569336" rpy="0.000000 0.000000 144.806290" a="-54.8063"/>
+	<group name="bldr_wall_fen1_5" pos="5779.960938 36.106197 10207.640625" rpy="0.000000 0.000000 -36.395233" a="126.395"/>
+	<group name="bldr_wall_fen1_5" pos="5775.970215 36.099998 10204.700195" rpy="0.000000 0.000000 -35.531895" a="125.532"/>
+	<group name="bldr_wall_fen1_5" pos="5771.859863 36.189999 10201.700195" rpy="0.000000 0.000000 -34.077293" a="124.077"/>
+	<group name="bldr_wall_fen1_5" pos="5768.089844 36.338299 10202.099609" rpy="0.000000 0.000000 46.841400" a="43.1586"/>
+	<group name="bldr_wall_vilvar2_4_2" pos="5778.650879 35.175098 10230.029297" rpy="0.000000 0.000000 -126.026985" a="-143.973"/>
+	<group name="bldr_Wall_Tin6_2_4" pos="5776.350098 35.567394 10233.315430" rpy="-0.000000 -0.000000 -125.517632" a="-144.482"/>
+	<group name="bldr_wall_tin_4_2" pos="5762.329102 35.140980 10231.186523" rpy="0.000000 0.000000 130.019302" a="-40.0193"/>
+	<group name="bldr_wall_tin_4_2" pos="5764.854492 35.152668 10234.192383" rpy="0.000000 0.000000 130.019302" a="-40.0193"/>
+	<group name="bldr_wall_tin_4_2" pos="5767.409180 35.143742 10237.250000" rpy="0.000000 0.000000 130.019302" a="-40.0193"/>
+	<group name="bldr_wall_tin_4_2" pos="5759.724121 35.144672 10228.156250" rpy="0.000000 0.000000 130.019302" a="-40.0193"/>
+	<group name="StaticObj_Wall_Tin6_1_4" pos="5773.924316 35.484993 10236.565430" rpy="-0.000000 0.000000 -126.405037" a="-143.595"/>
+	<group name="bldr_wall_vilvar2_4_2" pos="5770.696289 35.125366 10238.449219" rpy="0.000000 0.000000 -172.954758" a="-97.0452"/>
+	<group name="bldr_Wall_Tin6_2_4" pos="5757.040039 35.613602 10225.200195" rpy="0.000000 0.000000 136.522995" a="-46.523"/>
+	<group name="bldr_wall_fen1_5" pos="5764.871582 36.323475 10205.895508" rpy="0.000000 0.000000 53.279602" a="36.7204"/>
+	<group name="bldr_wall_fen1_5" pos="5757.299805 35.040001 10216.099609" rpy="0.000000 0.000000 49.045502" a="40.9545"/>
+	<group name="bldr_wall_tin_4_2" pos="5754.192383 35.166348 10219.333984" rpy="0.000000 0.000000 44.178680" a="45.8213"/>
+	<group name="bldr_wall_tin_4_2" pos="5754.077637 35.180325 10222.356445" rpy="0.000000 0.000000 130.019302" a="-40.0193"/>
+	<group name="StaticObj_Wall_Fen4_Pole" pos="5755.660156 34.849998 10218.000000" rpy="0.000000 0.000000 0.000000" a="90"/>
+	<group name="bldr_prop_Barrel_Yellow" pos="5758.549805 36.020000 10214.000000" rpy="-1.500000 -6.999999 0.000000" a="90"/>
+	<group name="bldr_prop_BarrelHoles_Red" pos="5762.319824 36.637001 10208.099609" rpy="0.000000 0.000000 0.000000" a="90"/>
+	<group name="Land_Misc_Well_Pump_Blue" pos="5771.500000 35.702946 10217.799805" rpy="0.000000 0.000000 0.000000" a="90"/>
+	<group name="bldr_prop_Barrel_Yellow" pos="5763.209961 36.751598 10208.099609" rpy="0.000000 0.000000 135.000000" a="-45"/>
+	<group name="bldr_prop_BarrelHoles_Yellow" pos="5762.749023 35.318115 10208.790039" rpy="0.000000 0.000000 53.999996" a="36"/>
+	<group name="bldr_Misc_WoodenCrate_5x" pos="5769.890625 37.424324 10201.540039" rpy="-0.000000 -0.000000 53.999985" a="36"/>
+	<group name="bldr_Misc_WoodenCrate_3x" pos="5768.844238 37.305740 10203.134766" rpy="-0.000000 -0.000000 -20.556046" a="110.556"/>
+	<group name="StaticObj_Garbage_Pile5" pos="5777.629395 35.114227 10239.141602" rpy="-0.000000 -0.000000 -7.641701" a="97.6417"/>
+	<group name="Land_Wreck_Uaz_DE" pos="5770.472168 35.611561 10237.189453" rpy="0.000000 0.000000 -82.052078" a="172.052"/>
+	<group name="bldr_misc_drainage" pos="5774.564453 35.883957 10212.028320" rpy="-0.000000 -0.000000 0.000000" a="90"/>
+	<group name="bldr_misc_pallets3" pos="5762.051270 37.607723 10206.404297" rpy="-0.000000 -0.000000 53.999969" a="36"/>
+	<group name="bldr_misc_tirepile" pos="5766.901855 40.958595 10204.605469" rpy="-0.000000 -0.000000 8.999993" a="81"/>
+	<group name="land_ala_warehouse_small" pos="5770.253906 36.934601 10229.316406" rpy="0.000000 0.000000 -36.999332" a="126.999"/>
+	<group name="land_misc_barel_fire_3" pos="5769.478027 35.246460 10227.649414" rpy="-0.000000 -0.000000 0.000000" a="90"/>
+	<group name="Land_Slum_House3" pos="5769.140137 37.963924 10208.900391" rpy="0.000000 0.000000 53.999889" a="36.0001"/>
+	<group name="land_camp_house_winter" pos="5779.899902 37.234222 10217.000000" rpy="0.000000 0.000000 139.220947" a="-49.2209"/>
+	<group name="Land_Wall_FenForest_Gate" pos="5780.306152 35.664413 10227.847656" rpy="-0.000000 -0.000000 53.999969" a="36"/>
+	<group name="StaticObj_Wall_FenForest_5_D" pos="5781.837402 35.620609 10224.954102" rpy="-0.000000 0.000000 -125.999924" a="-144"/>
+	<group name="land_camp_house_winter" pos="5764.160156 37.900002 10220.099609" rpy="0.000000 0.000000 -48.202595" a="138.203"/>
+</map>
 ```
-The file **mapgroupproto.xml** are defined two containers (Namalsk; on Chernarus three containers are defined):
+### zombie_territories.xml - Add spawn location for Zombies`
 ```xml
-...
-	<group name="Land_City_School" lootmax="40">
-		<container name="Storage" lootmax="35">
-			<category name="tools" />
-			<category name="food" />
-			<category name="containers" />
-			<category name="clothes" />
-			<category name="bags" />
-			<tag name="civilian" />
-...
-		<container name="Weapons" lootmax="5">
-			<category name="rifles" />
-			<category name="pistols" />
-			<category name="weapons" />
-			<tag name="civilian" />
-...
-```
-In each container the relative spawn points are defined.
-So, it should be possible to create an own container only for the chemical room of the school to spawn in items.
-This container should look like:
-```xml
-		<container name="Storage" lootmax="35">
-			<category name="tools" />
-			<category name="containers" />
-			<category name="clothes" />
-			<category name="bags" />
-			<tag name="medical" />
-
-
-		<usage name="Medic" />
-		<container name="lootFloor" lootmax="15">
-			<category name="tools" />
-			<category name="clothes" />
-			<tag name=“medical“ />
-...
-```
-For medical items the following values are used in the file **types.xml**:
-```xml
-		<usage />
-		<value />
-		<category name="tools" />
-		<tag name="medical" />
+		<zone name="InfectedCivil" smin="4" smax="8" dmin="4" dmax="6" x="5774.14" z="10221.3" r="100"/>
 ```
