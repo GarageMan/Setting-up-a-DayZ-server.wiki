@@ -25,7 +25,9 @@ But nothing of that is realy needed to start your Chernarus Plus server. It is a
 
 You have to copy the server mission files, and five workshops.
 
-The trader will be available, the AIs running arround, the player missions ready to accept, etc. Nothing else has to be configured to run the Expansion on DayZ!
+The trader will be available (see below for the community files), the AIs running arround, the player missions ready to accept, etc. Nothing else has to be configured to run the Expansion on DayZ!
+
+![image](https://user-images.githubusercontent.com/1233021/210232280-d23d64b9-ec21-43da-b748-5becb5b59321.png)
 
 ## General instructions
 
@@ -127,3 +129,7 @@ The at-sign (@) sould impress, that this is the name of a workshop. The folder a
      src="https://user-images.githubusercontent.com/1233021/210230590-d8c28a5b-8c02-4951-b417-fc253c68825f.png" />
 
 (Your server folder content should look like the above screenshot.)
+
+### Trader files
+
+Download community market files from [Github](https://github.com/ExpansionModTeam/DayZ-Expansion-Missions)
