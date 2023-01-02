@@ -1,6 +1,6 @@
 # Esseker
 
-That workshop will, unfortunately, no longer developed on. Obviously, the designer's server has been hacked and encrypted.
+That workshop will, unfortunately, no longer be developed on. Obviously, the designer's server had been hacked and encrypted, so that only a copy of an older version is available (as far, as I understand).
 
 A copy of the repo has been saved by InclementDab.
 
