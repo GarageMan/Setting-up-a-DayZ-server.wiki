@@ -1,0 +1,1 @@
+All about installing and configuring Namalsk (hardcore)
