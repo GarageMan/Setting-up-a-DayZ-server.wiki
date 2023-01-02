@@ -48,7 +48,7 @@ Copy the files from the github to a new folder called `expansion.chernarusplus` 
 <img width="750px"
      src="https://user-images.githubusercontent.com/1233021/210222943-1fecfd59-2e62-47d3-982e-b4d298f4f06a.png" />
 
-(Your server folder content should look like above screenshot)
+(Your server folders content should look like the screenshots above.)
 
 Edit the file **serverDZ.cfg** and set the correct mission name:
 
@@ -77,7 +77,7 @@ READ THE **README_TUTORIAL.txt** in the folder `DayZ-Expansion-Missions-master/`
 <img width="1000px"
      src="https://user-images.githubusercontent.com/1233021/210229671-95628dd2-236c-422d-8cc6-3f81de9de763.png" />
 
-(Your local folder content should look like above screenshot)
+(Your local folder content should look like the above screenshot.)
 
 The at-sign (@) sould impress, that this is the name of a workshop. The folder allways has the same name (in my DayZ environment).
 
@@ -114,4 +114,4 @@ The at-sign (@) sould impress, that this is the name of a workshop. The folder a
 <img width="500px"
      src="https://user-images.githubusercontent.com/1233021/210230590-d8c28a5b-8c02-4951-b417-fc253c68825f.png" />
 
-(Your server folder content should look like above screenshot)
+(Your server folder content should look like the above screenshot.)
