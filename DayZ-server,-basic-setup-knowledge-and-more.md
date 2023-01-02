@@ -57,9 +57,9 @@ Details about the containing files below per mission/map.
 #### /storage_1
 After the first start the folder /storage_1 will be created, which holds the game/status files (what is where, etc.). That is the folder to be deleted for a server wipe!
 
-### Preinstalled files
+## Preinstalled files
 
-#### dayzsetting.xml
+### dayzsetting.xml
 
 That files holds the basic configuration values. Nothing to talk about, nothing to change in that file.
 
@@ -84,7 +84,7 @@ That files holds the basic configuration values. Nothing to talk about, nothing 
 </config>
 ```
 
-#### serverDZ.cfg
+### serverDZ.cfg
 
 That file has to be adapted for your specific DayZ server.
 Most of the data will be added/changed by the server provider (Nitrado).
@@ -149,7 +149,7 @@ class Missions
 };
 ```
 
-#### mpmission files
+### mpmission files
 
 The root of the mission folder (e.g. /dayzOffline.chernarusplus) allways holds the same files and folders:
 
