@@ -175,4 +175,4 @@ The positions of the dynamic events are definied in the file **cfgeventspawns.xm
 ...
 ```
 ## Namalsk, adding dynamic event "Bonfire"
-[Namalsk-Add-dynamic-Bonfire-events](https://github.com/GarageMan/Namalsk-Add-dynamic-Bonfire-events)
+[Namalsk-Add-dynamic-Bonfire-events](https://github.com/GarageMan/Namalsk-Add-dynamic-Bonfire-events/wiki/Namalsk,-adding-the-dynamic-event-%22Bonfire%22-to-your-server)
