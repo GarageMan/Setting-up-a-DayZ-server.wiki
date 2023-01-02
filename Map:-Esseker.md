@@ -10,3 +10,5 @@ A copy of the repo has been saved by InclementDab.
 3. Add the starting paramenter `@Esseker;`
 4. Possibly, change/adapt parameters/values in the file **globals.xml**
 5. Possibly, change the file **init.c**
+
+[DayZ Esseker Discord](https://discord.gg/JkwBa9796T) --- [DayZ Esseker Github](https://github.com/InclementDab/Esseker-Server) --- [Esseker Workshop on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2462896799)
