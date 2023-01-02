@@ -16,7 +16,35 @@ To validate changed JSON files, always use the following page, for example: [JSO
 
 **Remember:** JSON does not provide any comments (like //).
 
-## Error handling
+## Error and issue handling
+
+## DayZ does not start in fullscreen
+That is, obviously, a client issue, which can be solved in two ways:
+1. Press ALT-RETURN when in windowed mode.
+2. Change the settings in the client menu.
+
+From my perspective the best way to solve that issue is changing the settings in the file **DayZ.cfg** located in folder `Documents/DayZ`:
+
+```
+language="English";
+adapter=-1;
+3D_Performance=31915;
+Resolution_Bpp=32;
+WinX=0;
+WinY=0;
+WindowWidth=2560;		<= Screen size width
+WindowHeight=1440;		<= Screen size height
+Windowed=0;			<= That should trigger the client to start in full screen.
+MSAA=8;
+PostFX=2;
+VSync=1;
+FXAO=4;
+AToC=0;
+AnisoFilter=2;
+TerrainDetail=3;
+FXAA=4;
+```
+
 
 ### Type does not exist. (Typo?)
 
