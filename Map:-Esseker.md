@@ -6,9 +6,13 @@ A copy of the repo has been saved by InclementDab.
 
 1. Download the mission files from InclementDab's [Github](https://github.com/InclementDab/Esseker-Server)  and copy/paste it to your server's mission folder `mpmissions\dayzOffline.esseker`
 
-2.1 Subscribe and download the workshop **@Esseker** [2462896799](https://steamcommunity.com/sharedfiles/filedetails/?id=2462896799) 
+2.1 Subscribe and download the workshop **@Esseker** ([2462896799](https://steamcommunity.com/sharedfiles/filedetails/?id=2462896799))
 
-2.2 Copy the workshopfiles and the key to your server
+2.2 Copy the workshopfiles to your server
+
+![image](https://user-images.githubusercontent.com/1233021/210323818-a426fbce-74a9-4150-bc36-fd36a329d6bf.png)
+
+2.3 Copy the key `Esseker0_58.bikey` to your server
 
 3. Edit the **serverDZ.cfg** file to start the Esseker mission:
 ```
