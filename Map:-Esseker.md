@@ -1,4 +1,4 @@
-# Esseker
+# Esseker (version as of writing: 0.58)
 
 That workshop will, unfortunately, no longer be developed. Obviously, the designer's server had been hacked and the data been encrypted, so that only a copy of an older version is available (as far, as I understand).
 
