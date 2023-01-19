@@ -1,5 +1,7 @@
 Unexpected lights during night time makes the game much more interesting!
-i have "enabled" the Zombies to wear (working, the 9V battery will be attached automaticaly) white and red looming head torches (10% chance) - it looks amazing from a distance when the Zs are walking randomly through cities :-)
+I have "enabled" the Zombies to wear (working, the 9V battery will be attached automaticaly) white and red looming head torches (10% chance) - it looks amazing from a distance when the Zs are walking randomly through cities :-)
+
+Thought: I have installed the workshop [HeadtorchHeadgear](https://steamcommunity.com/sharedfiles/filedetails/?id=2723577701&searchtext=HeadtorchHeadgear) which may be needed. I recognized that Zs are not wearing the headtights if not using that workshop. Test it by your self. ;-)
 
 Just extend the **cfgramdompresets.xml** by the following snipet:
 
