@@ -53,6 +53,45 @@ class Missions
 <img width="1000px"
      src="https://user-images.githubusercontent.com/1233021/210233020-5921a7a0-1f51-4632-984f-16d9d1e3c9b2.png" />
 
+## Singularity Canon Emmisive
+That is a nice workshop provided by AsorryCanadian, adding coloured singularity guns.
+
+https://steamcommunity.com/sharedfiles/filedetails/?id=2911838455
+
+The original non-emmisive Canon is un-touched. You will have to edit your Types/Trader files.
+
+![image](https://user-images.githubusercontent.com/1233021/213763024-da2bf3ea-7150-45e6-b042-30ee5033f035.png)
+
+![image](https://user-images.githubusercontent.com/1233021/213763109-5d48e70c-efb1-4ddf-9106-27f232e2b76c.png)
+
+![image](https://user-images.githubusercontent.com/1233021/213763159-a24acbd3-b896-432d-96be-0189987a0ec7.png)
+
+```xml
+	<type name="SingularityCannon_RedEmmisive">
+		<nominal>0</nominal>
+		<lifetime>28800</lifetime>
+		<restock>0</restock>
+		<min>0</min>
+		<quantmin>-1</quantmin>
+		<quantmax>-1</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="1"/>
+		<category name="weapons"/>
+		<usage name="Military"/>
+	</type>
+	<type name="SingularityCannon_BlueEmmisive">
+		<nominal>0</nominal>
+		<lifetime>28800</lifetime>
+		<restock>0</restock>
+		<min>0</min>
+		<quantmin>-1</quantmin>
+		<quantmax>-1</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="1" crafted="0" deloot="1"/>
+		<category name="weapons"/>
+		<usage name="Military"/>
+	</type>
+```
 ## Add more Zombies (Spawnababuka)
 
 Use the workshop @SpawnerBubaka ([2482312670](https://steamcommunity.com/sharedfiles/filedetails/?id=2482312670)) with the json file posted in the workshop’s comments ([G-Drive](https://drive.google.com/file/d/1TyDGkUA4OS6b8vy0wRV0_2ac9uw0fny_/view?usp=sharing)).
