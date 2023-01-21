@@ -66,9 +66,6 @@ The original non-emmisive Canon is un-touched. You will have to edit your Types/
 <img width="500px"
      src="https://user-images.githubusercontent.com/1233021/213763159-a24acbd3-b896-432d-96be-0189987a0ec7.png" />
 
-<img width="500px"
-     src="https://user-images.githubusercontent.com/1233021/213763024-da2bf3ea-7150-45e6-b042-30ee5033f035.png" />
-
 ```xml
 	<type name="SingularityCannon_RedEmmisive">
 		<nominal>0</nominal>
