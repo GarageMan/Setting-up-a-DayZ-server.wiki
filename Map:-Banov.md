@@ -50,7 +50,7 @@ class Missions
 
 ## Spawn areas on Banov
 
-<img width="1000px"
+<img width="500px"
      src="https://user-images.githubusercontent.com/1233021/210233020-5921a7a0-1f51-4632-984f-16d9d1e3c9b2.png" />
 
 ## Singularity Canon Emmisive
@@ -60,11 +60,14 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=2911838455
 
 The original non-emmisive Canon is un-touched. You will have to edit your Types/Trader files.
 
-![image](https://user-images.githubusercontent.com/1233021/213763024-da2bf3ea-7150-45e6-b042-30ee5033f035.png)
+<img width="500px"
+     src="https://user-images.githubusercontent.com/1233021/213763024-da2bf3ea-7150-45e6-b042-30ee5033f035.png" />
 
-![image](https://user-images.githubusercontent.com/1233021/213763109-5d48e70c-efb1-4ddf-9106-27f232e2b76c.png)
+<img width="500px"
+     src="https://user-images.githubusercontent.com/1233021/213763159-a24acbd3-b896-432d-96be-0189987a0ec7.png" />
 
-![image](https://user-images.githubusercontent.com/1233021/213763159-a24acbd3-b896-432d-96be-0189987a0ec7.png)
+<img width="500px"
+     src="https://user-images.githubusercontent.com/1233021/213763024-da2bf3ea-7150-45e6-b042-30ee5033f035.png" />
 
 ```xml
 	<type name="SingularityCannon_RedEmmisive">
