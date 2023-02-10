@@ -53,8 +53,6 @@
 
 [Wiki: Build your own DayZ loading screen slide show](https://github.com/GarageMan/DayZ-Create-loading-screen-slide-show/wiki/Modify-the-Steam-workshop-%E2%80%9CFree_Loading_Slideshow%E2%80%9D-to-create-your-own-slide-show-for-your-server)
 
-[Custom locations](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Custom-locations)
-
 [...Wiki: Resident Evil 4 House](https://github.com/GarageMan/residentEvil4House-mapgroupproto)
 
 [Wiki: Server files for workshop "Nehr's Lada, Namalsk"](https://github.com/GarageMan/Nehr_Lada_Namalsk_Files)
