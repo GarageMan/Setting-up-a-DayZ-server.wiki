@@ -1,8 +1,11 @@
 All about installing and configuring Namalsk (hardcore)
 
 # Adding loot to the existing dry toilets (and a few new ones)
-Add the relative loot spawn locations (copy/paste from Chernarus etc.) to the file mapgroupproto.xml:
 
+I added a few new dry and camping toilets to Namalsk using the DayZEditor, and the DZEditorLoader to get these objects onto the map.
+
+To get loot spawning at the dry toilets (like on Chernarus) I have just copied/pasted the mapgroupproto-entry from Chernarus with small modifications to the tag names:
+```xml
 	<group name="Land_Misc_Toilet_Dry" lootmax="1">
 		<tag name="civilian" />
 		<tag name="farm" />
@@ -17,14 +20,21 @@ Add the relative loot spawn locations (copy/paste from Chernarus etc.) to the fi
 			<point pos="-0.384277 -1.401756 -0.443848" range="0.285889" height="0.714722" />
 		</container>
 	</group>
-
-Add the location of the existing (3?) dry_toilets (plus some additional new ones) to the file mapgrouppos.xml:
-
+```
 I found these three dry_toilets on Namalsk, which I added to the mapgroupspos.xml, to:
-	6441.56 24.63 
-	6371.33 24.5324 
-	4486.69 16.5455 
 
+	6441.56 24.63 10994.5 
+	6371.33 24.5324 11000 
+	4486.69 16.5455 11017.9 
+
+Add the location of the existing (3?) dry_toilets to the file mapgrouppos.xml:
+```xml
+	<group name="Land_Misc_Toilet_Dry" pos="6441.560059 24.629999 10994.500000" rpy="0.000000 0.000000 56.308903" a="33.6911"/>
+	<group name="Land_Misc_Toilet_Dry" pos="6371.299316 24.495001 11000.005859" rpy="2.000000 1.999998 -59.168594" a="149.169"/>
+	<group name="Land_Misc_Toilet_Dry" pos="4486.687500 16.570000 11017.843750" rpy="0.000000 0.000000 10.828899" a="79.1711"/>
+```
+I have added a few more dry_toilets:
+```xml
 	<group name="Land_Misc_Toilet_Dry" pos="4270.675781 5.797167 4761.210938" rpy="-0.033601 -0.202213 -144.000031" a="-126"/>
 	<group name="Land_Misc_Toilet_Dry" pos="4350.464355 5.793169 4768.320313" rpy="0.090542 0.014341 80.999825" a="9.00018"/>
 	<group name="Land_Misc_Toilet_Dry" pos="5008.939453 5.391568 6092.577637" rpy="-0.014341 0.090544 -98.999878" a="-171"/>
@@ -39,6 +49,4 @@ I found these three dry_toilets on Namalsk, which I added to the mapgroupspos.xm
 	<group name="Land_Misc_Toilet_Dry" pos="5550.192383 34.918339 10359.809570" rpy="-0.000000 0.000000 170.999863" a="-80.9999"/>
 	<group name="Land_Misc_Toilet_Dry" pos="6257.119141 18.394838 11786.907227" rpy="-0.000000 0.000000 -171.000122" a="-98.9999"/>
 	<group name="Land_Misc_Toilet_Dry" pos="7588.641602 36.921822 11316.230469" rpy="-0.000000 0.000000 -125.999992" a="-144"/>
-	<group name="Land_Misc_Toilet_Dry" pos="6441.560059 24.629999 10994.500000" rpy="0.000000 0.000000 56.308903" a="33.6911"/>
-	<group name="Land_Misc_Toilet_Dry" pos="6371.299316 24.495001 11000.005859" rpy="2.000000 1.999998 -59.168594" a="149.169"/>
-	<group name="Land_Misc_Toilet_Dry" pos="4486.687500 16.570000 11017.843750" rpy="0.000000 0.000000 10.828899" a="79.1711"/>
+```
