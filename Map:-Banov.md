@@ -48,12 +48,12 @@ class Missions
 
  - Copy the key `BANOV.bikey` to the folder **keys**
 
-## Spawn areas on Banov
+# Spawn areas on Banov
 
 <img width="500px"
      src="https://user-images.githubusercontent.com/1233021/210233020-5921a7a0-1f51-4632-984f-16d9d1e3c9b2.png" />
 
-## Singularity Canon Emmisive
+# Singularity Canon Emmisive
 That is a nice workshop provided by AsorryCanadian, adding coloured singularity guns.
 
 https://steamcommunity.com/sharedfiles/filedetails/?id=2911838455
@@ -92,13 +92,13 @@ The original non-emmisive Canon is un-touched. You will have to edit your Types/
 		<usage name="Military"/>
 	</type>
 ```
-## Add more Zombies (Spawnababuka)
+# Add more Zombies (Spawnababuka)
 
 Use the workshop @SpawnerBubaka ([2482312670](https://steamcommunity.com/sharedfiles/filedetails/?id=2482312670)) with the json file posted in the workshop’s comments ([G-Drive](https://drive.google.com/file/d/1TyDGkUA4OS6b8vy0wRV0_2ac9uw0fny_/view?usp=sharing)).
 
 That will add zombie spawns at vey unexpected places on Banov!!! HIGHLY RECOMMENDED BY ME!
 
-## Winter on Banov
+# Winter on Banov
 
 Subscribe to the Steam workshops, and copy/paste the content AND keys to your server.
 
@@ -146,7 +146,7 @@ I changed the temperatur-settings in **cfggameplay.json**:
 		"environmentMaxTemps": [0, -2, 5, 14, 19, 24, 26, 30, 21, 12, 2, -1]
 ```
 
-### @ColdChernarus ([2328820510](https://steamcommunity.com/sharedfiles/filedetails/?id=2328820510))
+## @ColdChernarus ([2328820510](https://steamcommunity.com/sharedfiles/filedetails/?id=2328820510))
 
 If you're hosting a server with WinterChernarus & NamalskSurvival you need do change the 1s to 0s in the file WinterChernarus.json:
 ```json
