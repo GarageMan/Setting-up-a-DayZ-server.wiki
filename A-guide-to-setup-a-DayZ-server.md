@@ -5,7 +5,7 @@ Since I was honestly unsure about my first setup of a DayZ server, I documented 
 A basic recommendation, especially if you are not experienced with XML and JSON: Make sure you have modified XML or JSON files checked before they are saved (on the server) using the appropriate test websites (see chapter "tools"). I really often crashed one of my servers (among other things because Nitrado updated from 1.14 to 1.15 without prior notice, which led to a server wipe...) because I had installed faulty XML and JSON files. You don't really have to understand anything about XML and JSON, just follow the rules! 
 With the release of 1.16 to the current 1.19, everything went flawlessly so far.
 
-My appeal to you: document what you do – similar to my document here. This makes it easier for you to understand errors - but above all it makes it easier for you to set them up again (e.g. the winter mods according to the season).
+My appeal to you: document what you do – similar to my document here. This makes it easier for you to understand errors - but above all it makes it easier for you to set a server up again from scratch (e.g. the winter mods according to the season).
 
 Always do one step at a time. This is the only way to understand what may have gone wrong - and can be reversed. One mod after the other - it's annoying, but this is the only way to identify sources of error. Sometimes it also makes sense to change the order in which individual workshops are loaded.
 
