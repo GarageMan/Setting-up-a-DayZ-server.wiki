@@ -33,6 +33,8 @@ Add the location of the existing (3?) dry_toilets to the file mapgrouppos.xml:
 	<group name="Land_Misc_Toilet_Dry" pos="6371.299316 24.495001 11000.005859" rpy="2.000000 1.999998 -59.168594" a="149.169"/>
 	<group name="Land_Misc_Toilet_Dry" pos="4486.687500 16.570000 11017.843750" rpy="0.000000 0.000000 10.828899" a="79.1711"/>
 ```
+![image](https://user-images.githubusercontent.com/1233021/218123430-ae4ff87a-9e2d-46f7-833e-d12c7a6b4053.png)
+
 I have added a few more dry_toilets:
 ```xml
 	<group name="Land_Misc_Toilet_Dry" pos="4270.675781 5.797167 4761.210938" rpy="-0.033601 -0.202213 -144.000031" a="-126"/>
@@ -50,3 +52,7 @@ I have added a few more dry_toilets:
 	<group name="Land_Misc_Toilet_Dry" pos="6257.119141 18.394838 11786.907227" rpy="-0.000000 0.000000 -171.000122" a="-98.9999"/>
 	<group name="Land_Misc_Toilet_Dry" pos="7588.641602 36.921822 11316.230469" rpy="-0.000000 0.000000 -125.999992" a="-144"/>
 ```
+
+![image](https://user-images.githubusercontent.com/1233021/218123324-eb7c6cca-e8d2-40d8-8d60-c7a0207ec89e.png)
+
+
