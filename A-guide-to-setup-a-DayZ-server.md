@@ -1,6 +1,6 @@
 # Foreword
 
-Since I was honestly unsure about my first setup of a DayZ server, I documented all my steps in Notepad++. Over time these notes grew in size and I began to organize them and created this Word document. Eventually I thought at some point that this information and experience might be of interest to others. Hence this BLOG with clever tips and hopefully useful assistance.
+Since I was honestly unsure about my first setup of a DayZ server, I documented all my steps in Notepad++. Over time these notes grew in size and I began to organize them and created this github wiki. Eventually I thought at some point that this information and experience might be of interest to others. Hence this BLOG with clever tips and hopefully useful assistance.
 
 A basic recommendation, especially if you are not experienced with XML and JSON: Make sure you have modified XML or JSON files checked before they are saved (on the server) using the appropriate test websites (see chapter "tools"). I really often had one of my servers crash (among other things because Nitrado updated from 1.14 to 1.15 without prior notice, which led to a server wipe...) because I had installed some errors ☹. You don't really have to understand anything about XML and JSON, just follow the rules! With the release of 1.16 to the current 1.18, everything went flawlessly so far.
 
