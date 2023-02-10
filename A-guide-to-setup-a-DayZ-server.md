@@ -2,7 +2,8 @@
 
 Since I was honestly unsure about my first setup of a DayZ server, I documented all my steps in Notepad++. Over time these notes grew in size and I began to organize them and created this github wiki. Eventually I thought at some point that this information and experience might be of interest to others. Hence this BLOG with clever tips and hopefully useful assistance.
 
-A basic recommendation, especially if you are not experienced with XML and JSON: Make sure you have modified XML or JSON files checked before they are saved (on the server) using the appropriate test websites (see chapter "tools"). I really often had one of my servers crash (among other things because Nitrado updated from 1.14 to 1.15 without prior notice, which led to a server wipe...) because I had installed some errors ☹. You don't really have to understand anything about XML and JSON, just follow the rules! With the release of 1.16 to the current 1.18, everything went flawlessly so far.
+A basic recommendation, especially if you are not experienced with XML and JSON: Make sure you have modified XML or JSON files checked before they are saved (on the server) using the appropriate test websites (see chapter "tools"). I really often crashed one of my servers (among other things because Nitrado updated from 1.14 to 1.15 without prior notice, which led to a server wipe...) because I had installed faulty XML and JSON files. You don't really have to understand anything about XML and JSON, just follow the rules! 
+With the release of 1.16 to the current 1.19, everything went flawlessly so far.
 
 My appeal to you: document what you do – similar to my document here. This makes it easier for you to understand errors - but above all it makes it easier for you to set them up again (e.g. the winter mods according to the season).
 
