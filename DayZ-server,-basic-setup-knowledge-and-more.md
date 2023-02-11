@@ -935,14 +935,14 @@ The data of the xml file, which as been exported from the xml file created by th
 ...
 </map>
 ```
-##mapgroupprotp.xml
+## mapgroupprotp.xml
 Create additional relative loot spawn positions to specific object (like the Resident Evil house) by following [Josie Garfunkle’s tutorial on Youtube](https://youtu.be/N4eAJN_CmBk).
 
 https://replit.com/@DonSibley/DayZLootSpawnCalculator
 
 He offers a nice tiny tool on his [Dicord](https://discord.com/channels/890447724661604383/910278272514920488/910279675367002113), which calculates the relative parameters.
 
-##cfgeffectedareas.json
+## cfgeffectedareas.json
 **Important** It is possible to spawn in objects using that JSON-file, which are consistant, but the orientation of the objects cannot be defined!
 
 Example: Gaspump
