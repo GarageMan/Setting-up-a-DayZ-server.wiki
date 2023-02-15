@@ -942,6 +942,117 @@ https://replit.com/@DonSibley/DayZLootSpawnCalculator
 
 He offers a nice tiny tool on his [Dicord](https://discord.com/channels/890447724661604383/910278272514920488/910279675367002113), which calculates the relative parameters.
 
+## cfgrandompresets.xml
+You can configure items like backpacks, weapons, etc. to spawn with attachments or containing items:
+```xml
+	<!-- example lines cfgspawnabletypes.xml -->
+	<type name="Loftd_carabinbelt" >
+		<attachments chance="0.25" >
+			<item name="Loftd_carabin" chance="1.00" />
+			<attachments preset="addgloves" />
+		</attachments>
+	</type>
+```
+
+Repeatable attachments or items can be configured as preset in the `cfgrandompresets.xml`
+
+```xml
+	<!-- example for cfgramdompresets.xml -->
+	<attachments chance="0.25" name="addgloves" >
+		<item name="WorkingGloves_Beige" chance="0.05" />
+		<item name="WorkingGloves_Black" chance="0.05" />
+		<item name="WorkingGloves_Brown" chance="0.05" />
+		<item name="WorkingGloves_Yellow" chance="0.05" />
+		<item name="TacticalGloves_Beige" chance="0.05" />
+		<item name="TacticalGloves_Black" chance="0.05" />
+		<item name="TacticalGloves_Green" chance="0.05" />
+		<item name="OMNOGloves_Gray" chance="0.05" />
+		<item name="OMNOGloves_Brown" chance="0.05" />
+		<item name="Loftd_militarygloves" chance="0.05" />
+		<item name="Loftd_militarysetgloves" chance="0.05" />
+		<item name="Loftd_leathergloves" chance="0.05" />
+		<item name="Loftd_CHRSAT_gloves" chance="0.05" />
+		<item name="MSFC_Gloves_MulticamSnow" chance="0.05" />
+		<item name="MSFC_NBC_Gloves_MulticamSnow" chance="0.05" />
+		<item name="Fingerless_Gloves" chance="0.05" />
+		<item name="Fingerless_Gloves_Brown" chance="0.05" />
+		<item name="Fingerless_Gloves_Wool" chance="0.05" />
+		<item name="Fingerless_Gloves_Wool_Grey" chance="0.05" />
+		<item name="Fingerless_Gloves_Wool_Black" chance="0.05" />
+	</attachments>
+```
+
+The sum of chances must be 100% - you can calculate the wighted chance in precent:
+
+[DayZ - cfgrandomspawnables calculation weighted loot chance.xlsx](https://github.com/GarageMan/Setting-up-a-DayZ-server/files/10743140/DayZ.-.cfgrandomspawnables.calculation.weighted.loot.chance.xlsx)
+
+An other example is the tool belt as part of one of my favoite workshops `LoftDModGR`:
+
+```xml
+	<type name="Loftd_toolbelt" >
+		<attachments preset="addaknife" />
+		<attachments chance="0.25" >
+			<item name="Loftd_Militarycompass" chance="1.00" />
+		</attachments>		
+		<attachments chance="0.25" >
+			<item name="Loftd_canteenpouch_black" chance="0.34" >
+				<attachments chance="0.25" >
+					<item name="dzn_Canteen" chance="1.00" />
+				</attachments>
+			</item>
+			<item name="Loftd_canteenpouch_blackw" chance="0.33" >
+				<attachments chance="0.25" >
+					<item name="dzn_Canteen" chance="1.00" />
+				</attachments>
+			</item>
+			<item name="Loftd_canteenpouch_green" chance="0.33" >
+				<attachments chance="0.25" >
+					<item name="dzn_Canteen" chance="1.00" />
+				</attachments>
+			</item>
+		</attachments>
+		<attachments chance="0.25" >
+			<item name="Hammer" chance="1.00" />
+		</attachments>
+		<attachments chance="0.25" >
+			<item name="Rope" chance="1.00" />
+		</attachments>
+		<attachments chance="0.25" >
+			<item name="Lockpick" chance="1.00" />
+		</attachments>	
+		<attachments chance="0.25" >
+			<item name="Wrench" chance="1.00" />
+		</attachments>	
+		<attachments chance="0.25" >
+			<item name="HandSaw" chance="1.00" />
+		</attachments>	
+		<attachments chance="0.25" >
+			<item name="HuntingKnife" chance="1.00" />
+		</attachments>	
+		<attachments chance="0.25" >
+			<item name="Crowbar" chance="1.00" />
+		</attachments>	
+		<attachments chance="0.25" >
+			<item name="EpoxyPutty" chance="1.00" />
+		</attachments>
+		<attachments chance="0.25" >
+			<item name="Pen_Black" chance="0.25" />
+			<item name="Pen_Blue" chance="0.25" />
+			<item name="Pen_Green" chance="0.25" />
+			<item name="Pen_Red" chance="0.25" />
+		</attachments>	
+		<attachments chance="0.25" >
+			<item name="Plier" chance="0.40" />
+			<item name="Pliers_Yellow" chance="0.30" />			<!-- CJ187 More Tools -->
+			<item name="Pliers_Red" chance="0.30" />			<!-- CJ187 More Tools -->
+		</attachments>
+		<attachments chance="0.25" >
+			<item name="Screwdriver" chance="0.60" />
+			<item name="Screwdriver_2" chance="0.40" />			<!-- CJ187 More Tools -->
+		</attachments>	
+	</type>
+```
+
 ## cfgeffectedareas.json
 **Important** It is possible to spawn in objects using that JSON-file, which are consistant, but the orientation of the objects cannot be defined!
 
