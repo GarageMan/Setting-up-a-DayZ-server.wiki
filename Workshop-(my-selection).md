@@ -129,6 +129,9 @@ As an example our json file:
 
 Fo further information please check https://github.com/LaGTeK/Server_Information_Panel/blob/master/%40Server_Information_Panel/ServerPanel/ServerPanel.json
 
+![image](https://user-images.githubusercontent.com/1233021/219868790-e2f3cd17-0f34-4032-92f6-d81d4f3ef410.png)
+
+
 ### Simple Autorun
 
 ### Better Inspect
