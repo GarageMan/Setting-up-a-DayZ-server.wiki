@@ -126,31 +126,31 @@ Looking into the first lines of the default configuration in `TraderObjects.txt`
 ```
 // Green Mountain:
 
-<TraderMarker> 		0 						    	// Trader ID, that is the Consume Trader
-<TraderMarkerPosition>	3699.27,    	402.13,     	5967.91 		// Coordinate X, Coordinate Y, Coordinate Z
-<TraderMarkerSafezone>	80							// Safezone Radius
+<TraderMarker> 		0 					    	// Trader ID, that is the Consume Trader
+<TraderMarkerPosition>	3699.27,    	402.13,     	5967.91 	// Coordinate X, Coordinate Y, Coordinate Z
+<TraderMarkerSafezone>	80						// Safezone Radius
 
-<TraderMarker> 		1						    	// The Misc Trader
+<TraderMarker> 		1						// The Misc Trader
 <TraderMarkerPosition>	3691.41,    	402.074,    	4998.47
 <TraderMarkerSafezone>	80
 
-<TraderMarker> 		2						    	// The Weapon Trader
+<TraderMarker> 		2						// The Weapon Trader
 <TraderMarkerPosition>	3708.71,    	403.153,    	5974.79
 <TraderMarkerSafezone>	80
 
-<TraderMarker> 		3						    	// The Weapon Supplies Trader
+<TraderMarker> 		3						// The Weapon Supplies Trader
 <TraderMarkerPosition>	3707.46,    	403.153,    	5973.3
 <TraderMarkerSafezone>	80
 
-<TraderMarker> 		4						    	// The Clothing Trader
+<TraderMarker> 		4						// The Clothing Trader
 <TraderMarkerPosition>	3703.56,	402.345,	6009.53
 <TraderMarkerSafezone>	30
 
-<TraderMarker> 		5						    	// The Vehicles Trader
+<TraderMarker> 		5						// The Vehicles Trader
 <TraderMarkerPosition>	3723.84,	402.012,	5990.04
 <TraderMarkerSafezone>	30
 <VehicleSpawn>		3719.71,	402.012,	5994.85		// Vehicle Spawnpoint for Trader; 
-										// Coordinate X, Coordinate Y, Coordinate Z (optional)
+									// Coordinate X, Coordinate Y, Coordinate Z (optional)
 <VehicleSpawnOri>	-42,		0,		0		
 ```
 
@@ -159,13 +159,13 @@ Some lines below the configuration of the market places you will find the defini
 // ------------------------------------------------------ Objects to Spawn ------------------------------------------------------
 // Green Mountain:
 
-<Object> 		SurvivorF_Irena						// Classname
-<ObjectPosition>	3699.27,    	402.13,    	5967.91			// Coordinate X, Coordinate Y, Coordinate Z
-<ObjectOrientation>	-13.234265,     0,    	    	0			// The orientation: Yaw, Pitch, Roll
-//<ObjectAttachment>	NPC_DUMMY						// Add this if you are using an non Character Object for an Trader 
-										// (like Vending Machines, etc.). 
-										// It is needed to make the User Action for the Trading Menu work.
-<ObjectAttachment>	BoxCerealCrunchin					// These are here clothes and equipment.
+<Object> 		SurvivorF_Irena					// Classname
+<ObjectPosition>	3699.27,    	402.13,    	5967.91		// Coordinate X, Coordinate Y, Coordinate Z
+<ObjectOrientation>	-13.234265,     0,    	    	0		// The orientation: Yaw, Pitch, Roll
+//<ObjectAttachment>	NPC_DUMMY					// Add this if you are using an non Character Object for an Trader 
+									// (like Vending Machines, etc.). 
+									// It is needed to make the User Action for the Trading Menu work.
+<ObjectAttachment>	BoxCerealCrunchin				// These are here clothes and equipment.
 <ObjectAttachment>	SurgicalGloves_White
 <ObjectAttachment>	Bandana_Polkapattern
 <ObjectAttachment>	MiniDress_PinkChecker
