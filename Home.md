@@ -19,6 +19,8 @@
 
 [DayZ server, basic setup knowledge and more](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/DayZ-server,-basic-setup-knowledge-and-more)
 
+[The init.c file](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/init.c)
+
 ***
 
 [Map: Chernarus Plus](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Map:-Chernarus-Plus)
