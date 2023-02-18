@@ -62,7 +62,6 @@ Each trader is represented by a bot, which can be interacted with in a defined r
 ## Add the trader locations to VPPMap (if used)
 ```json
 Example for VPPMapConfig.json
-
 {
 	"M_MARKER_NAME": "Trader Zone One",
 	"M_ICON_PATH": "VanillaPPMap\\GUI\\Textures\\CustomMapIcons\\waypointeditor_CA.paa",
