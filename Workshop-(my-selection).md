@@ -37,3 +37,10 @@ The following mods seem to be a good basic for a real survival feeling in DayZ, 
   - [DZR Disinfect by Boiling](https://steamcommunity.com/sharedfiles/filedetails/?id=2801107536)
 
 * [SimpleMatch](https://steamcommunity.com/sharedfiles/filedetails/?id=2848676009) including a nice candle :-)
+
+* Workshops by Zenarchist:
+  - [ZenOpenCansRock](https://steamcommunity.com/sharedfiles/filedetails/?id=2854695336)
+  - [Zen's Persistent Trees](https://steamcommunity.com/sharedfiles/filedetails/?id=2905487932)
+  - [Zen's Firewood Piles](https://steamcommunity.com/sharedfiles/filedetails/?id=2877877368)
+  - [ZenVirus](https://steamcommunity.com/sharedfiles/filedetails/?id=2822531337)
+  - [ZenLeftovers](https://steamcommunity.com/sharedfiles/filedetails/?id=2793619401)
