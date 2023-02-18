@@ -4,4 +4,36 @@ This is a unsorted list of workshops I have at least tested (see "Outtakes" for 
 
 Some workshops are not listed here, but in the description of the installation&configuration of specific map versions (like "Winter on Chernarus", etc.)
 
-## 
+## Real Survival, Role Play
+
+The following mods seem to be a good basic for a real survival feeling in DayZ, or for role playing:
+
+* Workshops by Dumpgrah:
+
+  - [Ammo Making](https://steamcommunity.com/sharedfiles/filedetails/?id=2834392060)
+  - [Metallurgy Forging](https://steamcommunity.com/sharedfiles/filedetails/?id=2279476398)
+  - [Tanning & Leather Working](https://steamcommunity.com/sharedfiles/filedetails/?id=2382476310)
+
+* [Vanilla++ Tanning & Coloring](https://steamcommunity.com/sharedfiles/filedetails/?id=2503521333)
+
+* [Zeroy-FishingZ](https://steamcommunity.com/sharedfiles/filedetails/?id=1850623448)
+
+* [Namalsk_Igloo](https://steamcommunity.com/sharedfiles/filedetails/?id=2306929525)
+
+* [Raft](https://steamcommunity.com/sharedfiles/filedetails/?id=2668520000)
+
+* [FarmingPlus 2.0](https://steamcommunity.com/sharedfiles/filedetails/?id=2728880040)
+
+* [VIRUS](https://steamcommunity.com/sharedfiles/filedetails/?id=1674233729) or [ZenVirus](https://steamcommunity.com/sharedfiles/filedetails/?id=2822531337)
+
+* Workshops by BoomLay
+  - [BoomLay's Things](https://steamcommunity.com/sharedfiles/filedetails/?id=2860643107)
+  - [Boomlay's Cr]aftables](https://steamcommunity.com/sharedfiles/filedetails/?id=2850695680)
+
+* [RaG_BeeHive](https://steamcommunity.com/sharedfiles/filedetails/?id=2879040969)
+
+* Workshops by DZR
+  - [DZR Rags by hands](https://steamcommunity.com/sharedfiles/filedetails/?id=2647375545)
+  - [DZR Disinfect by Boiling](https://steamcommunity.com/sharedfiles/filedetails/?id=2801107536)
+
+* [SimpleMatch](https://steamcommunity.com/sharedfiles/filedetails/?id=2848676009) including a nice candle :-)
