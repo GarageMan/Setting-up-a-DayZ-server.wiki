@@ -44,3 +44,4 @@ The following mods seem to be a good basic for a real survival feeling in DayZ, 
   - [Zen's Firewood Piles](https://steamcommunity.com/sharedfiles/filedetails/?id=2877877368)
   - [ZenVirus](https://steamcommunity.com/sharedfiles/filedetails/?id=2822531337)
   - [ZenLeftovers](https://steamcommunity.com/sharedfiles/filedetails/?id=2793619401)
+  - [ZenSleep](https://steamcommunity.com/sharedfiles/filedetails/?id=2799531123)
