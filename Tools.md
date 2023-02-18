@@ -83,8 +83,6 @@ PBO Manager x.1.4 beta, https://native-network.net/downloads/file/6-pbo-manager-
 
 DayZ Editor is a workshop, which has to be installed on the client side!
 
-## With the DayZ Editor objects can be deleted from the map - these deletions can be "activated" on the server by running the [DayZ Editor Loader](https://steamcommunity.com/sharedfiles/filedetails/?id=2276010135) workshop on the server. 
-
 ## Placing new objects, creating locations
 
 Use only static object (buildings, wallls, grounds, trees, etc.). Note, that weapons, food, clothing mostly exist in two variants, the static one (not interactable) and the "usable" ones. For decoration, only use the static objects!
@@ -102,18 +100,17 @@ Use only static object (buildings, wallls, grounds, trees, etc.). Note, that wea
 
 * [BuilderItems](https://steamcommunity.com/sharedfiles/filedetails/?id=1565871491)
 
+## Recommended workshops:
 * I am using the additional mods [Forever_Lights_and_Campfires
 ](https://steamcommunity.com/sharedfiles/filedetails/?id=1890912719) and [StreetLighting](https://steamcommunity.com/sharedfiles/filedetails/?id=1861070364) with static objects.
-
-Namalsk, Banov, Deer Isle, etc: Load the mod (Namalsk: only the isle!) and all mods listed above!
-
-## Recommended workshops:
 
 * [BuildingsMegaModPack](https://steamcommunity.com/sharedfiles/filedetails/?id=2307297070)
   – Starlv provides a lot more [workshops](https://steamcommunity.com/profiles/76561198119313776/myworkshopfiles/?appid=221100)!!
 
-* [DayZ-Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=2116151222) 
+## [DayZ Editor Loader](https://steamcommunity.com/sharedfiles/filedetails/?id=2276010135]
 
-  - Adds tons of new content and additional mechanics
+On the first run of that workshop the folder `EditorFiles` will be created in the current mission folder:
 
-==> It is possible to install only parts of that framework (e.g. Expansion market).
+![image](https://user-images.githubusercontent.com/1233021/219867762-5fb4f75c-26b2-4b43-b437-7282608e8771.png)
+
+Copy&paste your `dze` files you wish to be "activated" into that folder.
