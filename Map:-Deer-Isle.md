@@ -49,3 +49,8 @@ Requires:
 This mod overrides Deer Isle's Sat Map, surfaces, and vegetation.
 
 All weather effects, assets retextures, etc. are handled by Winter Chernarus & Winter Livonia.
+
+## DayZED - A Deer Isle database editor
+DayZED is a tool which I coded for myselfe while modding on the map - to make some things just easier and quicker. Its main purpose is to do massive database changes at once with just a few clicks -> Aka "Loot Editor" of the typex.xml. All other functions/tools within it are very basic and not recommended for "pro editing". DayZED only offers tools which i needed at a special point while modding Deerisle - which i am willing to share. I just added stuff what I've needed. 
+Its available ONLY for Deerisle-Patreons.
+
