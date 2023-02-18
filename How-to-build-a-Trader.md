@@ -6,16 +6,24 @@ The basis for each trader is (my recommendation) [Dr. Jones Trader workshop](htt
 
 Check these videos on Youtube for further information on trader building:
 
-https://youtu.be/bDPoQ8BeGlg
+* [Dr. J0nes](https://youtu.be/WiYCyqA6vn4)
 
-https://www.youtube.com/watch?v=EKiq-ZJLGFI&ab_channel=TheGamingChief
+* [DonSibleyGames](https://youtu.be/bDPoQ8BeGlg)
+
+* [TheGamingChief](https://youtu.be/EKiq-ZJLGFI)
 
 Some tips on custom objects: https://github.com/Arkensor/DayZCommunityOfflineMode/wiki/Add-custom-objects-to-your-server-or-mission
 
 You have to do 2 basic things:
 
 # 1. Install the trader on your server.
-The first run of that mod will create a folder called `Trader` in your server profile folder (e.g. `/config on Nitrado`).
+Copy&paste the workshop to your server. Do not forget to copy&paste the key.
+
+Copy&paste the folder `/Trader` from the directory `/ServerProfileFolder` in the workshop to your server's profil folder:
+
+![image](https://user-images.githubusercontent.com/1233021/219882627-54851b68-c444-40c4-a394-b954e1f972d7.png)
+
+That folder contains the configuration files.
 
 # 2. Configure the trader object files
 Use the DayZ Editor to create a trader location by putting together different items/objects from the standard library (prefix `Land_`), or by adding workshops like:
