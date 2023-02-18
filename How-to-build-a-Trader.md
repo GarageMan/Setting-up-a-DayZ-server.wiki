@@ -189,22 +189,15 @@ Below the bots definitions you will find the environment objects:
 ```
 You do not have to enter that data - instead you can load a `.dze`-file using the DayZEditor Loader, which makes it much easier!
 
-# 3. Define the trader catalogues (Which trader/person sells which objects/items at which prices?)
-
-Each trader is represented by a bot, which can be interacted with in a defined radius.
-
-## Add a currency
-
-## Add a banking system (ATMs)
-
 ## Add the trader locations to VPPMap (if used)
+If you are using the workshop `VPPmap` you should add the locaation of your traders/market places to that config file:
 ```json
 Example for VPPMapConfig.json
 {
-	"M_MARKER_NAME": "Trader Zone One",
+	"M_MARKER_NAME": "Market Place Green Mountain",
 	"M_ICON_PATH": "VanillaPPMap\\GUI\\Textures\\CustomMapIcons\\waypointeditor_CA.paa",
 	"M_COLOR": [
-				139,	
+		139,	
 		0,
 		0
 	],
@@ -217,6 +210,14 @@ Example for VPPMapConfig.json
 	"M_IS_3D_ACTIVE": 1
 },
 ```
+
+# 3. Define the trader catalogues (Which trader/person sells which objects/items at which prices?)
+
+Each trader is represented by a bot, which can be interacted with in a defined radius.
+
+## Add a currency
+
+## Add a banking system (ATMs)
 
 ## Remove trash from your trader locations
 Players are allways leaving trash, e.g. paper from ammo packs. 
