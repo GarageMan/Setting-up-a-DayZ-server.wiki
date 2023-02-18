@@ -14,7 +14,11 @@ Check these videos on Youtube for further information on trader building:
 
 Some tips on custom objects: https://github.com/Arkensor/DayZCommunityOfflineMode/wiki/Add-custom-objects-to-your-server-or-mission
 
-You have to do 2 basic things:
+You have to do 3 basic things:
+
+1. Install the workshop "Trader"
+2. Design the trader location(s)
+3. Define the trader catalogues (Which trader/person sells which objects/items at which prices?)
 
 # 1. Install the trader on your server.
 Copy&paste the workshop to your server. Do not forget to copy&paste the key.
@@ -25,7 +29,10 @@ Copy&paste the folder `/Trader` from the directory `/ServerProfileFolder` in the
 
 That folder contains the configuration files.
 
-# 2. Configure the trader object files
+# 2. Design the trader location(s) 
+## Design the trader environment
+There can be more than one trader location, each of it with at least on trading person.
+
 Use the DayZ Editor to create a trader location by putting together different items/objects from the standard library (prefix `Land_`), or by adding workshops like:
 
 * [BuilderItems](https://steamcommunity.com/sharedfiles/filedetails/?id=1565871491), prefix is `bldr_`
@@ -41,9 +48,11 @@ Use the DayZ Editor to create a trader location by putting together different it
 * etc.
 
 ## Trader location and trader objects (the environment)
-Each trader location consits of at least on trading person. There can be more than one trader location, each of it with at least on trading person.
+Each trader location consits of at least one trading person.
+Use the DayZ Editor to locate the position(s) of the trading "persons", and export that data as json. That data will be used later.
 
-## Traders portfolios
+# 3. Define the trader catalogues (Which trader/person sells which objects/items at which prices?)
+
 Each trader is represented by a bot, which can be interacted with in a defined radius.
 
 ## Add a currency
