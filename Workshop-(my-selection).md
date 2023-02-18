@@ -4,6 +4,39 @@ This is a unsorted list of workshops I have at least tested (see "Outtakes" for 
 
 Some workshops are not listed here, but in the description of the installation&configuration of specific map versions (like "Winter on Chernarus", etc.)
 
+## Basic workshops
+
+* [CF Community Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=1559212036)
+
+* [DF Dabs Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2307022759)
+
+* [CFtools, Gamelabs](https://steamcommunity.com/sharedfiles/filedetails/?id=2464526692)
+
+For the installation, create a file called `gamelabs.cfg` in your profiles directory. Do not add any additional file extensions. 
+
+Inside this file, put following JSON configuration:
+```json
+{
+	"debugEnabled": 0,
+	"connectionVerification": 1,
+	"serverId": "Server-Id",
+	"apiKey": "API-Key",
+        "preventDynamicItemPopulation": false
+}
+```
+Replace the Server-Id and API-Key placeholders with your appropiate API information.
+
+![image](https://user-images.githubusercontent.com/1233021/219865090-91256d6e-7475-4557-a94e-963b91264e3e.png)
+
+
+* []()
+
+* []()
+
+* []()
+
+* []()
+
 ## Real Survival, Role Play
 
 The following mods seem to be a good basic for a real survival feeling in DayZ, or for role playing:
