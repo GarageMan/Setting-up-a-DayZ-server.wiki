@@ -211,13 +211,15 @@ Example for VPPMapConfig.json
 },
 ```
 
-# 3. Define the trader catalogues (Which trader/person sells which objects/items at which prices?)
-
-Each trader is represented by a bot, which can be interacted with in a defined radius.
+# 3. Polishing the market places and trading process
 
 ## Add a currency
+Yes, you will need money (bugs) for trading. Rubles as the russian currency are my favourit, but you can take US dollars etc., to.
+
+[MoneyMod(Trader)](https://steamcommunity.com/sharedfiles/filedetails/?id=1604607078)
 
 ## Add a banking system (ATMs)
+You do not like to bunker your bugs at home? Us a banking system with ATMs (which you position at the market places, or in some of the towns?)
 
 ## Remove trash from your trader locations
 Players are allways leaving trash, e.g. paper from ammo packs. 
@@ -240,5 +242,7 @@ At least that paper can be "automatically" removed by setting the lifetime for p
 ...
 ```
 
-# Trader Plus
+# [TraderPlus](https://steamcommunity.com/sharedfiles/filedetails/?id=2458896948)
+
+# [LayoutTrader](https://steamcommunity.com/sharedfiles/filedetails/?id=2251677907)
 
