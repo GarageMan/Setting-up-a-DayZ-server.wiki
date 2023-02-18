@@ -60,14 +60,17 @@ C++ und DirectX werden installiert, was zu einer Fehlermeldung führen kann, wen
 # PboProject by Mikero
 
 **Read the documentation first!!!** 
-The PboProject needs other DLLs to be downloaded!
 
-https://mikero.bytex.digital/Downloads
+The PboProject needs other DLLs to be downloaded: https://mikero.bytex.digital/Downloads
 
-This tool also requires:
+Also required are:
+
 * depbo.dll
+
 * deogg.dll
+
 * makepbo.exe
+
 * rapify.exe
 
 ![image](https://user-images.githubusercontent.com/1233021/209944912-7a3ef619-57a5-4714-aa39-b6d9a48ff060.png)
@@ -78,10 +81,13 @@ PBO Manager x.1.4 beta, https://native-network.net/downloads/file/6-pbo-manager-
 
 # DayZ Editor ([2250764298](https://steamcommunity.com/sharedfiles/filedetails/?id=2250764298))
 
-Mit dem DayZ Editor können – anders als mit [VPPAdmintools](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/_new#_@VPPAdminTools_(1828439124)) – vorhandene Objekte gelöscht und damit ersetzt werden (Vgl. [@Streetlighing](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/_new#_@StreetLighting_(1861070364))) – auch ganze Oberflächen (Brushing) ausgetauscht werden.
-Es sollten nur Objekte verwendet werden, die statisch sind (Gebäude, Wände, Untergründe), womit ich meine: Keine Waffen, Kleidungsstücke – außer vbldr-flagged (diese sind nur Dekorationsobjekte)!
-Der DayZ Editor ist ein Workshop, der – wie gewohnt – „installiert“ werden muss.
-Über den [Day Editor Loader](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/_new#_@DayZ_Editor_Loader) können Objekte gespawnt, aber auch gelöscht werden!! Aufpassen, denn nutzbare Objekte (sagen wir ein Beil) kann auch aufgenommen werden! Zur Schau stellen solltest du somit nur nicht-nutzbare Objekte, sonst sind sie schnell weg 😉
+DayZ Editor is a workshop, which has to be installed on the client side!
+
+## With the DayZ Editor objects can be deleted from the map - these deletions can be "activated" on the server by running the [DayZ Editor Loader](https://steamcommunity.com/sharedfiles/filedetails/?id=2276010135) workshop on the server. 
+
+## Placing new objects, creating locations
+
+Use only static object (buildings, wallls, grounds, trees, etc.). Note, that weapons, food, clothing mostly exist in two variants, the static one (not interactable) and the "usable" ones. For decoration, only use the static objects!
 
 * [Github-Link](https://github.com/InclementDab/DayZ-Editor/wiki)
 
@@ -89,23 +95,25 @@ Der DayZ Editor ist ein Workshop, der – wie gewohnt – „installiert“ werd
 
 * [Tutorial on Youtube](https://youtu.be/uAytoN0lntY)	
 
-## Voraussetzungen
-* @DabsFramework ([2545327648](https://steamcommunity.com/sharedfiles/filedetails/?id=2545327648))
+## Requirements
+* [DabsFramework](https://steamcommunity.com/sharedfiles/filedetails/?id=2545327648)
 
-* @[CF/Community Framework](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/_new#_@CF_(1559212036))
+* [CF/Community Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=1559212036)
 
-* @BuilderItems ([1565871491](https://steamcommunity.com/sharedfiles/filedetails/?id=1565871491))
+* [BuilderItems](https://steamcommunity.com/sharedfiles/filedetails/?id=1565871491)
 
-
-* Ich verwende zusätzlich die Mods [@FBF](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/_new#_@FBF/Forever_Lights_and_Campfires_() und [@Streelighting](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/_new#_@StreetLighting_(1861070364)_1), da diese rein statische Elemente enthalten.
+* I am using the additional mods [Forever_Lights_and_Campfires
+](https://steamcommunity.com/sharedfiles/filedetails/?id=1890912719) and [StreetLighting](https://steamcommunity.com/sharedfiles/filedetails/?id=1861070364) with static objects.
 
 Namalsk, Banov, Deer Isle, etc: Load the mod (Namalsk: only the isle!) and all mods listed above!
 
-## Empfohlene weitere Workshops:
+## Recommended workshops:
 
-* @BuildingsMegaModPack [2307297070](https://steamcommunity.com/sharedfiles/filedetails/?id=2307297070) – Starlv hat noch [viel mehr Workshops](https://steamcommunity.com/profiles/76561198119313776/myworkshopfiles/?appid=221100)!!
+* [BuildingsMegaModPack](https://steamcommunity.com/sharedfiles/filedetails/?id=2307297070)
+  – Starlv provides a lot more [workshops](https://steamcommunity.com/profiles/76561198119313776/myworkshopfiles/?appid=221100)!!
 
-* @DayZ-Expansion [2116151222](https://steamcommunity.com/sharedfiles/filedetails/?id=2116151222) (last update: 18.10.2022, v1.19)
-Adds tons of new content and additional mechanics
+* [DayZ-Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=2116151222) 
 
-==> Von diesem Framework können auch nur Teile installiert/genutzt werden, so z.B. der Expansion-Market
+  - Adds tons of new content and additional mechanics
+
+==> It is possible to install only parts of that framework (e.g. Expansion market).
