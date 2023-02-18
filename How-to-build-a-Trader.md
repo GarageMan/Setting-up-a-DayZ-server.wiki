@@ -30,6 +30,73 @@ Copy&paste the folder `/Trader` from the directory `/ServerProfileFolder` in the
 That folder contains the configuration files.
 
 # 2. Design the trader location(s) 
+## Decide about the trader config
+
+Ask your self, how many trading locations you would like to have, and what the trading persons should sell at these traders.
+
+Each trader (the person) has an unique ID, starting with 0, and a trader name.
+Each trader "holds" different categories - but you can have the same category at different traders. Plan wisely, because the configuration for all the categories and traders have to be maintained!
+
+The following table shall describe a bit better what the structure of the file `TraderConfig.txt`is:
+
+| Trader | ID | categories |
+| --- | --- | --- |
+| Consume Trader | 0 | Vegetables |
+| | | Packaged Food |
+| | | Meat |
+| | | Animal Parts |
+| | | Drinks |
+| | | Medical Supplies |
+| | | Medications |
+| | | Money Exchange |
+| Misc Trade | 1 | Tools (small) |
+| | | Tools (big) |
+| | | Electronics |
+| | | Fire & Lights |
+| | | Cooking & Hunting Supplies |
+| | | Hardware Supplies |
+| | | Seeds & Lime |
+| | | Fluffy Pets <3 |
+| Weapon trader | 2 | Melee |
+| | | Sidearms |
+| | | Rifles |
+| | | Shotguns |
+| | | Submachine Guns |
+| | | Assault Rifles |
+| | | Sniper Rifles  |
+| | | Grenades
+| Weapon Supplies | 3 | Ammunition |
+| | | Magazines |
+| | | Handguards |
+| | | Buttstocks |
+| | | Optics |
+| | | Supressors |
+| | | Compensators |
+| | | Bayonets |
+| | | Flashlights |
+| Clothing Trader | 4 | Glasses |
+| | | Armbands |
+| | | Gloves |
+| | | Hats & Caps |
+| | | Helmets |
+| | | Masks |
+| | | Shirts |
+| | | Hoodies & Sweater |
+| | | Vests |
+| | | Jackets & Coats |
+| | | Skirts & Dresses |
+| | | Pants |
+| | | Shoes & Boots |
+| | | Ghillie |
+| | | Holster & Pouches |
+| | | Belt |
+| | | Bags |
+| Vehicles Trader | 5 | Vehicles |
+| | | Vehicle Parts |
+| | | Keys |
+
+So, why is it important to wisely set up the trader configuration? It is becaus you have to devide any types.xml or classnames from any workshop/mod you are using on your server by all of the categories you define. You clearly have to understand which item in all of the types.xml or classnames is of which category. Not an easy initial job - but a more harder job for the maintanence of the trader configuration due to changes in the workshops (new items, etc.)
+
 ## Design the trader environment
 There can be more than one trader location, each of it with at least on trading person.
 
@@ -50,6 +117,77 @@ Use the DayZ Editor to create a trader location by putting together different it
 ## Trader location and trader objects (the environment)
 Each trader location consits of at least one trading person.
 Use the DayZ Editor to locate the position(s) of the trading "persons", and export that data as json. That data will be used later.
+
+The data to be extracted from the trader location will be used in the file `TraderObjects.txt`, thouhg I am not using the DayZ Editor Loader to load the trader objects instead of adding the object names and locations into the `TraderObjects.txt`.
+
+The only thing I am using the `TraderObjects.txt` for is the definition of the TraderMarkerPosition, the TraderMarkerSafezone (at least 2 trading persons will result in overlapping safetone circles! A trading person hat a safezone, not the market it self!!)
+
+Looking into the first lines of the default configuration in `TraderObjects.txt` we see the configuration of the Greenmounten market:
+```
+// Green Mountain:
+
+<TraderMarker> 			0 						// Trader ID, that is the Consume Trader
+<TraderMarkerPosition>	3699.27,    	402.13,     	5967.91 		// Coordinate X, Coordinate Y, Coordinate Z
+<TraderMarkerSafezone>	80							// Safezone Radius
+
+<TraderMarker> 			1						// The Misc Trader
+<TraderMarkerPosition>	3691.41,    	402.074,    	4998.47
+<TraderMarkerSafezone>	80
+
+<TraderMarker> 			2						// The Weapon Trader
+<TraderMarkerPosition>	3708.71,    	403.153,    	5974.79
+<TraderMarkerSafezone>	80
+
+<TraderMarker> 			3						// The Weapon Supplies Trader
+<TraderMarkerPosition>	3707.46,    	403.153,    	5973.3
+<TraderMarkerSafezone>	80
+
+<TraderMarker> 			4						// The Clothing Trader
+<TraderMarkerPosition>	3703.56,	402.345,	6009.53
+<TraderMarkerSafezone>	30
+
+<TraderMarker> 			5						// The Vehicles Trader
+<TraderMarkerPosition>	3723.84,	402.012,	5990.04
+<TraderMarkerSafezone>	30
+<VehicleSpawn>		3719.71,	402.012,	5994.85		// Vehicle Spawnpoint for Trader; 
+										// Coordinate X, Coordinate Y, Coordinate Z (optional)
+<VehicleSpawnOri>	-42,		0,		0		
+```
+
+Some lines below the configuration of the market places you will find the definition of the objects to spawn (which are the bots and the items like tables, etc.):
+```
+// ------------------------------------------------------ Objects to Spawn ------------------------------------------------------
+// Green Mountain:
+
+<Object> 		SurvivorF_Irena						// Classname
+<ObjectPosition>	3699.27,    402.13,     5967.91				// Coordinate X, Coordinate Y, Coordinate Z
+<ObjectOrientation>	-13.234265, 0,			0			// The orientation: Yaw, Pitch, Roll
+//<ObjectAttachment>	NPC_DUMMY						// Add this if you are using an non Character Object for an Trader 
+										// (like Vending Machines, etc.). 
+										// It is needed to make the User Action for the Trading Menu work.
+<ObjectAttachment>	BoxCerealCrunchin					// These are here clothes and equipment.
+<ObjectAttachment>	SurgicalGloves_White
+<ObjectAttachment>	Bandana_Polkapattern
+<ObjectAttachment>	MiniDress_PinkChecker
+<ObjectAttachment>	DressShoes_White
+
+followed by more bots.
+...
+```
+
+Below the bots definitions you will find the environment objects:
+```
+<Object>		Land_FuelStation_Build
+<ObjectPosition>	3693.1,		403.612, 	5998.32
+<ObjectOrientation>	-23.000992, 	0,		0
+ 
+<Object>		Land_Lunapark_Shooting_Gallery
+<ObjectPosition>	3707.49,	403.612,	5974.74
+<ObjectOrientation>	39.997997,	0,		0
+
+... etc.
+```
+You do not have to enter that data - instead you can load a `.dze`-file using the DayZEditor Loader, which makes it much easier!
 
 # 3. Define the trader catalogues (Which trader/person sells which objects/items at which prices?)
 
