@@ -1,5 +1,23 @@
 All about installing and configuring Deer Isle
 
+https://deerisle-wiki.jimdosite.com/
+https://deerisle-wiki.jimdosite.com/mapinfo-und-reallifelocations/
+https://github.com/CypherMediaGIT/DayZCommunityOfflineMode-DeerIsle-Edition
+
+Files: https://github.com/CypherMediaGIT/DayZCommunityOfflineMode-DeerIsle-Edition
+
+It seems to be the server files have been not updated sind Dayz 1.18...
+
+## Spawn tiers
+
+![image](https://user-images.githubusercontent.com/1233021/219866501-cbdea36e-a385-4c14-a6b3-9590130ee15b.png)
+
+## Required workshops
+
+* [CF, Community Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=1559212036)
+
+
+
 ## Roadsigns for Deer Isle
 https://steamcommunity.com/sharedfiles/filedetails/?id=2681401910
 
