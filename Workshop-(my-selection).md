@@ -47,3 +47,10 @@ The following mods seem to be a good basic for a real survival feeling in DayZ, 
   - [ZenSleep](https://steamcommunity.com/sharedfiles/filedetails/?id=2799531123)
 
 * [GarbageSearch](https://steamcommunity.com/sharedfiles/filedetails/?id=2208230845)
+
+* Workshops by Hunterz
+  - [Treasure](https://steamcommunity.com/sharedfiles/filedetails/?id=1982919196) plus [TreasurePhotos](https://steamcommunity.com/sharedfiles/filedetails/?id=2098595838)
+  - [Search For Loot](https://steamcommunity.com/sharedfiles/filedetails/?id=2863278667)
+  - [SpawnerBubaku](https://steamcommunity.com/sharedfiles/filedetails/?id=2482312670) - Zombies spawning at unexpected places!!
+
+* [RaG_ChickenCoop](https://steamcommunity.com/sharedfiles/filedetails/?id=1982919196)
