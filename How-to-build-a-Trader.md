@@ -214,9 +214,31 @@ Example for VPPMapConfig.json
 # 3. Polishing the market places and trading process
 
 ## Add a currency
-Yes, you will need money (bugs) for trading. Rubles as the russian currency are my favourit, but you can take US dollars etc., to.
+Yes, you will need money for trading. Rubles as the russian currency are my favourite, but you can take US dollars etc., to.
 
-[MoneyMod(Trader)](https://steamcommunity.com/sharedfiles/filedetails/?id=1604607078)
+Before thinking about adding an other mod for currency: The Trader-mod includes one currency, Russian rubles! If you would like to have a different currency consider about sign up for a workshop like [MoneyMod(Trader)](https://steamcommunity.com/sharedfiles/filedetails/?id=1604607078).
+
+Add the included (Russian) currency to the loottable by just loading that trader_currency_types.xml with the `cfgeconomycore.xml`:
+```xml
+	<type name="MoneyRuble1">
+		<nominal>150</nominal>
+		<lifetime>7200</lifetime>
+		<restock>0</restock>
+		<min>100</min>
+		<quantmin>1</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="tools"/>
+		<tag name="shelves"/>
+		<usage name="Town"/>
+		<usage name="Village"/>
+		<usage name="Hunting"/>
+	</type>
+	<type name="MoneyRuble5">
+		<nominal>150</nominal>
+... etc.
+```
 
 ## Add a banking system (ATMs)
 You do not like to bunker your bugs at home? Us a banking system with ATMs (which you position at the market places, or in some of the towns?)
