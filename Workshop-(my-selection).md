@@ -189,6 +189,16 @@ https://github.com/GarageMan/Namalsk-Map-for-workshop-Heatmap
 
 ## Stuff
 
+### More Food
+
+### CJ185 More Items
+
+### Collectable items
+
+### NBC case
+
+### Additional Medic Supplies
+
 ### [Much Stuff Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1991570984)
 
 MuchStuffPack is a collection of melee weapons, furniture items, retextures and much more.
@@ -205,17 +215,53 @@ This is an itempack adding a plethora of new items to DayZ, all models and textu
 
 ## Weapons
 
-* []()
+### Immersive NVG
 
-* []()
+### Ammunition Expansion
 
-* []()
+### Advanced Weapon Scopes
 
-* []()
+### EDO Weapons
+
+### ER7 Gauss Rifle
 
 ## Clothing
 
+### Clothing Inventory Fix
+
+### Bloody Nightmare Winter Camo Sets 
+
+### LoftD Mod GR Clothes Pack
+
+### Modular Vest System
+
+#### MVS Winter Camo
+
+### Namalsk Clothing Expansion
+
+## Animals and other creatures
+
+### DayRats, Otter, Rabbits, Ravens, ...
+
+### dbo creatures
+
+### EVR Zombies
+
+### Designators
+
 ## Environment
+
+### dbo surface Namalsk
+
+## Base Building
+
+### BBP
+
+### Building Fortification
+
+### Codelock
+
+### Build Anywhere
 
 ## Real Survival, Role Play
 
