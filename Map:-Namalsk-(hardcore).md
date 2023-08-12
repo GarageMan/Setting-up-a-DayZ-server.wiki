@@ -29,6 +29,8 @@ The basis of my trader is the data created by [Krylor](https://steamcommunity.co
 
 ![image](https://user-images.githubusercontent.com/1233021/218260443-5456dfa8-52f9-47db-bda7-a23ad3293a31.png)
 
+5. I removed the (one) Zombie spawn point from zombie_territories.xml. Read more about that in that [chapter](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/How-to-build-a-Trader#an-example)
+
 5. Stop the server.
 
 6. Drag the .dze files from the DayZ Editor working directory on your client and drop it in that new folder `EditorFiles` on your server.
