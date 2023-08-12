@@ -189,6 +189,8 @@ Below the bots definitions you will find the environment objects:
 ```
 You do not have to enter that data - instead you can load a `.dze`-file using the DayZEditor Loader, which makes it much easier!
 
+## An Example
+
 The following lines describe the choices I made on Namalsk:
 
 **Vanilla:**
