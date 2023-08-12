@@ -189,6 +189,61 @@ Below the bots definitions you will find the environment objects:
 ```
 You do not have to enter that data - instead you can load a `.dze`-file using the DayZEditor Loader, which makes it much easier!
 
+The following lines describe the choices I made on Namalsk:
+
+**Vanilla:**
+
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/514d543f-4850-4693-86a4-5db5cd50d324)
+
+**My choise:**
+
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/f73dbbab-533d-4cba-b1c8-c0cf5cca954d)
+
+Iam using the DayZ Editor to setup the buildings, objects like tables, decoration, and to delete objects not wanted in that space.
+
+### Deleting buildings
+Deleting objects can be performed very well by creating a dze-file, which than has to be loaded by the DayZ Editor Loader. That workshop deletes the objects.
+
+### Removing loot spawn
+To remove the spawn points which may exist for the buildings deleted, I collected the positions of the objects by dublicating each object (to be deleted) by pressing CTRL-C while pointing on it in the DayZ Editor, and than positioning these on the original object. So, I got the positions of each object to be deleted in X, Y and Z.
+
+I than compare the object names and the relating coordinates with findings in the mapgrouppos.xml (just by searching for the building names. All buildings/objects in an area are sequental lines in the mapgrouppos.xml). Delete or comment-out the specific lines.
+
+The following are the buildings (with loot spawning!) I have deleted on Tara Isle/Namalsk for my trader:
+
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/ac8ddf1c-2451-4e30-98cd-d99eb0dabb25)
+
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/435e9d8e-0e07-4ee7-b200-39ab98128f54)
+
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/abcc0d36-09db-41ef-bbd9-6c219b985508)
+
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/64b20ccb-2b93-4e43-ba44-6689c0ce5ab5)
+
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/41f94896-c2c9-4cdb-b6db-c3e558c5a977)
+
+Comparing the object names (Land_Workshop4, Land_Workshop2, Land_Shed_W6, Land_Shed_Closed, and Land_Sawmill_Illuminanttower) with the mapgrouppos.xml entries led me to the following lines:
+
+```xml
+	<group name="Land_Workshop2" pos="7259.395996 239.348907 7022.539551" rpy="-0.013943 0.024255 -119.892105" a="-150.107880" />
+	<group name="Land_Shed_W6" pos="7279.131836 240.109543 7040.708496" rpy="-0.000000 0.000000 154.537323" a="-64.537331" />
+	<group name="Land_Shed_Closed" pos="7272.294434 244.105789 7061.159668" rpy="-0.000000 0.000000 154.105789" a="-64.105797" />
+	<group name="Land_Sawmill_Illuminanttower" pos="7269.695313 248.797791 7074.691406" rpy="-0.000000 0.000000 -25.295294" a="115.295296" />
+	<group name="Land_Workshop4" pos="7256.444824 240.372116 7054.289063" rpy="0.017859 0.008508 -25.473642" a="115.473633" />
+```
+I just commented these lines (instead of deleting them) to avoid loot spawning in.
+
+### Preventing Zombies to spawn in
+Again, a file has to been searched for the Zombies spawning in on Tara Isel at the position of my new trader.
+
+The affectede file is the file zombie_territories.xml.
+
+Due to I know only industrial Zombies are spawning in, the search was easy: Around 7.260 (X) and 7.022 (Y) has to be an entry in the zombie_territories.xml.
+
+That's what I found - and "deleted" by commenting it out:
+
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/be93c42c-09b6-4198-ae50-b45a5c2793d2)
+
+
 ## Add the trader locations to VPPMap (if used)
 If you are using the workshop `VPPmap` you should add the locaation of your traders/market places to that config file:
 ```json
