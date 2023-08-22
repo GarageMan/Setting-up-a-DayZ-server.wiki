@@ -14,6 +14,10 @@
 
 [BBP (Felix Foresight)](https://github.com/FelixForesight2020/BaseBuildingPlus)
 
+[Schana workshops](https://github.com/schana)
+
+[Zen Artist workshops, all open source!](https://github.com/ZenarchistCode)
+
 [Trader+ Wiki](https://traderpluswiki.notion.site/traderpluswiki)
 
 [JSON Formatter & Validator](https://jsonformatter.curiousconcept.com/)
