@@ -59,6 +59,8 @@
 
 [Wiki: Server files for workshop "Nehr's Lada, Namalsk"](https://github.com/GarageMan/Nehr_Lada_Namalsk_Files)
 
+[Wiki: Create a custom knife](https://github.com/GarageMan/create_own_knife.wiki.git)
+
 ***
 
 [Tools](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Tools)
