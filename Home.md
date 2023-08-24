@@ -59,7 +59,7 @@
 
 [Wiki: Server files for workshop "Nehr's Lada, Namalsk"](https://github.com/GarageMan/Nehr_Lada_Namalsk_Files)
 
-[Wiki: Create a custom knife](https://github.com/GarageMan/create_own_knife.wiki.git)
+[Wiki: Create a custom knife](https://github.com/GarageMan/create_own_knife/wiki/Create-a-custom-knife)
 
 ***
 
