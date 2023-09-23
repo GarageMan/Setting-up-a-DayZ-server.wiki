@@ -48,10 +48,9 @@ class Missions
 
  - Copy the key `BANOV.bikey` to the folder **keys**
 
-# Spawn areas on Banov
+# Tier areas on Banov
 
-<img width="500px"
-     src="https://user-images.githubusercontent.com/1233021/210233020-5921a7a0-1f51-4632-984f-16d9d1e3c9b2.png" />
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/fc43f35f-143e-4f2a-8aa9-c1d63c79f175)
 
 # Banov specific tags, flags, categories
 
