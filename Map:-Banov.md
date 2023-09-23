@@ -139,7 +139,7 @@ The original non-emmisive Canon is un-touched. You will have to edit your Types/
 	</type>
 ```
 ## Add more Zombies (Spawnababuka)
-Use the workshop  [SpawnerBubaka](https://steamcommunity.com/sharedfiles/filedetails/?id=2482312670) with the json file posted in the workshop’s comments ([G-Drive](https://drive.google.com/file/d/1TyDGkUA4OS6b8vy0wRV0_2ac9uw0fny_/view?usp=sharing)).
+Use the workshop [SpawnerBubaka](https://steamcommunity.com/sharedfiles/filedetails/?id=2482312670) with the json file posted in the workshop’s comments ([G-Drive](https://drive.google.com/file/d/1TyDGkUA4OS6b8vy0wRV0_2ac9uw0fny_/view?usp=sharing)).
 
 That will add zombie spawns at vey unexpected places on Banov!!! HIGHLY RECOMMENDED BY ME!
 ## Winter on Banov
