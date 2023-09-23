@@ -16,7 +16,7 @@ Coose between regular and harcore (no base building, no cars - see below my advi
 ```
 ...
 serverTimeAcceleration=6;
-serverNightTimeAcceleration=1;
+serverNightTimeAcceleration=2;
 ...
 // the mission
 class Missions
@@ -29,7 +29,7 @@ class Missions
 ...
 ```
 ### My init.c
-```
+```c
 void main()
 {
 	CreateHive();
@@ -109,6 +109,13 @@ Mission CreateCustomMission(string path)
 };
 
 ```
+
+### cfggameplay.xml
+
+### spawntime
+
+### anything else?
+
 ## Increasing the EVR storms etc.
 
 ```
