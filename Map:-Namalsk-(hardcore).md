@@ -476,20 +476,20 @@ I have added loot to be spawned in several objects (like the Zombies, clothing e
 		<item name="dzn_apsi" chance="0.10" >
 			<attachments chance="0.25" >
 				<item name="Battery9V" chance="0.20" />
-				<item name="Battery9V_1" chance="0.27" />				<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_2" chance="0.20" />				<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_3" chance="0.13" />				<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_4" chance="0.07" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_1" chance="0.27" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_2" chance="0.20" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_3" chance="0.13" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_4" chance="0.07" />		<!-- element of workshop "CJ187 More Items" -->
 			</attachments>
 		</item>
 		<item name="dzn_module_card" chance="0.10" />
 		<item name="dzn_detector" chance="0.15" >
 			<attachments chance="0.25" >
 				<item name="Battery9V" chance="0.33" />
-				<item name="Battery9V_1" chance="0.27" />				<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_2" chance="0.20" />				<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_3" chance="0.13" />				<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_4" chance="0.07" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_1" chance="0.27" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_2" chance="0.20" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_3" chance="0.13" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_4" chance="0.07" />		<!-- element of workshop "CJ187 More Items" -->
 			</attachments>
 		</item>
 		<item name="AmmoBox_556x45_20Rnd" chance="0.20" />
@@ -659,10 +659,10 @@ I have added loot to be spawned in several objects (like the Zombies, clothing e
 		<item name="Flashlight" chance="0.05" >
 			<attachments chance="0.25" >
 				<item name="Battery9V" chance="0.33" />
-				<item name="Battery9V_1" chance="0.27" />				<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_2" chance="0.20" />				<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_3" chance="0.13" />				<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_4" chance="0.07" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_1" chance="0.27" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_2" chance="0.20" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_3" chance="0.13" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_4" chance="0.07" />		<!-- element of workshop "CJ187 More Items" -->
 			</attachments>
 		</item>
 		<item name="Rope" chance="0.05" />
@@ -689,28 +689,28 @@ I have added loot to be spawned in several objects (like the Zombies, clothing e
 		<item name="Headtorch_Black" chance="0.133" >
 			<attachments chance="0.25" >
 				<item name="Battery9V" chance="0.33" />
-				<item name="Battery9V_1" chance="0.27" />				<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_2" chance="0.20" />				<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_3" chance="0.13" />				<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_4" chance="0.07" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_1" chance="0.27" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_2" chance="0.20" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_3" chance="0.13" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_4" chance="0.07" />		<!-- element of workshop "CJ187 More Items" -->
 			</attachments>
 		</item>
 		<item name="Headtorch_Grey" chance="0.133" >
 			<attachments chance="0.25" >
 				<item name="Battery9V" chance="0.33" />
-				<item name="Battery9V_1" chance="0.27" />				<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_2" chance="0.20" />				<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_3" chance="0.13" />				<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_4" chance="0.07" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_1" chance="0.27" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_2" chance="0.20" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_3" chance="0.13" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_4" chance="0.07" />		<!-- element of workshop "CJ187 More Items" -->
 			</attachments>
 		</item>
 		<item name="Flashlight" chance="0.067" >
 			<attachments chance="0.25" >
 				<item name="Battery9V" chance="0.33" />
-				<item name="Battery9V_1" chance="0.27" />				<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_2" chance="0.20" />				<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_3" chance="0.13" />				<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_4" chance="0.07" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_1" chance="0.27" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_2" chance="0.20" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_3" chance="0.13" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_4" chance="0.07" />		<!-- element of workshop "CJ187 More Items" -->
 			</attachments>
 		</item>
 		<item name="Rope" chance="0.067" />
@@ -720,10 +720,10 @@ I have added loot to be spawned in several objects (like the Zombies, clothing e
 		<item name="GPSReceiver" chance="0.067" >
 			<attachments chance="0.25" >
 				<item name="Battery9V" chance="0.33" />
-				<item name="Battery9V_1" chance="0.27" />				<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_2" chance="0.20" />				<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_3" chance="0.13" />				<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_4" chance="0.07" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_1" chance="0.27" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_2" chance="0.20" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_3" chance="0.13" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_4" chance="0.07" />		<!-- element of workshop "CJ187 More Items" -->
 			</attachments>
 		</item>
 	</cargo>
@@ -734,19 +734,19 @@ I have added loot to be spawned in several objects (like the Zombies, clothing e
 		<item name="UniversalLight" chance="0.10" >
 			<attachments chance="0.25" >
 				<item name="Battery9V" chance="0.33" />
-				<item name="Battery9V_1" chance="0.27" />				<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_2" chance="0.20" />				<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_3" chance="0.13" />				<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_4" chance="0.07" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_1" chance="0.27" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_2" chance="0.20" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_3" chance="0.13" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_4" chance="0.07" />		<!-- element of workshop "CJ187 More Items" -->
 			</attachments>
 		</item>
 		<item name="TLRLight" chance="0.10" >
 			<attachments chance="0.25" >
 				<item name="Battery9V" chance="0.33" />
-				<item name="Battery9V_1" chance="0.27" />				<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_2" chance="0.20" />				<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_3" chance="0.13" />				<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_4" chance="0.07" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_1" chance="0.27" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_2" chance="0.20" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_3" chance="0.13" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_4" chance="0.07" />		<!-- element of workshop "CJ187 More Items" -->
 			</attachments>
 		</item>
 		<item name="Roadflare" chance="0.20" />
@@ -755,10 +755,10 @@ I have added loot to be spawned in several objects (like the Zombies, clothing e
 		<item name="GPSReceiver" chance="0.10" >
 			<attachments chance="0.25" >
 				<item name="Battery9V" chance="0.33" />
-				<item name="Battery9V_1" chance="0.27" />				<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_2" chance="0.20" />				<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_3" chance="0.13" />				<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_4" chance="0.07" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_1" chance="0.27" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_2" chance="0.20" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_3" chance="0.13" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_4" chance="0.07" />		<!-- element of workshop "CJ187 More Items" -->
 			</attachments>
 		</item>
 	</cargo>
@@ -784,10 +784,10 @@ I have added loot to be spawned in several objects (like the Zombies, clothing e
 		<item name="Flashlight" chance="0.20" >
 			<attachments chance="0.25" >
 				<item name="Battery9V" chance="0.33" />			
-				<item name="Battery9V_1" chance="0.27" />			<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_2" chance="0.20" />			<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_3" chance="0.13" />			<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_4" chance="0.07" />			<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_1" chance="0.27" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_2" chance="0.20" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_3" chance="0.13" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_4" chance="0.07" />		<!-- element of workshop "CJ187 More Items" -->
 			</attachments>
 		</item>
 		<item name="CombatKnife" chance="0.10" />
@@ -934,10 +934,10 @@ I have added loot to be spawned in several objects (like the Zombies, clothing e
 		<item name="StarlightOptic" chance="0.14" >
 			<attachments chance="0.25" >
 				<item name="Battery9V" chance="0.33" />
-				<item name="Battery9V_1" chance="0.27" />				<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_2" chance="0.20" />				<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_3" chance="0.13" />				<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_4" chance="0.07" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_1" chance="0.27" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_2" chance="0.20" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_3" chance="0.13" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_4" chance="0.07" />		<!-- element of workshop "CJ187 More Items" -->
 			</attachments>
 		</item>
 		<item name="KazuarOptic" chance="0.14" />
@@ -1002,7 +1002,7 @@ I have added loot to be spawned in several objects (like the Zombies, clothing e
 	</attachments>
 	<!-- taclights -->
 	
-	<attachments chance="0.25" name="add_a_taclight" >			<!-- all 'add_' under ATTACHMENTS should be renamed with 'attach_' to make the usage clear -->
+	<attachments chance="0.25" name="add_a_taclight" >				<!-- all 'add_' under ATTACHMENTS should be renamed with 'attach_' to make the usage clear -->
 		<item name="UniversalLight" chance="1.00" >
 			<attachments chance="0.25" >
 				<item name="Battery9V" chance="0.33" />
@@ -1133,10 +1133,10 @@ I have added loot to be spawned in several objects (like the Zombies, clothing e
 		<item name="PersonalRadio" chance="1.00" >
 			<attachments chance="0.25" >
 				<item name="Battery9V" chance="0.33" />				
-				<item name="Battery9V_1" chance="0.27" />			<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_2" chance="0.20" />			<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_3" chance="0.13" />			<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_4" chance="0.07" />			<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_1" chance="0.27" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_2" chance="0.20" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_3" chance="0.13" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_4" chance="0.07" />		<!-- element of workshop "CJ187 More Items" -->
 			</attachments>
 		</item>
 	</attachments>
@@ -1151,14 +1151,10 @@ I have added loot to be spawned in several objects (like the Zombies, clothing e
 	
 	<attachments chance="0.25" name="add_a_battery" >
 		<item name="Battery9V" chance="0.33" />
-		<item name="Battery9V_1" chance="0.27" />
-		<!-- element of workshop "CJ187 More Items" -->
-		<item name="Battery9V_2" chance="0.20" />
-		<!-- element of workshop "CJ187 More Items" -->
-		<item name="Battery9V_3" chance="0.13" />
-		<!-- element of workshop "CJ187 More Items" -->
-		<item name="Battery9V_4" chance="0.07" />
-		<!-- element of workshop "CJ187 More Items" -->
+		<item name="Battery9V_1" chance="0.27" />				<!-- element of workshop "CJ187 More Items" -->
+		<item name="Battery9V_2" chance="0.20" />				<!-- element of workshop "CJ187 More Items" -->
+		<item name="Battery9V_3" chance="0.13" />				<!-- element of workshop "CJ187 More Items" -->
+		<item name="Battery9V_4" chance="0.07" />				<!-- element of workshop "CJ187 More Items" -->
 	</attachments>
 	
 	<attachments chance="0.25" name="add_a_military_battery" >
@@ -1292,7 +1288,7 @@ I have added loot to be spawned in several objects (like the Zombies, clothing e
 		<item name="BO_VortexRazor_Black" chance="0.07" />
 		<item name="BO_VortexRazor_Brown" chance="0.07" />
 	</attachments>
-	<attachments chance="0.60" name="BO_pistol_suppressor" >		<!-- was: "pistol" -->
+	<attachments chance="0.60" name="BO_pistol_suppressor" >			<!-- was: "pistol" -->
 		<item name="Pistol_Suppressor" chance="0.33" />
 		<item name="BO_OspreySuppressor" chance="0.33" />
 		<item name="BO_MK23_Suppressor" chance="0.33" />
@@ -1302,19 +1298,19 @@ I have added loot to be spawned in several objects (like the Zombies, clothing e
 		<item name="FNP45_MRDSOptic" chance="0.33" >				<!-- PistolOptic is usable on Deagle, I guess -->
 			<attachments chance="0.25" >
 				<item name="Battery9V" chance="0.33" />
-				<item name="Battery9V_1" chance="0.27" />			<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_2" chance="0.20" />			<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_3" chance="0.13" />			<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_4" chance="0.07" />			<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_1" chance="0.27" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_2" chance="0.20" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_3" chance="0.13" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_4" chance="0.07" />		<!-- element of workshop "CJ187 More Items" -->
 			</attachments>
 		</item>
 		<item name="TLRLight" chance="0.50" >
 			<attachments chance="0.25" >
 				<item name="Battery9V" chance="0.33" />
-				<item name="Battery9V_1" chance="0.27" />			<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_2" chance="0.20" />			<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_3" chance="0.13" />			<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_4" chance="0.07" />			<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_1" chance="0.27" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_2" chance="0.20" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_3" chance="0.13" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_4" chance="0.07" />		<!-- element of workshop "CJ187 More Items" -->
 			</attachments>
 		</item>
 	</attachments>
@@ -1408,7 +1404,7 @@ I added the following required typpes from Chernarus to Namalsk hardcore types.x
 	</type>
     <type name="CableReel">
         <nominal>5</nominal>
-        <lifetime>604800</lifetime>			<!-- persistance = 7 days -->
+        <lifetime>604800</lifetime>				<!-- persistance = 7 days -->
         <restock>0</restock>
         <min>0</min>
         <quantmin>-1</quantmin>
