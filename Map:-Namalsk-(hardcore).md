@@ -1,5 +1,11 @@
 All about installing and configuring Namalsk (hardcore)
 
+# Namalsk unique items
+
+![namalsk](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/0a767766-f5dc-4b4f-9975-d96465c8c1f4)
+
+Source: https://cdn.discordapp.com/attachments/785222119889698837/1154190852839714836/namalsk.png
+
 # Trader on Tara isle 
 
 The basis of my trader is the data created by [Krylor](https://steamcommunity.com/sharedfiles/filedetails/?id=2349107969)Krylor, which I have imported to DayZEditor and modified it a bit:
