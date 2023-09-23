@@ -78,18 +78,21 @@ class CustomMission: MissionServer
 	{
 		player.RemoveAllItems();
 
-		player.GetInventory().CreateInInventory("DC_Starter_Winter_BeanieHat");
-		player.GetInventory().CreateInInventory("DC_Starter_Winter_Hoodie");
-		player.GetInventory().CreateInInventory("DC_Starter_Winter_Jeans");
-		player.GetInventory().CreateInInventory("DC_Starter_Winter_Sneakers");
-		player.GetInventory().CreateInInventory("ImprovisedBag");
-		player.GetInventory().CreateInInventory("TunaCan_Opened");
-		player.GetInventory().CreateInInventory("SodaCan_Kvass");
+		player.GetInventory().CreateInInventory("BeanieHat_Grey_Dovecote");
+		player.GetInventory().CreateInInventory("Hoodie_Dovecote");
+		player.GetInventory().CreateInInventory("Jeans_Grey_Dovecote");
+		player.GetInventory().CreateInInventory("Sneakers_White_Dovecote");
+		player.GetInventory().CreateInInventory("ImpCourierBag_Dovecote");
 		player.GetInventory().CreateInInventory("Heatpack");
 
-		ItemBase knife = player.GetInventory().CreateInInventory("StoneKnife");
+		ItemBase knife = player.GetInventory().CreateInInventory("Stoneknife");
 		ItemBase rags = player.GetInventory().CreateInInventory("Rag");
 		ItemBase watch = player.GetInventory().CreateInInventory("dzn_tool_watch2");
+
+		player.SetQuickBarEntityShortcut(rags, 0, true);
+		player.SetQuickBarEntityShortcut(knife, 1, true);
+		player.SetQuickBarEntityShortcut(watch, 2, true);
+
 		ItemBase pda = player.GetInventory().CreateInInventory("ItemPDA");
 		pda.GetInventory().CreateAttachment("Battery9V");
 
@@ -110,9 +113,9 @@ Mission CreateCustomMission(string path)
 
 ```
 
-### cfggameplay.xml
-
 ### spawntime
+login: 5 sec
+logout: 15 ces
 
 ### anything else?
 
@@ -129,8 +132,98 @@ init.c
 
 ## Workshops required
 
+
 ## Hardcore with base building
 
+I added the following required typpes from Chernarus to Namalsk hardcore types.xml:
+```xml
+
+```
+
+## Add (dynamic) vehicle spawn to Namalsk hardcore
+
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/161c51f4-08b6-4f1a-af5b-97b12a5471d7)
+
+### Adding vehicle parts to the types.xml
+
+```xml
+	<!-- GENERAL VEHICLE PARTS -->
+	<type name="CanisterGasoline">
+		<nominal>25</nominal>
+		<min>22</min>
+		<lifetime>5400</lifetime>
+		<restock>0</restock>
+		<quantmin>-1</quantmin>
+		<quantmax>-1</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="tools" />
+		<tag name="civilian" />
+		<tag name="industrial" />
+	</type>
+	<type name="SparkPlug">
+		<nominal>60</nominal>
+		<lifetime>14400</lifetime>
+		<restock>0</restock>
+		<min>40</min>
+		<quantmin>-1</quantmin>
+		<quantmax>-1</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="tools"/>
+		<tag name="shelves"/>
+		<usage name="Industrial"/>
+	</type>
+	<type name="CarBattery">
+		<nominal>60</nominal>
+		<lifetime>28800</lifetime>
+		<restock>360</restock>
+		<min>40</min>
+		<quantmin>20</quantmin>
+		<quantmax>100</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="tools"/>
+		<usage name="Industrial"/>
+	</type>
+	<type name="CarRadiator">
+		<nominal>60</nominal>
+		<lifetime>28800</lifetime>
+		<restock>0</restock>
+		<min>40</min>
+		<quantmin>-1</quantmin>
+		<quantmax>-1</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="tools"/>
+		<tag name="floor"/>
+		<usage name="Industrial"/>
+	</type>
+   <type name="HeadlightH7">
+		<nominal>0</nominal>
+		<lifetime>14400</lifetime>
+		<restock>0</restock>
+		<min>0</min>
+		<quantmin>-1</quantmin>
+		<quantmax>-1</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
+		<category name="tools"/>
+	</type>
+	<type name="HeadlightH7_Box">
+		<nominal>60</nominal>
+		<lifetime>14400</lifetime>
+		<restock>0</restock>
+		<min>40</min>
+		<quantmin>-1</quantmin>
+		<quantmax>-1</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="tools"/>
+		<tag name="shelves"/>
+		<usage name="Industrial"/>
+	</type>
+```
 
 # Tier zones on Namals (w/o Tier 7 and the planet Lathina)
 
@@ -286,7 +379,6 @@ The following file has been created using the `DayZ Editor` by exporting the dat
 ### cfggameplay.json
 The file **Medical_Tents.json** will be used in the **cfggameplay.json** file. That allows spawning objects.
 Just add the path and filename in the `objectSpawnersArr`:
-
 ```
 "WorldsData":
 	{
