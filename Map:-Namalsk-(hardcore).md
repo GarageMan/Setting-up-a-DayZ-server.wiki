@@ -138,6 +138,8 @@ init.c
 ## Workshops, recommended
 ### Namalsk Redux
 ### GameLabs
+RCON password is stored in the file `BEServer.cfg` in the folder `/battleye`
+
 ### GainZ_Server_FPS_boost
 ### Dovecote_LSSS       - My loading Screen workshopp
 ### Dovecote_ModPack    - My Dovecote item pack
