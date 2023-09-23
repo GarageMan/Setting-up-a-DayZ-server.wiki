@@ -97,9 +97,9 @@ class Missions
 	SeasonalEvent	
 	ContaminatedArea	
 	Historical	
-	Underground	
-
-# Singularity Canon Emmisive
+	Underground
+# Workshops, recommended
+## Singularity Canon Emmisive
 That is a nice workshop provided by AsorryCanadian, adding coloured singularity guns.
 
 https://steamcommunity.com/sharedfiles/filedetails/?id=2911838455
@@ -138,14 +138,11 @@ The original non-emmisive Canon is un-touched. You will have to edit your Types/
 		<usage name="Military"/>
 	</type>
 ```
-# Add more Zombies (Spawnababuka)
-
+## Add more Zombies (Spawnababuka)
 Use the workshop @SpawnerBubaka ([2482312670](https://steamcommunity.com/sharedfiles/filedetails/?id=2482312670)) with the json file posted in the workshop’s comments ([G-Drive](https://drive.google.com/file/d/1TyDGkUA4OS6b8vy0wRV0_2ac9uw0fny_/view?usp=sharing)).
 
 That will add zombie spawns at vey unexpected places on Banov!!! HIGHLY RECOMMENDED BY ME!
-
-# Winter on Banov
-
+## Winter on Banov
 Subscribe to the Steam workshops, and copy/paste the content AND keys to your server.
 
 1. @Winter_Banov ([2599190826](https://steamcommunity.com/sharedfiles/filedetails/?id=2599190826)), 
@@ -155,7 +152,6 @@ Subscribe to the Steam workshops, and copy/paste the content AND keys to your se
 3. @WinterLivonia ([1984446692](https://steamcommunity.com/sharedfiles/filedetails/?id=1984446692)).
 
 Add the workshop names to the starting parameters for your server:
-
 
 I have added `@ColdChernarus` and `@Namalsk_Survival` (plus the **types_dzn.xml** from **Namalsk (hardcore)** with some light modifications for the use on non-Namalsk servers).
 
@@ -184,7 +180,6 @@ I am using the original Namalsk **init.c** instead of the Banov version, and set
 	}
 ...
 ```
-
 I changed the temperatur-settings in **cfggameplay.json**:
 
 ```json
@@ -192,7 +187,7 @@ I changed the temperatur-settings in **cfggameplay.json**:
 		"environmentMaxTemps": [0, -2, 5, 14, 19, 24, 26, 30, 21, 12, 2, -1]
 ```
 
-## @ColdChernarus ([2328820510](https://steamcommunity.com/sharedfiles/filedetails/?id=2328820510))
+### @ColdChernarus ([2328820510)](https://steamcommunity.com/sharedfiles/filedetails/?id=2328820510)
 
 If you're hosting a server with WinterChernarus & NamalskSurvival you need do change the 1s to 0s in the file WinterChernarus.json:
 ```json
