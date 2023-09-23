@@ -1,5 +1,134 @@
 All about installing and configuring Namalsk (hardcore)
 
+# The installation (server side)
+
+[Discord](https://discord.gg/nn3fC4e4) und [Github](https://github.com/SumrakDZN/Namalsk-Server).
+
+[Scalespeeder's installation instructions on Youtube](https://www.youtube.com/watch?v=rQPSYukiS9A&ab_channel=ScalespeederGaming).
+
+## Mission files
+
+Download the latest mission files from [Github](https://github.com/SumrakDZN/Namalsk-Server)
+
+Coose between regular and harcore (no base building, no cars - see below my advice about how to enable it)
+
+### serverDZ.cfg
+```
+...
+serverTimeAcceleration=6;
+serverNightTimeAcceleration=1;
+...
+// the mission
+class Missions
+{
+    class DayZ
+    {
+        template="hardcore.namalsk";
+    };
+};
+...
+```
+### My init.c
+```
+void main()
+{
+	CreateHive();
+	GetHive().InitOffline();
+
+	int year, month, day, hour, minute;
+	GetGame().GetWorld().GetDate( year, month, day, hour, minute );
+
+	if ( month < 12 )
+	{
+		year = 2011;
+		month = 12;
+		day = 21;	<!-- shortest day, can be set to 1 -->
+		GetGame().GetWorld().SetDate( year, month, day, hour, minute );
+	}
+};
+
+class CustomMission: MissionServer
+{
+	override void OnInit()
+	{
+		super.OnInit();
+
+		if ( m_EventManagerServer )
+		{
+			m_EventManagerServer.OnInitServer( true, 550, 1000, 2 );
+			m_EventManagerServer.RegisterEvent( Aurora, 0.85 );
+			m_EventManagerServer.RegisterEvent( Blizzard, 0.5 );
+			m_EventManagerServer.RegisterEvent( ExtremeCold, 0.4 );
+			m_EventManagerServer.RegisterEvent( Snowfall, 0.7 );
+			m_EventManagerServer.RegisterEvent( EVRStorm, 0.6 );
+			m_EventManagerServer.RegisterEvent( HeavyFog, 0.6 );
+		}
+	}
+
+	void SetRandomHealth(EntityAI itemEnt)
+	{
+		if (itemEnt)
+		{
+			float rndHlt = Math.RandomFloat( 0.50, 0.85 );
+			itemEnt.SetHealth01( "", "", rndHlt );
+		}
+	}
+
+	override void StartingEquipSetup(PlayerBase player, bool clothesChosen)
+	{
+		player.RemoveAllItems();
+
+		player.GetInventory().CreateInInventory("DC_Starter_Winter_BeanieHat");
+		player.GetInventory().CreateInInventory("DC_Starter_Winter_Hoodie");
+		player.GetInventory().CreateInInventory("DC_Starter_Winter_Jeans");
+		player.GetInventory().CreateInInventory("DC_Starter_Winter_Sneakers");
+		player.GetInventory().CreateInInventory("ImprovisedBag");
+		player.GetInventory().CreateInInventory("TunaCan_Opened");
+		player.GetInventory().CreateInInventory("SodaCan_Kvass");
+		player.GetInventory().CreateInInventory("Heatpack");
+
+		ItemBase knife = player.GetInventory().CreateInInventory("StoneKnife");
+		ItemBase rags = player.GetInventory().CreateInInventory("Rag");
+		ItemBase watch = player.GetInventory().CreateInInventory("dzn_tool_watch2");
+		ItemBase pda = player.GetInventory().CreateInInventory("ItemPDA");
+		pda.GetInventory().CreateAttachment("Battery9V");
+
+		player.SetQuickBarEntityShortcut(knife, 0, true);
+		player.SetQuickBarEntityShortcut(rags, 1, true);
+		player.SetQuickBarEntityShortcut(pda, 2, true);
+		player.SetQuickBarEntityShortcut(watch, 3, true);
+
+		player.GetStatWater().Set( 900 );
+		player.GetStatEnergy().Set( 1100 );
+	}
+};
+
+Mission CreateCustomMission(string path)
+{
+	return new CustomMission();
+};
+
+```
+## Increasing the EVR storms etc.
+
+```
+init.c
+```
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/e5e687aa-0236-4fe7-a6f1-3c5fa57205c0)
+(Original configuration)
+
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/904d9dc3-1e5e-494b-8495-e3b8e971e6e9)
+(my customization)
+
+## Workshops required
+
+## Hardcore with base building
+
+
+# Tier zones on Namals (w/o Tier 7 and the planet Lathina)
+
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/a30922de-5c0d-4fe4-9003-34dd36e96296)
+
 # Namalsk unique items
 
 ![namalsk](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/0a767766-f5dc-4b4f-9975-d96465c8c1f4)
