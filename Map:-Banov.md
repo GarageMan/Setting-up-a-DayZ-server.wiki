@@ -53,6 +53,53 @@ class Missions
 <img width="500px"
      src="https://user-images.githubusercontent.com/1233021/210233020-5921a7a0-1f51-4632-984f-16d9d1e3c9b2.png" />
 
+# Banov specific tags, flags, categories
+
+## user names
+	TownVillage
+	TownVillageOfficeSchool
+	Tier12
+	Tier23
+	Tier34
+	Tier123
+	Tier234
+	Tier12345
+
+## categories
+	tools	
+	containers	
+	clothes	
+	vehiclesparts	
+	food	
+	weapons	
+	books	
+	
+## tags
+	floor	
+	shelves	
+	ground	
+	civilian
+
+## usageflags
+	Military	
+	Police	
+	Medic	
+	Firefighter	
+	Industrial	
+	Farm	
+	Coast	
+	Town	
+	Village	
+	Hunting	
+	Office	
+	School	
+	Prison	
+	Lunapark	
+	SeasonalEvent	
+	ContaminatedArea	
+	Historical	
+	Underground	
+
 # Singularity Canon Emmisive
 That is a nice workshop provided by AsorryCanadian, adding coloured singularity guns.
 
