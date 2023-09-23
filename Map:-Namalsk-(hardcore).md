@@ -2,7 +2,7 @@ All about installing and configuring Namalsk (hardcore)
 
 # The installation (server side)
 
-[Discord](https://discord.gg/nn3fC4e4) und [Github](https://github.com/SumrakDZN/Namalsk-Server).
+[Discord](https://discord.gg/nn3fC4e4) and [Github](https://github.com/SumrakDZN/Namalsk-Server).
 
 [Scalespeeder's installation instructions on Youtube](https://www.youtube.com/watch?v=rQPSYukiS9A&ab_channel=ScalespeederGaming).
 
@@ -113,10 +113,12 @@ Mission CreateCustomMission(string path)
 
 ```
 
-### spawntime
-login: 5 sec
-logout: 15 ces
-
+### globals.xml
+Change the logon/logoff time
+```xml
+	<var name="TimeLogin" type="0" value="5"/>			<!-- default is 15 sec -->
+	<var name="TimeLogout" type="0" value="15"/>
+```
 ### anything else?
 
 ## Increasing the EVR storms etc.
@@ -130,14 +132,1321 @@ init.c
 ![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/904d9dc3-1e5e-494b-8495-e3b8e971e6e9)
 (my customization)
 
-## Workshops required
+## Workshops, required
+### Namalsk Island
+### Namalsk Survival
+## Workshops, recommended
+### Namalsk Redux
+### GameLabs
+### GainZ_Server_FPS_boost
+### Dovecote_LSSS       - My loading Screen workshopp
+### Dovecote_ModPack    - My Dovecote item pack
+### SchanaModGlobalChat
+### InventoryMoveSounds
+### BetterSnapSounds
+### InventoryPlus
+### ServerInformationPanel
+### DayZ_Editor_Loader
+### VPP_AdminTools
+### Notifications
+### UnlimitedStamina
+### StreetLighting
+### BuilderItems
+### ForeverLights
+### FirePlace+
+### UndergroundBases
+### EnterableBuildings
+### BuildAnywherev3
+### CodeLock
+### BuildingFortifications
+### BoomLaysThings
+### EVR_Zombies
+### FlyinigBirds
+### ZenChessBoard
+### ZenVirus
+### ZenBarbedWire
+### ZenFirewoodPiles
+### HeadtorchHeadgear
+### ZenTrees
+### SkyZ
+### PvZmod_CustomizableZombies
+### NamalskBloodsuckerContaminatedResistance
+### SpawnerBubaku
+### dbo_creatures
+#### events.xml
+Add the following lines to the `events.xml`:
+```xml
+	<!-- dbo_creatures aka blood suckers START -->
+	<event name="InfectedBloodsucker">
+		<waves>0</waves>
+		<nominal>0</nominal>
+		<min>0</min>
+		<max>25</max>
+		<lifetime>30</lifetime>
+		<restock>0</restock>
+		<saferadius>250</saferadius>
+		<distanceradius>250</distanceradius>
+		<cleanupradius>500</cleanupradius>
+		<flags deletable="0" init_random="0" remove_damaged="1" sec_spawner="0" />
+		<position>player</position>
+		<limit>custom</limit>
+		<active>1</active>
+		<children>
+			<child lootmax="0" lootmin="0" max="0" min="30" type="ZmbM_BloodSucker_normal" />
+			<child lootmax="0" lootmin="0" max="0" min="24" type="ZmbM_BloodSucker_medium" />
+			<child lootmax="0" lootmin="0" max="0" min="16" type="ZmbM_BloodSucker_hard" />
+			<child lootmax="0" lootmin="0" max="0" min="12" type="ZmbM_BloodSucker_superhard" />
+			<child lootmax="0" lootmin="0" max="0" min="6" type="ZmbM_BloodSucker_superhardR" />
+			<child lootmax="0" lootmin="0" max="0" min="4" type="ZmbM_BloodSucker_superweird" />
+		</children>
+	</event>
+	<!-- dbo_creatures END -->
+```
+### DayZ_Rabbits
+### DayZ_Rats
+### DayZ_Ravens
+### DayZ_Seagulls
+### WillotheWisp
+### GearPDA
+### CJ187_PokemonCards
+### CollectableItems
+### CJ187_MoreItems
+### CJ187_ImmersiveNVG
+### EDO_Weapons
+### AmmunitionExpansion
+### ER7GaussRifle
+### Stalker2013_SuppressionMod
+### NBCcase
+### MoreFood
+### ZenLeftOvers
+### FrozenSteaksNamalsk
+### AdditionalFrozenFoodNamalsk
+### CansOnFirePlace
+### AdditionalMedicSupplies
+### BloodyNightmareWinterCamoSets
+### WindstridesClothingPack
+### LoftDModGRClothesPack
+### Namalsk_ClothingExpansion
+### SQUAD_MSFC
+### VPP Map
+### VPP Map Item Requirements
+Extend the types.xml by the pen(s) from Chernarus to enable the usage of the map markers
 
+Required items are: pen, compass, gps
+
+```xml
+<!-- vvvvvv added the Chernarus pens for the VPPmap Item Requirements mod! vvvvvv -->
+	<type name="Pen_Black">
+		<nominal>3</nominal>
+		<lifetime>3600</lifetime>
+		<restock>0</restock>
+		<min>0</min>
+		<quantmin>-1</quantmin>
+		<quantmax>-1</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="tools"/>
+		<value user="Tier12" />
+		<tag name="medical" />
+		<tag name="civilian" />
+		<tag name="farm" />
+		<tag name="military" />
+		<tag name="hunting" />
+		<tag name="industrial" />
+		<tag name="police" />
+		<tag name="firefighter" />
+	</type>
+	<type name="Pen_Blue">
+		<nominal>3</nominal>
+		<lifetime>3600</lifetime>
+		<restock>0</restock>
+		<min>0</min>
+		<quantmin>-1</quantmin>
+		<quantmax>-1</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="tools"/>
+		<value user="Tier12" />
+		<tag name="medical" />
+		<tag name="civilian" />
+		<tag name="farm" />
+		<tag name="military" />
+		<tag name="hunting" />
+		<tag name="industrial" />
+		<tag name="police" />
+		<tag name="firefighter" />
+	</type>
+	<type name="Pen_Green">
+		<nominal>3</nominal>
+		<lifetime>3600</lifetime>
+		<restock>0</restock>
+		<min>0</min>
+		<quantmin>-1</quantmin>
+		<quantmax>-1</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="tools"/>
+		<value user="Tier12" />
+		<tag name="medical" />
+		<tag name="civilian" />
+		<tag name="farm" />
+		<tag name="military" />
+		<tag name="hunting" />
+		<tag name="industrial" />
+		<tag name="police" />
+		<tag name="firefighter" />
+	</type>
+	<type name="Pen_Red">
+		<nominal>3</nominal>
+		<lifetime>3600</lifetime>
+		<restock>0</restock>
+		<min>0</min>
+		<quantmin>-1</quantmin>
+		<quantmax>-1</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="tools"/>
+		<value user="Tier12" />
+		<tag name="medical" />
+		<tag name="civilian" />
+		<tag name="farm" />
+		<tag name="military" />
+		<tag name="hunting" />
+		<tag name="industrial" />
+		<tag name="police" />
+		<tag name="firefighter" />
+	</type>
+<!-- ^^^^^^ added the Chernarus pens for the VPPmap Item Requirements mod! ^^^^^^ -->
+```
+## May be required: Dabs Framework (DF)
+## cfgramdompresets.xml
+I have added loot to be spawned in several objects (like the Zombies, clothing etc.)
+
+```xml
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<randompresets>
+
+	<!-- ====== -->
+	<!-- CARGOs -->
+	<!-- ====== -->
+	
+	<!-- db_creatures aka blood suckers -->
+	<cargo chance="0.20" name="bloodsuckerloot" >
+		<item name="Zen_Virus_Brain" chance="0.25" />
+		<!-- element of workshop "Zen Virus" -->
+		<item name="dzn_apsi" chance="0.10" >
+			<attachments chance="0.25" >
+				<item name="Battery9V" chance="0.20" />
+				<item name="Battery9V_1" chance="0.27" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_2" chance="0.20" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_3" chance="0.13" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_4" chance="0.07" />				<!-- element of workshop "CJ187 More Items" -->
+			</attachments>
+		</item>
+		<item name="dzn_module_card" chance="0.10" />
+		<item name="dzn_detector" chance="0.15" >
+			<attachments chance="0.25" >
+				<item name="Battery9V" chance="0.33" />
+				<item name="Battery9V_1" chance="0.27" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_2" chance="0.20" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_3" chance="0.13" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_4" chance="0.07" />				<!-- element of workshop "CJ187 More Items" -->
+			</attachments>
+		</item>
+		<item name="AmmoBox_556x45_20Rnd" chance="0.20" />
+		<item name="AE_AmmoBox_127x99_10rnd" chance="0.15" />
+		<item name="AE_AmmoBox_338_20rnd" chance="0.15" />
+		<item name="AmmoBox_762x54_20Rnd" chance="0.15" />
+	</cargo>
+	
+	<cargo chance="0.01" name="add_a_rare_pokemon_set" >
+		<!-- will add one set of Pokemon cards from 'CJ185 Pokemon cards' -->
+		<item name ="Pokemon Booster001_1" chance="0.07143" />
+		<item name ="Pokemon Booster002_1" chance="0.07143" />
+		<item name ="Pokemon Booster003_1" chance="0.07143" />
+		<item name ="Pokemon Booster001_3" chance="0.07143" />
+		<item name ="Pokemon Booster002_3" chance="0.07143" />
+		<item name ="Pokemon Booster003_3" chance="0.07143" />
+		<item name ="Pokemon Booster001_5" chance="0.07143" />
+		<item name ="Pokemon Booster002_5" chance="0.07143" />
+		<item name ="Pokemon Booster003_5" chance="0.07143" />
+	</cargo>
+
+	<!-- add a brain to a killed Zombie for workshop 'Zen Virus' -->
+	<cargo chance="0.05" name="Zmb_brain" >
+		<item name="Zen_Virus_Brain" chance="1.00" />
+	</cargo>
+
+	<!-- adds one bitcoin, Pokémon cards, playing card, etc. - for Zombies -->
+	<cargo chance="0.01" name="add_a_bitcoin" >
+		<item name="Collectable_Bitcoin" chance="1.00" />
+	</cargo>
+
+	<cargo chance="0.05" name="add_a_pokemon_card" >
+		<!-- will add one Pokemon card from 'CJ185 Pokemon cards' -->
+		<!-- chance is 5% -->
+		<item name="PokemonEnergy1" chance="0.0060" />
+		...
+		<item name="PokemonEnergy8" chance="0.0060" />
+		<item name="PokemonTrainer1" chance="0.0060" />
+		...
+		<item name="PokemonTrainer8" chance="0.0060" />
+		<item name="Pokemoncard001" chance="0.0060" />
+		...
+		<item name="Pokemoncard151" chance="0.0060" />
+	</cargo>
+
+	<cargo chance="0.90" name="add_a_pokemon_card_0.90" >
+		<!-- will add one Pokemon card from 'CJ185 Pokemon cards' -->
+		<!-- chance is 90% -->
+		<item name="PokemonEnergy1" chance="0.0060" />
+		...
+		<item name="PokemonEnergy8" chance="0.0060" />
+		<item name="PokemonTrainer1" chance="0.0060" />
+		...
+		<item name="PokemonTrainer8" chance="0.0060" />
+		<item name="Pokemoncard001" chance="0.0060" />
+		...
+		<item name="Pokemoncard151" chance="0.0060" />
+	</cargo>
+
+	
+	<!-- More Food START -->
+	<cargo chance="0.25" name="MoreFood_Bread" >
+		<item name="DONFOOD_SANDWICH_HAMCHEESE" chance="0.11" />
+		<item name="DONFOOD_BREAD" chance="0.11" />
+		<item name="DONFOOD_CEREALBREAD" chance="0.11" />
+		<item name="DONFOOD_BREAD2" chance="0.11" />
+		<item name="DONFOOD_BREAD3" chance="0.11" />
+		<item name="DONFOOD_BREAD4" chance="0.11" />
+		<item name="DONFOOD_BREADROLL2" chance="0.11" />
+		<item name="DONFOOD_BREADROLL3" chance="0.11" />
+		<item name="DONFOOD_BREADROLL4" chance="0.11" />
+	</cargo>
+	
+	<cargo chance="0.25" name="MoreFood_Candy" >
+		<item name="DONFOOD_CANDYBAR_KATKIT" chance="0.059" />
+		<item name="DONFOOD_CANDYBAR_ILKA_CARAMEL" chance="0.059" />
+		<item name="DONFOOD_CANDYBAR_ILKA_CHIPSAHOY" chance="0.059" />
+		<item name="DONFOOD_CANDYBAR_ILKA_CLASSIC" chance="0.059" />
+		<item name="DONFOOD_CANDYBAR_ILKA_DESSERT" chance="0.059" />
+		<item name="DONFOOD_CANDYBAR_ILKA_IUC" chance="0.059" />
+		<item name="DONFOOD_CANDYBAR_ILKA_NOISETTE" chance="0.059" />
+		<item name="DONFOOD_CANDYBAR_ILKA_OREO" chance="0.059" />
+		<item name="DONFOOD_CANDYBAR_ILKA_OREOWHITE" chance="0.059" />
+		<item name="DONFOOD_CANDYBAR_ILKA_PEANUTCARAMEL" chance="0.059" />
+		<item name="DONFOOD_CANDYBAR_ILKA_STRAWBERRY" chance="0.059" />
+		<item name="DONFOOD_CANDYBAR_ILKA_WAVES" chance="0.059" />
+		<item name="DONFOOD_CANDYBAR_ILKA_WHITE" chance="0.059" />
+		<item name="DONFOOD_BAG_MANDMMILKCHOCOLATE" chance="0.059" />
+		<item name="DONFOOD_BAG_MANDMPEANUTBUTTER" chance="0.059" />
+		<item name="DONFOOD_BAG_MANDMCRISPY" chance="0.059" />
+		<item name="DONFOOD_BAG_MANDMWILDCHERRY" chance="0.059" />
+	</cargo>
+	
+	<cargo chance="0.25" name="MoreFood_Chips" >
+		<item name="DONFOOD_CHIPS_SaltVinegar" chance="0.071" />
+		<item name="DONFOOD_CHIPS_Paprika" chance="0.071" />
+		<item name="DONFOOD_CHIPS_Bacon" chance="0.071" />
+		<item name="DONFOOD_CHIPS_BLT" chance="0.071" />
+		<item name="DONFOOD_CHIPS_CheeseBurger" chance="0.071" />
+		<item name="DONFOOD_CHIPS_ChickenWaffle" chance="0.071" />
+		<item name="DONFOOD_CHIPS_Classic" chance="0.071" />
+		<item name="DONFOOD_CHIPS_FlamingHot" chance="0.071" />
+		<item name="DONFOOD_CHIPS_GarlicBread" chance="0.071" />
+		<item name="DONFOOD_CHIPS_HotSpicy" chance="0.071" />
+		<item name="DONFOOD_CHIPS_BlackPepperSourCream" chance="0.071" />
+		<item name="DONFOOD_CHIPS_P_SeaSalt" chance="0.071" />
+		<item name="DONFOOD_CHIPS_SourCreamOnion" chance="0.071" />
+		<item name="DONFOOD_CHIPS_Poutine" chance="0.071" />
+	</cargo>
+	
+	<cargo chance="0.25" name="MoreFood_Drinks" >
+		<item name="DONDRINK_HONEYBEAR" chance="0.022" />
+		<item name="DONDRINK_BOTTLE_PEPSIR" chance="0.022" />
+		<item name="DONDRINK_JUICEBOTTLE_ORANGE" chance="0.022" />
+		<item name="DONDRINK_JUICEPACK_CHERRY" chance="0.022" />
+		<item name="DONDRINK_JUICEPACK_CRANBERRY" chance="0.022" />
+		<item name="DONDRINK_JUICEPACK_GRAPE" chance="0.022" />
+		<item name="DONDRINK_JUICEPACK_MANGO" chance="0.022" />
+		<item name="DONDRINK_JUICEPACK_CHOKEBERRY" chance="0.022" />
+		<item name="DONDRINK_MONOKOBOX_BLUE" chance="0.022" />
+		<item name="DONFOOD_SodaCan_ArsenalnoeKlassicheskoe" chance="0.022" />
+		<item name="DONFOOD_SodaCan_ArsenalnoeTraditsionnoe" chance="0.022" />
+		<item name="DONFOOD_SodaCan_BaltikaDarkLager" chance="0.022" />
+		<item name="DONFOOD_SodaCan_BioSpring" chance="0.022" />
+		<item name="DONFOOD_SodaCan_FantaPeach" chance="0.022" />
+		<item name="DONFOOD_SodaCan_GladioMiniCranberryPomegranate" chance="0.022" />
+		<item name="DONFOOD_SodaCan_GladioMiniOrangeMango" chance="0.022" />
+		<item name="DONFOOD_SodaCan_GladioMiniPearApple" chance="0.022" />
+		<item name="DONFOOD_SodaCan_IvanovBlackCurrant" chance="0.022" />
+		<item name="DONFOOD_SodaCan_IvanovCranberry" chance="0.022" />
+		<item name="DONFOOD_SodaCan_MasterfruitCherry" chance="0.022" />
+		<item name="DONFOOD_SodaCan_MasterfruitCranberry" chance="0.022" />
+		<item name="DONFOOD_SodaCan_MasterfruitForestberry" chance="0.022" />
+		<item name="DONFOOD_SodaCan_MasterfruitOrange" chance="0.022" />
+		<item name="DONFOOD_SodaCan_MasterfruitPeach" chance="0.022" />
+		<item name="DONFOOD_SodaCan_MasterfruitPomegranate" chance="0.022" />
+		<item name="DONFOOD_SodaCan_MasterfruitWatermelon" chance="0.022" />
+		<item name="DONFOOD_SodaCan_NectarCarrot" chance="0.022" />
+		<item name="DONFOOD_SodaCan_NectarCherry" chance="0.022" />
+		<item name="DONFOOD_SodaCan_NectarRaspberryApple" chance="0.022" />
+		<item name="DONFOOD_SodaCan_PomegranateJuice" chance="0.022" />
+		<item name="DONFOOD_SodaCan_SpriteSugarFree" chance="0.022" />
+		<item name="DONFOOD_SodaCan_YesTeaLemon" chance="0.022" />
+		<item name="DONFOOD_SodaCan_YesTeaWildberry" chance="0.022" />
+		<item name="DONFOOD_SodaCan_ZhigulyovskoyeLager" chance="0.022" />
+		<item name="DONFOOD_SodaCan_WostokPineLemonade" chance="0.022" />
+		<item name="DONFOOD_SodaCan_MelloYello" chance="0.022" />
+		<item name="DONDRINK_SlimSodaCan_Springwater" chance="0.022" />
+		<item name="DONDRINK_SlimSodaCan_CoconutWater" chance="0.022" />
+		<item name="DONDRINK_SlimSodaCan_ForestBerryTea" chance="0.022" />
+		<item name="DONDRINK_SlimSodaCan_MelloYello" chance="0.022" />
+		<item name="DONDRINK_SlimSodaCan_Monoko" chance="0.022" />
+		<item name="DONDRINK_SlimSodaCan_KVASS" chance="0.022" />
+		<item name="DONDRINK_SlimSodaCan_NOTACOLA" chance="0.022" />
+		<item name="DONDRINK_SlimSodaCan_PIPSI" chance="0.022" />
+		<item name="DONDRINK_SlimSodaCan_SPITE" chance="0.022" />
+	</cargo>
+	<!-- More Food END -->
+	
+	<cargo chance="0.25" name="toolsgeneral" >
+		<item name="KitchenKnife" chance="0.10" />
+		<item name="HuntingKnife" chance="0.10" />
+		<item name="SteakKnife" chance="0.05" />
+		<item name="CanOpener" chance="0.05" />
+		<item name="Matchbox" chance="0.10" />
+		<item name="Battery9V" chance="0.05" />
+		<item name="Flashlight" chance="0.05" >
+			<attachments chance="0.25" >
+				<item name="Battery9V" chance="0.33" />
+				<item name="Battery9V_1" chance="0.27" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_2" chance="0.20" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_3" chance="0.13" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_4" chance="0.07" />				<!-- element of workshop "CJ187 More Items" -->
+			</attachments>
+		</item>
+		<item name="Rope" chance="0.05" />
+		<item name="Rag" chance="0.10" />
+		<item name="BandageDressing" chance="0.05" />
+		<item name="DuctTape" chance="0.10" />
+		<item name="SewingKit" chance="0.10" />
+		<item name="LeatherSewingKit" chance="0.05" />
+		<item name="GPSReceiver" chance="0.05" >
+			<attachments chance="0.25" >
+				<item name="Battery9V" chance="0.33" />
+				<item name="Battery9V_1" chance="0.27" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_2" chance="0.20" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_3" chance="0.13" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_4" chance="0.07" />				<!-- element of workshop "CJ187 More Items" -->
+			</attachments>
+		</item>
+	</cargo>
+	
+	<cargo chance="0.25" name="toolshunting" >
+		<item name="HuntingKnife" chance="0.133" />
+		<item name="Matchbox" chance="0.133" />
+		<item name="Battery9V" chance="0.067" />
+		<item name="Headtorch_Black" chance="0.133" >
+			<attachments chance="0.25" >
+				<item name="Battery9V" chance="0.33" />
+				<item name="Battery9V_1" chance="0.27" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_2" chance="0.20" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_3" chance="0.13" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_4" chance="0.07" />				<!-- element of workshop "CJ187 More Items" -->
+			</attachments>
+		</item>
+		<item name="Headtorch_Grey" chance="0.133" >
+			<attachments chance="0.25" >
+				<item name="Battery9V" chance="0.33" />
+				<item name="Battery9V_1" chance="0.27" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_2" chance="0.20" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_3" chance="0.13" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_4" chance="0.07" />				<!-- element of workshop "CJ187 More Items" -->
+			</attachments>
+		</item>
+		<item name="Flashlight" chance="0.067" >
+			<attachments chance="0.25" >
+				<item name="Battery9V" chance="0.33" />
+				<item name="Battery9V_1" chance="0.27" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_2" chance="0.20" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_3" chance="0.13" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_4" chance="0.07" />				<!-- element of workshop "CJ187 More Items" -->
+			</attachments>
+		</item>
+		<item name="Rope" chance="0.067" />
+		<item name="BandageDressing" chance="0.067" />
+		<item name="SewingKit" chance="0.067" />
+		<item name="LeatherSewingKit" chance="0.067" />
+		<item name="GPSReceiver" chance="0.067" >
+			<attachments chance="0.25" >
+				<item name="Battery9V" chance="0.33" />
+				<item name="Battery9V_1" chance="0.27" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_2" chance="0.20" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_3" chance="0.13" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_4" chance="0.07" />				<!-- element of workshop "CJ187 More Items" -->
+			</attachments>
+		</item>
+	</cargo>
+	
+	<cargo chance="0.25" name="toolsmilitary" >
+		<item name="CombatKnife" chance="0.15" />
+		<item name="Battery9V" chance="0.15" />
+		<item name="UniversalLight" chance="0.10" >
+			<attachments chance="0.25" >
+				<item name="Battery9V" chance="0.33" />
+				<item name="Battery9V_1" chance="0.27" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_2" chance="0.20" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_3" chance="0.13" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_4" chance="0.07" />				<!-- element of workshop "CJ187 More Items" -->
+			</attachments>
+		</item>
+		<item name="TLRLight" chance="0.10" >
+			<attachments chance="0.25" >
+				<item name="Battery9V" chance="0.33" />
+				<item name="Battery9V_1" chance="0.27" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_2" chance="0.20" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_3" chance="0.13" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_4" chance="0.07" />				<!-- element of workshop "CJ187 More Items" -->
+			</attachments>
+		</item>
+		<item name="Roadflare" chance="0.20" />
+		<item name="BandageDressing" chance="0.15" />
+		<item name="Epinephrine" chance="0.15" />
+		<item name="GPSReceiver" chance="0.10" >
+			<attachments chance="0.25" >
+				<item name="Battery9V" chance="0.33" />
+				<item name="Battery9V_1" chance="0.27" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_2" chance="0.20" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_3" chance="0.13" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_4" chance="0.07" />				<!-- element of workshop "CJ187 More Items" -->
+			</attachments>
+		</item>
+	</cargo>
+	
+	<cargo chance="0.25" name="toolsmedic" >
+		<item name="Heatpack" chance="0.125" />
+		<item name="SewingKit" chance="0.0833" />
+		<item name="BandageDressing" chance="0.125" />
+		<item name="BloodTestKit" chance="0.125" />
+		<item name="BloodBagEmpty" chance="0.0833" />
+		<item name="SalineBag" chance="0.0833" />
+		<item name="StartKitIV" chance="0.0417" />
+		<item name="Morphine" chance="0.0417" />
+		<item name="PainkillerTablets" chance="0.125" />
+		<item name="Epinephrine" chance="0.083" />
+		<item name="TetracyclineAntibiotics" chance="0.083" />
+	</cargo>
+	
+	<cargo chance="0.25" name="toolspolice" >
+		<item name="BandageDressing" chance="0.10" />
+		<item name="Battery9V" chance="0.10" />
+		<item name="PersonalRadio" chance="0.10" />
+		<item name="Flashlight" chance="0.20" >
+			<attachments chance="0.25" >
+				<item name="Battery9V" chance="0.33" />			
+				<item name="Battery9V_1" chance="0.27" />			<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_2" chance="0.20" />			<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_3" chance="0.13" />			<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_4" chance="0.07" />			<!-- element of workshop "CJ187 More Items" -->
+			</attachments>
+		</item>
+		<item name="CombatKnife" chance="0.10" />
+		<item name="Roadflare" chance="0.20" />
+		<item name="Handcuffs" chance="0.10" />
+		<item name="HandcuffKeys" chance="0.10" />
+	</cargo>
+	
+	<cargo chance="0.25" name="ammocivil" >
+		<item name="Ammo_22" chance="0.10" />
+		<item name="Ammo_380" chance="0.10" />
+		<item name="AmmoBox_380_35rnd" chance="0.10" />
+		<item name="Ammo_9x19" chance="0.10" />
+		<item name="AmmoBox_9x19_25rnd" chance="0.10" />
+		<item name="Ammo_12gaPellets" chance="0.10" />
+		<item name="AmmoBox_00buck_10rnd" chance="0.10" />
+		<item name="Ammo_12gaSlug" chance="0.10" />
+		<item name="AmmoBox_12gaSlug_10Rnd" chance="0.05" />
+		<item name="Ammo_BO_3006" chance="0.05" />
+	</cargo>
+	
+	<cargo chance="0.25" name="ammopolice" >
+		<item name="Ammo_380" chance="0.10" />
+		<item name="AmmoBox_380_35rnd" chance="0.10" />
+		<item name="Ammo_9x19" chance="0.20" />
+		<item name="AmmoBox_9x19_25rnd" chance="0.1ß" />
+		<item name="Ammo_45ACP" chance="0.20" />
+		<item name="AmmoBox_45acp_25rnd" chance="0.10" />
+		<item name="Ammo_357" chance="0.10" />
+		<item name="Ammo_AE50AE" chance="0.10" />
+	</cargo>
+	
+	<cargo chance="0.25" name="ammohunting" >
+		<item name="Ammo_762x39" chance="0.30" />
+		<item name="AmmoBox_762x39_20Rnd" chance="0.10" />
+		<item name="Ammo_762x54" chance="0.30" />
+		<item name="AmmoBox_762x54_20Rnd" chance="0.15" />
+		<item name="Ammo_308Win" chance="0.15" />
+		<!-- 308 add_ed by Garageman -->
+	</cargo>
+	
+	<cargo chance="0.25" name="ammomilitary" >
+		<item name="Ammo_556x45" chance="0.10" />
+		<item name="AmmoBox_556x45_20Rnd" chance="0.05" />
+		<item name="Ammo_762x39" chance="0.05" />
+		<item name="AmmoBox_762x39_20Rnd" chance="0.05" />
+		<item name="Ammo_762x54" chance="0.05" />
+		<item name="AmmoBox_762x54_20Rnd" chance="0.05" />
+		<item name="Ammo_9x39" chance="0.05" />
+		<item name="AmmoBox_9x39_20Rnd" chance="0.05" />
+		<item name="Ammo_9x39AP" chance="0.10" />
+		<item name="AmmoBox_9x39AP_20Rnd" chance="0.05" />
+		<item name="Ammo_308Win" chance="0.10" />
+		<item name="Ammo_308WinTracer" chance="0.05" />
+		<item name="Ammo_Ammo_AE300" chance="0.05" />
+		<item name="Ammo_AE338" chance="0.05" />
+		<item name="Ammo_AE57x28" chance="0.05" />
+		<item name="Ammo_BO_65C	" chance="0.05" />
+		<item name="Ammo_BO_86B	" chance="0.05" />
+	</cargo>
+	
+	<cargo chance="0.25" name="magscivil" >
+		<item name="Mag_IJ70_8Rnd" chance="1.00" />
+	</cargo>
+	
+	<cargo chance="0.25" name="magspolice" >
+		<item name="Mag_CZ75_15Rnd" chance="0.20" />
+		<item name="Mag_MP5_15Rnd" chance="0.20" />
+		<item name="Mag_MP5_30Rnd" chance="0.20" />
+		<item name="Mag_CZ61_20Rnd" chance="0.20" />
+		<item name="Mag_UMP_25Rnd" chance="0.20" />
+	</cargo>
+	
+	<cargo chance="0.25" name="magshunting" >
+		<item name="Mag_CZ527_5rnd" chance="1.00" />
+	</cargo>
+	
+	<cargo chance="0.25" name="magsmilitary" >
+		<item name="Mag_FNX45_15Rnd" chance="0.31" />
+		<item name="Mag_CMAG_10Rnd" chance="0.25" />
+		<item name="Mag_CMAG_20Rnd" chance="0.19" />
+		<item name="Mag_AKM_30Rnd" chance="0.13" />
+		<item name="Mag_AKM_Palm30Rnd" chance="0.13" />
+		<item name="Mag_CMAG_30Rnd" chance="0.13" />
+		<item name="Mag_STANAG_30Rnd" chance="0.13" />
+		<item name="Mag_CMAG_40Rnd" chance="0.06" />
+		<item name="Mag_SVD_10Rnd" chance="0.6" />
+		<item name="Mag_STANAG_60Rnd" chance="0.06" />
+		<item name="Mag_AKM_Drum75Rnd" chance="0.06" />
+	</cargo>
+	
+	<!-- gift boxes -->
+	<cargo chance="0.50" name="Gifts_AmmoBoxes" >
+		<item name="AmmoBox_380_35rnd" chance="0.133" />
+		<item name="AmmoBox_9x19_25rnd" chance="0.20" />
+		<item name="AmmoBox_00buck_10rnd" chance="0.20" />
+		<item name="AmmoBox_12gaSlug_10Rnd" chance="0.133" />
+		<item name="AmmoBox_45acp_25rnd" chance="0.1338" />
+		<item name="AmmoBox_762x54_20Rnd" chance="0.067" />
+		<item name="AmmoBox_556x45_20Rnd" chance="0.067" />
+		<item name="AmmoBox_762x39_20Rnd" chance="0.067" />
+	</cargo>
+	<cargo chance="0.50" name="Gifts_Explosives" >
+		<item name="M67Grenade" chance="0.45" />
+		<item name="RGD5Grenade" chance="0.45" />
+		<item name="LandMineTrap" chance="0.10" />
+	</cargo>
+	
+	<cargo chance="0.50" name="Gifts_Food" >
+		<item name="Zagorky" chance="0.14" />
+		<item name="ZagorkyChocolate" chance="0.14" />
+		<item name="ZagorkyPeanuts" chance="0.14" />
+		<item name="dzn_SodaCan_Fronta" chance="0.16" />
+		<item name="dzn_PeachesCan" chance="0.14" />
+		<item name="dzn_Marmalade" chance="0.14" />
+		<item name="dzn_Honey" chance="0.14" />
+	</cargo>
+	
+	<cargo chance="0.50" name="Gifts_RepairKits" >
+		<item name="DuctTape" chance="0.25" />
+		<item name="SewingKit" chance="0.25" />
+		<item name="EpoxyPutty" chance="0.25" />
+		<item name="Whetstone" chance="0.25" />
+	</cargo>
+	
+	<cargo chance="0.50" name="Gifts_SmallMags" >
+		<item name="Mag_Ruger1022_15Rnd" chance="0.11" />
+		<item name="Mag_FNX45_15Rnd" chance="0.11" />
+		<item name="Mag_Glock_15Rnd" chance="0.11" />
+		<item name="Mag_MKII_10Rnd" chance="0.11" />
+		<item name="Mag_1911_7Rnd" chance="0.11" />
+		<item name="Mag_CZ75_15Rnd" chance="0.11" />
+		<item name="Mag_IJ70_8Rnd" chance="0.11" />
+		<item name="Mag_SVD_10Rnd" chance="0.11" />
+		<item name="Mag_Deagle_9rnd" chance="0.12" />
+	</cargo>
+	
+	<cargo chance="0.50" name="Gifts_Optics" >
+		<item name="PUScopeOptic" chance="0.16" />
+		<item name="PSO1Optic" chance="0.14" />
+		<item name="ACOGOptic" chance="0.14" />
+		<item name="HuntingOptic" chance="0.14" />
+		<item name="ACOGOptic_6x" chance="0.14" />
+		<item name="StarlightOptic" chance="0.14" >
+			<attachments chance="0.25" >
+				<item name="Battery9V" chance="0.33" />
+				<item name="Battery9V_1" chance="0.27" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_2" chance="0.20" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_3" chance="0.13" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_4" chance="0.07" />				<!-- element of workshop "CJ187 More Items" -->
+			</attachments>
+		</item>
+		<item name="KazuarOptic" chance="0.14" />
+	</cargo>
+	
+	<cargo chance="0.50" name="Gifts_MedMags" >
+		<item name="Mag_Ruger1022_30Rnd" chance="0.25" />
+		<item name="Mag_MP5_30Rnd" chance="0.25" />
+		<item name="Mag_UMP_25Rnd" chance="0.25" />
+		<item name="Mag_CZ61_20Rnd" chance="0.25" />
+	</cargo>
+	
+	<cargo chance="0.50" name="Gifts_BigMags" >
+		<item name="Mag_Saiga_Drum20Rnd" chance="0.25" />
+		<item name="Mag_STANAG_60Rnd" chance="0.25" />
+		<item name="Mag_AKM_Drum75Rnd" chance="0.25" />
+		<item name="Mag_CMAG_40Rnd" chance="0.25" />
+	</cargo>
+	
+	<cargo chance="0.10" name="Gifts_SmallModules" >
+		<item name="dzn_module_card" chance="1.00" />
+	</cargo>
+	
+	<cargo chance="0.10" name="Gifts_BigModules" >
+		<item name="dzn_module_lantia" chance="0.34" />
+		<item name="dzn_module_surge" chance="0.33" />
+		<item name="dzn_module_ext" chance="0.33" />
+	</cargo>
+	
+	<cargo chance="0.50" name="Gifts_SmallClothes" >
+		<item name="TacticalGloves_Beige" chance="0.20" />
+		<item name="TacticalGloves_Black" chance="0.20" />
+		<item name="TacticalGloves_Green" chance="0.20" />
+		<item name="OMNOGloves_Gray" chance="0.20" />
+		<item name="OMNOGloves_Brown" chance="0.20" />
+	</cargo>
+	
+	<cargo chance="0.50" name="Gifts_MediumClothes" >
+		<item name="BalaclavaMask_White" chance="0.20" />
+		<item name="BalaclavaMask_Black" chance="0.20" />
+		<item name="Balaclava3Holes_Black" chance="0.20" />
+		<item name="RadarCap_Black" chance="0.20" />
+		<item name="BeanieHat_Black" chance="0.20" />
+	</cargo>
+	
+
+	<!-- =========== -->
+	<!-- ATTACHMENTS -->
+	<!-- =========== -->
+	<!-- Military boots, knife attachment, add_ed by garageman 2022.12.19 -->
+	<!-- Backbag attachments, add_ed by garageman 2022.12.19 -->
+	
+	<!-- useage: <attachments preset="add_a_chemlight" /> -->
+	
+	
+	<attachments chance="1.00" name="dummy" >					<!-- dummy to avoid issues with the first attachments in the row -->
+		<item name="dzn_meme_banana" chance="1.00" />
+	</attachments>
+	<attachments chance="0.10" name="attach_a_canteen" >
+		<item name="dzn_Canteen" chance="0.50" />
+		<item name="MSFC_Canteen_MulticamSnow" chance="0.50" />
+	</attachments>
+	<!-- taclights -->
+	
+	<attachments chance="0.25" name="add_a_taclight" >			<!-- all 'add_' under ATTACHMENTS should be renamed with 'attach_' to make the usage clear -->
+		<item name="UniversalLight" chance="1.00" >
+			<attachments chance="0.25" >
+				<item name="Battery9V" chance="0.33" />
+				<item name="Battery9V_1" chance="0.27" />
+				<item name="Battery9V_2" chance="0.20" />
+				<item name="Battery9V_3" chance="0.13" />
+				<item name="Battery9V_4" chance="0.07" />
+			</attachments>
+		</item>
+	</attachments>
+	<!-- - -->
+	
+	<!-- NVG -->
+		<item name="CJ_NVG_TIG7" >
+			<attachments chance="0.25" >
+				<item name="Battery9V" chance="0.33" />
+				<item name="Battery9V_1" chance="0.27" />
+				<item name="Battery9V_2" chance="0.20" />
+				<item name="Battery9V_3" chance="0.13" />
+				<item name="Battery9V_4" chance="0.07" />
+			</attachments>
+		</item>
+		<item name="CJ_NVG_ANPVS7" >
+			<attachments chance="0.25"  >
+				<item name="Battery9V" chance="0.33" />
+				<item name="Battery9V_1" chance="0.27" />
+				<item name="Battery9V_2" chance="0.20" />
+				<item name="Battery9V_3" chance="0.13" />
+				<item name="Battery9V_4" chance="0.07" />
+			</attachments>
+		</item>
+		<item name="CJ_NVG_ANPVS14" >
+			<attachments chance="0.25" >
+				<item name="Battery9V" chance="0.33" />
+				<item name="Battery9V_1" chance="0.27" />
+				<item name="Battery9V_2" chance="0.20" />
+				<item name="Battery9V_3" chance="0.13" />
+				<item name="Battery9V_4" chance="0.07" />
+			</attachments>
+		</item>
+		<item name="CJ_NVG_BCNVG21" >
+			<attachments chance="0.25" >
+				<item name="CJ_MilBattery_Black" chance="0.33" />
+				<item name="CJ_MilBattery_Green" chance="0.33" />
+				<item name="CJ_MilBattery_Tan" chance="0.33" />
+			</attachments>
+		</item>
+		<item name="CJ_NVG_ANPVS23" >
+			<attachments chance="0.25" >
+				<item name="CJ_MilBattery_Black" chance="0.33" />
+				<item name="CJ_MilBattery_Green" chance="0.33" />
+				<item name="CJ_MilBattery_Tan" chance="0.33" />
+			</attachments>
+		</item>
+		<item name="CJ_NVG_GPNVG18_Black" >
+			<attachments chance="0.25" >
+				<item name="CJ_MilBattery_Black" chance="0.33" />
+				<item name="CJ_MilBattery_Green" chance="0.33" />
+				<item name="CJ_MilBattery_Tan" chance="0.33" />
+			</attachments>
+		</item>
+		<item name="CJ_NVG_GPNVG18_Green" >
+			<attachments chance="0.25" >
+				<item name="CJ_MilBattery_Black" chance="0.33" />
+				<item name="CJ_MilBattery_Green" chance="0.33" />
+				<item name="CJ_MilBattery_Tan" chance="0.33" />
+			</attachments>
+		</item>
+		<item name="CJ_NVG_GPNVG18_Tan" >
+			<attachments chance="0.25" >
+				<item name="CJ_MilBattery_Black" chance="0.33" />
+				<item name="CJ_MilBattery_Green" chance="0.33" />
+				<item name="CJ_MilBattery_Tan" chance="0.33" />
+			</attachments>
+		</item>
+		<item name="CJ_NVG_GPNVG18_White" >
+			<attachments chance="0.25" >
+				<item name="CJ_MilBattery_Black" chance="0.33" />
+				<item name="CJ_MilBattery_Green" chance="0.33" />
+				<item name="CJ_MilBattery_Tan" chance="0.33" />
+			</attachments>
+		</item>
+	</attachments>
+	<!-- -->
+
+	<attachments chance="0.25" name="add_a_chemlight" >
+		<item name="Chemlight_White" chance="0.20" />
+		<item name="Chemlight_Blue" chance="0.20" />
+		<item name="Chemlight_Green" chance="0.20" />
+		<item name="Chemlight_Yellow" chance="0.20" />
+		<item name="Chemlight_Red" chance="0.20" />
+	</attachments>
+	
+	<attachments chance="0.25" name="add_a_knife" >
+		<item name="CombatKnife" chance="0.071" />
+		<item name="HuntingKnife" chance="0.143" />
+		<item name="KitchenKnife" chance="0.214" />
+		<item name="FangeKnife" chance="0.143" />
+		<item name="SteakKnife" chance="0.214" />
+		<item name="MSFC_HuntsmanKnife" chance="0.143" />
+		<item name="MSFC_CombatKnife" chance="0.071" />
+	</attachments>
+	
+	<attachments chance="0.25" name="add_gloves" >
+		<item name="WorkingGloves_Beige" chance="0.05" />
+		<item name="WorkingGloves_Black" chance="0.05" />
+		<item name="WorkingGloves_Brown" chance="0.05" />
+		<item name="WorkingGloves_Yellow" chance="0.05" />
+		<item name="TacticalGloves_Beige" chance="0.05" />
+		<item name="TacticalGloves_Black" chance="0.05" />
+		<item name="TacticalGloves_Green" chance="0.05" />
+		<item name="OMNOGloves_Gray" chance="0.05" />
+		<item name="OMNOGloves_Brown" chance="0.05" />
+		<item name="Loftd_militarygloves" chance="0.05" />
+		<item name="Loftd_militarysetgloves" chance="0.05" />
+		<item name="Loftd_leathergloves" chance="0.05" />
+		<item name="Loftd_CHRSAT_gloves" chance="0.05" />
+		<item name="MSFC_Gloves_MulticamSnow" chance="0.05" />
+		<item name="MSFC_NBC_Gloves_MulticamSnow" chance="0.05" />
+		<item name="Fingerless_Gloves" chance="0.05" />
+		<item name="Fingerless_Gloves_Brown" chance="0.05" />
+		<item name="Fingerless_Gloves_Wool" chance="0.05" />
+		<item name="Fingerless_Gloves_Wool_Grey" chance="0.05" />
+		<item name="Fingerless_Gloves_Wool_Black" chance="0.05" />
+	</attachments>
+	
+	<attachments chance="0.25" name="add_a_personalradio" >
+		<item name="PersonalRadio" chance="1.00" >
+			<attachments chance="0.25" >
+				<item name="Battery9V" chance="0.33" />				
+				<item name="Battery9V_1" chance="0.27" />			<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_2" chance="0.20" />			<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_3" chance="0.13" />			<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_4" chance="0.07" />			<!-- element of workshop "CJ187 More Items" -->
+			</attachments>
+		</item>
+	</attachments>
+	
+	<attachments chance="0.33" name="add_a_filter" >
+		<item name="GasMask_Filter" chance="1.00" />
+	</attachments>
+	
+	<attachments chance="0.25" name="add_a_hook" >
+		<item name="Hook" chance="1.00" />
+	</attachments>
+	
+	<attachments chance="0.25" name="add_a_battery" >
+		<item name="Battery9V" chance="0.33" />
+		<item name="Battery9V_1" chance="0.27" />
+		<!-- element of workshop "CJ187 More Items" -->
+		<item name="Battery9V_2" chance="0.20" />
+		<!-- element of workshop "CJ187 More Items" -->
+		<item name="Battery9V_3" chance="0.13" />
+		<!-- element of workshop "CJ187 More Items" -->
+		<item name="Battery9V_4" chance="0.07" />
+		<!-- element of workshop "CJ187 More Items" -->
+	</attachments>
+	
+	<attachments chance="0.25" name="add_a_military_battery" >
+		<item name="CJ_MilBattery_Black" chance="0.33" />
+		<item name="CJ_MilBattery_Green" chance="0.33" />
+		<item name="CJ_MilBattery_Tan" chance="0.33" />
+	</attachments>
+	
+	<attachments chance="0.25" name="add_a_holster" >
+		<item name="MSFC_PlateCarrier_Holster_MulticamSnow" chance="0.067" />
+		<item name="dzb_platecarrierholster_nac" chance="0.133" />
+		<item name="BNGP_SnowCamo_Multicam_Holster" chance="0.067" />
+		<item name="BNGP_SnowCamo_Digital_Holster" chance="0.067" />
+		<item name="Loftd_holster" chance="0.133" />
+		<item name="PlateCarrierHolster" chance="0.133" />
+		<item name="PlateCarrierHolster_Black" chance="0.133" />
+		<item name="PlateCarrierHolster_Green" chance="0.133" />
+		<item name="PlateCarrierHolster_Camo" chance="0.133" />
+	</attachments>
+	
+	<attachments chance="0.25" name="add_a_knifeholster" >
+		<item name="Loftd_knifeholster" chance="0.33" />
+		<item name="Loftd_knifeholster_black" chance="0.33" />
+		<item name="Loftd_knifeholster_black" chance="0.33" />
+	</attachments>
+	
+	<attachments chance="0.25" name="add_a_tacticalaxe" >
+		<item name="Loftd_tacticalaxe" chance="0.50" />
+		<item name="Loftd_tacticalaxe_black" chance="0.50" />
+	</attachments>
+	
+	<attachments chance="0.25" name="add_a_scabbard" >
+		<item name="Loftd_swordscabbard" chance="0.25" />
+		<item name="Loftd_dragonkatanascabbard" chance="0.25" />
+		<item name="Loftd_michonnekatanascabbard" chance="0.25" />
+		<item name="Loftd_sakurascabbard" chance="0.25" />
+	</attachments>
+	
+	<attachments chance="0.25" name="add_a_sword" >
+		<item name="Loftd_sword" chance="0.25" />
+		<item name="Loftd_dragonkatana" chance="0.25" />
+		<item name="Loftd_michonnekatana" chance="0.25" />
+		<item name="Loftd_sakura" chance="0.25" />
+	</attachments>
+	
+	<attachments chance="0.25" name="add_a_tacticalaxecase" >
+		<item name="Loftd_tacticalaxecase_camo" chance="0.33" />
+		<item name="Loftd_tacticalaxecase_dubok" chance="0.33" />
+		<item name="Loftd_tacticalaxecase_winter" chance="0.33" />
+	</attachments>
+	
+	<attachments chance="0.25" name="add_a_sheath" >
+		<item name="NylonKnifeSheath" chance="0.22" />
+		<item name="LeatherKnifeSheath" chance="0.33" />
+		<item name="Loftd_NylonKnifeSheath_Black" chance="0.11" />
+		<item name="Loftd_NylonKnifeSheath_green" chance="0.11" />
+		<item name="Loftd_NylonKnifeSheath_camo" chance="0.11" />
+		<item name="Loftd_NylonKnifeSheath_White" chance="0.11" />
+	</attachments>
+	
+	<attachments chance="0.25" name="add_a_pistol" >
+		<item name="dzn_meme_banana" chance="0.0508" />
+		<item name="p1" chance="0.0339" />
+		<item name="BO_MagnumSuperSport" chance="0.0169" />
+		<item name="BO_Beretta" chance="0.0169" />
+		<item name="BO_Beretta_Desert" chance="0.0169" />
+		<item name="Deagle" chance="0.0339" />
+		<item name="Deagle_Gold" chance="0.0169" />
+		<item name="BO_DesertEagle" chance="0.0339" />
+		<item name="BO_DesertEagle_BlackSky" chance="0.0339" />
+		<item name="BO_DesertEagle_Gold" chance="0.0169" />
+		<item name="BO_MK23" chance="0.0339" />
+		<item name="KMII" chance="0.0508" />
+		<item name="Red9" chance="0.0339" />
+		<item name="LongHorn" chance="0.0339" />
+		<item name="CZ75" chance="0.0508" />
+		<item name="FNX45" chance="0.0508" />
+		<item name="Colt1911" chance="0.0508" />
+		<item name="Engraved1911" chance="0.0339" />
+		<item name="MSFC_1911_Golden" chance="0.0169" />
+		<item name="BO_FiveSeven" chance="0.0169" />
+		<item name="Glock19" chance="0.0339" />
+		<item name="MSFC_Glock19_Black" chance="0.0339" />
+		<item name="MSFC_Glock19_Green" chance="0.0339" />
+		<item name="MSFC_Glock19_Desert" chance="0.0339" />
+		<item name="MSFC_Glock19_White" chance="0.0508" />
+		<item name="BO_Glock18C" chance="0.0339" />
+		<item name="BO_Glock26" chance="0.0339" />
+		<item name="MakarovIJ70" chance="0.0508" />
+		<item name="BO_Makarov" chance="0.0508" />
+	</attachments>
+	
+	<!-- Blackout's EDO Blackout START -->
+	<attachments chance="0.60" name="BO_optics" >
+		<item name="BO_ACOGOptic_Crosshair_Red" chance="0.09" />
+		<item name="BO_ACOGOptic_300blk_Blue" chance="0.09" />
+		<item name="BO_ACOGOptic_300blk_Red" chance="0.09" />
+		<item name="BO_ACOGOptic_Chevron_Green" chance="0.09" />
+		<item name="BO_ACOGOptic_ACSS_Red" chance="0.09" />
+		<item name="BO_HAMROptic" chance="0.09" />
+		<item name="BO_LeupoldHoloDEVO" chance="0.09" />
+		<item name="BO_Bravo4" chance="0.09" />
+		<item name="BO_SpecterDROptic" chance="0.09" />
+		<item name="BO_EotechHHS" chance="0.09" />
+		<item name="BO_Spitfire" chance="0.09" />
+	</attachments>
+	<attachments chance="0.60" name="BO_reddot" >
+		<item name="BO_VortexAMG_UH1_Optic" chance="0.10" />
+		<item name="BO_AimpointT1" chance="0.10" />
+		<item name="BO_AimpointCS" chance="0.10" />
+		<item name="BO_DeltaPoint" chance="0.10" />
+		<item name="BO_Holosun_HS510C_Optic" chance="0.10" />
+		<item name="BO_Holosun_HS507C" chance="0.10" />
+		<item name="BO_LeopoldCarbineOptics" chance="0.10" />
+		<item name="BO_Eotech552" chance="0.10" />
+		<item name="BO_RMR_Black" chance="0.10" />
+		<item name="BO_RMR_FDE" chance="0.10" />
+	</attachments>
+	<attachments chance="0.60" name="BO_scopes" >
+		<item name="BO_AccuPowerOptic" chance="0.07" />
+		<item name="BO_HMOptic" chance="0.07" />
+		<item name="BO_LeopoldMk4" chance="0.07" />
+		<item name="BO_TheFix_Optic" chance="0.07" />
+		<item name="BO_DragonScope" chance="0.07" />
+		<item name="BO_Tango6" chance="0.07" />
+		<item name="BO_NFATACR_1_8" chance="0.07" />
+		<item name="BO_SchmidtBender20" chance="0.07" />
+		<item name="BO_SchmidtBender25" chance="0.07" />
+		<item name="BO_Sight_4_6" chance="0.07" />
+		<item name="BO_Vudu" chance="0.07" />
+		<item name="BO_VortexRazor_Black" chance="0.07" />
+		<item name="BO_VortexRazor_Brown" chance="0.07" />
+	</attachments>
+	<attachments chance="0.60" name="BO_pistol_suppressor" >		<!-- was: "pistol" -->
+		<item name="Pistol_Suppressor" chance="0.33" />
+		<item name="BO_OspreySuppressor" chance="0.33" />
+		<item name="BO_MK23_Suppressor" chance="0.33" />
+	</attachments>
+	<attachments chance="0.60" name="BO_pistol_optic" >
+		<!-- created by Garageman -->
+		<item name="FNP45_MRDSOptic" chance="0.33" >				<!-- PistolOptic is usable on Deagle, I guess -->
+			<attachments chance="0.25" >
+				<item name="Battery9V" chance="0.33" />
+				<item name="Battery9V_1" chance="0.27" />			<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_2" chance="0.20" />			<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_3" chance="0.13" />			<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_4" chance="0.07" />			<!-- element of workshop "CJ187 More Items" -->
+			</attachments>
+		</item>
+		<item name="TLRLight" chance="0.50" >
+			<attachments chance="0.25" >
+				<item name="Battery9V" chance="0.33" />
+				<item name="Battery9V_1" chance="0.27" />			<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_2" chance="0.20" />			<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_3" chance="0.13" />			<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_4" chance="0.07" />			<!-- element of workshop "CJ187 More Items" -->
+			</attachments>
+		</item>
+	</attachments>
+	<attachments chance="0.15" name="BO_pistol_optic_deagle" >
+		<!-- created by Garageman -->
+		<item name="PistolOptic" chance="1.00" />
+	</attachments>
+	<attachments chance="0.60" name="BO_bttsttck" >
+		<item name="BO_SOPMODBttstck" chance="0.20" />
+		<item name="BO_SOPMODBttstck_FDE" chance="0.20" />
+		<item name="BO_MK18Bttstck" chance="0.20" />
+		<item name="BO_MK18Bttstck_FDE" chance="0.20" />
+		<item name="BO_CAR15_Bttstk" chance="0.20" />
+	</attachments>
+	<attachments chance="0.60" name="BO_ak" >
+		<item name="AK_Suppressor" chance="0.50" />
+		<item name="BO_TacticalSuppressor" chance="0.50" />
+	</attachments>
+	<attachments chance="0.60" name="BO_m4" >
+		<item name="M4_Suppressor" chance="0.20" />
+		<item name="BO_LegionSuppressor_Tan" chance="0.20" />
+		<item name="BO_LegionSuppressor_Black" chance="0.20" />
+		<item name="BO_MCXTacops_Suppressor_MODX" chance="0.20" />
+		<item name="BO_MCXTacops_Suppressor_QD" chance="0.20" />
+	</attachments>
+	<attachments chance="0.60" name="BO_308" >
+		<!-- former BO_fal, changed by Garageman -->
+		<item name="BO_CorduraSuppressor" chance="0.33" />
+		<item name="BO_CorduraSuppressor_Black" chance="0.33" />
+		<item name="BO_MCXSpear_Suppressor" chance="0.33" />
+	</attachments>
+	<attachments chance="0.20" name="BO_338" >
+		<item name="BO_HarvesterSuppressor" chance="1.00" />
+	</attachments>
+	<attachments chance="0.20" name="BO_408" >
+		<item name="BO_M200_Suppressor" chance="1.00" />
+	</attachments>
+	<attachments chance="0.20" name="BO_50bmg" >
+		<item name="BO_BarrettM82Suppressor" chance="1.00" />
+	</attachments>
+	<attachments chance="0.60" name="BO_300" >
+		<item name="BO_300WinMag_Suppressor_Black" chance="0.50" />
+		<item name="BO_300WinMag_Suppressor_FDE" chance="0.50" />
+	</attachments>
+	<attachments chance="1.00" name="BO_bttsttckMCX">
+		<item name="BO_MCXSpear_Bttstck_Tan" chance="0.33" />
+		<item name="BO_SOPMODBttstck_FDE" chance="0.33" />
+		<item name="BO_MK18Bttstck" chance="0.33" />
+	</attachments>
+	<!-- Blackout's EDO Blackout END -->
+
+	<!-- Zomby Headtorches add_ed by Garageman -->
+	<attachments chance="0.20" name="Zmb_headtorch" >
+		<item name="Headtorch_Black" chance="0.50" />
+		<item name="Headtorch_Grey" chance="0.50" />
+	</attachments>
+...
+</randompresets>
+```
 
 ## Hardcore with base building
-
 I added the following required typpes from Chernarus to Namalsk hardcore types.xml:
 ```xml
+<!-- vvvvvv added vanilla building items, Garageman vvvvvv -->
+	<type name="Spotlight">
+		<nominal>3</nominal>
+		<lifetime>604800</lifetime>			<!-- persistance = 7 days -->
+		<restock>0</restock>
+		<min>0</min>
+		<quantmin>-1</quantmin>
+		<quantmax>-1</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="tools"/>
+		<value user="Tier123" />
+		<tag name="industrial" />
+		<tag name="farm" />
+	</type>
+	<type name="PowerGenerator">
+		<nominal>2</nominal>
+		<lifetime>604800</lifetime>			<!-- persistance = 7 days -->
+		<restock>0</restock>
+		<min>50</min>
+		<quantmin>-1</quantmin>
+		<quantmax>-1</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="tools"/>
+		<value user="Tier123" />
+		<tag name="industrial" />
+		<tag name="farm" />
+	</type>
+    <type name="CableReel">
+        <nominal>5</nominal>
+        <lifetime>604800</lifetime>			<!-- persistance = 7 days -->
+        <restock>0</restock>
+        <min>0</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="tools"/>
+		<value user="Tier123" />
+		<tag name="industrial" />
+		<tag name="farm" />
+    </type>
+	<type name="SparkPlug">
+		<nominal>2</nominal>
+		<lifetime>3600</lifetime>
+		<restock>0</restock>
+		<min>0</min>
+		<quantmin>-1</quantmin>
+		<quantmax>-1</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="tools"/>
+		<value user="Tier123" />
+		<tag name="industrial" />
+		<tag name="farm" />
+	</type>	
+	<type name="CanisterGasoline">
+		<nominal>5</nominal>
+		<lifetime>3600</lifetime>
+		<restock>0</restock>
+		<min>0</min>
+		<quantmin>-1</quantmin>
+		<quantmax>-1</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="tools"/>
+		<value user="Tier123" />
+		<tag name="industrial" />
+		<tag name="farm" />
+	</type>
+	<type name="Nail">
+		<nominal>0</nominal>
+		<min>0</min>
+		<lifetime>3600</lifetime>
+		<restock>0</restock>
+		<quantmin>-1</quantmin>
+		<quantmax>-1</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
+		<category name="tools"/>
+	</type>
+	<type name="NailBox">
+		<nominal>25</nominal>
+		<min>0</min>
+		<lifetime>3600</lifetime>
+		<restock>0</restock>
+		<quantmin>-1</quantmin>
+		<quantmax>-1</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="tools"/>
+		<tag name="industrial" />
+		<tag name="farm" />
+	</type>
+	<type name="NailedBaseballBat">
+		<nominal>0</nominal>
+		<min>0</min>
+		<lifetime>3600</lifetime>
+		<restock>0</restock>
+		<quantmin>-1</quantmin>
+		<quantmax>-1</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
+		<category name="tools"/>
+	</type>
+	<type name="Hammer">
+		<nominal>5</nominal>
+		<min>0</min>
+		<lifetime>3600</lifetime>
+		<restock>0</restock>
+		<quantmin>-1</quantmin>
+		<quantmax>-1</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="tools"/>
+		<tag name="industrial" />
+		<tag name="farm" />
+	</type>
+	<type name="BarbedBaseballBat">
+		<nominal>2</nominal>
+		<min>0</min>
+		<lifetime>3600</lifetime>
+		<restock>0</restock>
+		<quantmin>-1</quantmin>
+		<quantmax>-1</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
+		<category name="tools"/>
+	</type>
+	<type name="BarbedWire">
+		<nominal>5</nominal>
+		<min>0</min>
+		<lifetime>3600</lifetime>
+		<restock>0</restock>
+		<quantmin>-1</quantmin>
+		<quantmax>-1</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="tools"/>
+		<tag name="industrial" />
+		<tag name="farm" />
+	</type>
+	<type name="Pliers">
+		<nominal>2</nominal>
+		<min>0</min>
+		<lifetime>3600</lifetime>
+		<restock>0</restock>
+		<quantmin>-1</quantmin>
+		<quantmax>-1</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="tools"/>
+		<tag name="industrial" />
+		<tag name="farm" />
+	</type>
+	<type name="TerritoryFlag">
+		<lifetime>3888000</lifetime>			<!-- persistance = 45 days -->
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
+	</type>
+	<type name="TerritoryFlagKit">
+		<lifetime>3600</lifetime>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
+	</type>
+	<type name="Watchtower">
+		<lifetime>3888000</lifetime>			<!-- persistance = 45 days -->
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
+	</type>
+	<type name="WatchtowerKit">
+		<lifetime>3600</lifetime>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
+	</type>
+	<type name="Fence">
+		<lifetime>3888000</lifetime>			<!-- persistance = 45 days -->
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
+	</type>
+	<type name="FenceKit">
+		<lifetime>3600</lifetime>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
+	</type>
+	<type name="CombinationLock">
+		<nominal>5</nominal>
+		<lifetime>3600</lifetime>
+		<restock>600</restock>
+		<min>3</min>
+		<quantmin>-1</quantmin>
+		<quantmax>-1</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="tools"/>
+		<tag name="industrial" />
+		<tag name="farm" />
+	</type>
+	<type name="CombinationLock4">
+		<nominal>4</nominal>
+		<lifetime>3600</lifetime>
+		<restock>600</restock>
+		<min>2</min>
+		<quantmin>-1</quantmin>
+		<quantmax>-1</quantmax>
+		<cost>100</cost>
+		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
+		<category name="tools"/>
+		<tag name="industrial" />
+		<tag name="farm" />
+	</type>
 
+<!-- ^^^^^^ added vanilla building items, Garageman ^^^^^^ -->
 ```
 
 ## Add (dynamic) vehicle spawn to Namalsk hardcore
