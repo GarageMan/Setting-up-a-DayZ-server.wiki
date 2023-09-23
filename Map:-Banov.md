@@ -199,3 +199,12 @@ If you're hosting a server with WinterChernarus & NamalskSurvival you need do ch
 }
 ```
 Read more in the [workshop’s comments on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2328820510).
+
+### Additional workshops
+[Cold Chernarus](https://steamcommunity.com/sharedfiles/filedetails/?id=2328820510)
+
+[Namalsk Survival](https://steamcommunity.com/sharedfiles/filedetails/?id=2289461232)
+
+[BloodyNightmare WinterCamoSets](https://steamcommunity.com/sharedfiles/filedetails/?id=2305428019)
+
+[AdditionalFrozenFoodNamalsk](https://steamcommunity.com/sharedfiles/filedetails/?id=2392955057)
