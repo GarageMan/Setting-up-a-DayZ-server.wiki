@@ -319,6 +319,143 @@ Required items are: pen, compass, gps
 <!-- ^^^^^^ added the Chernarus pens for the VPPmap Item Requirements mod! ^^^^^^ -->
 ```
 ## May be required: Dabs Framework (DF)
+## cfgspawnabletypes.xml
+Although most of the customized spawnable.xml objects are stored in the individual files (in my case in folder `custom_types` some changes are necessary to the original `cfgspawnabletypes.xml`:
+### Zombie loot (as one example for all the Zombies)
+```xml
+	<type name="ZmbF_BlueCollarFat_Blue" >
+		<cargo preset="toolsgeneral" />
+		<cargo preset="Zmb_brain" />
+		<cargo preset="add_a_pokemon_card" />
+		<attachments preset="Zmb_headtorch" />
+	</type>
+```
+### Items that may spawn with a 9V battery
+```xml
+	<type name="dzn_apsi" >
+		<attachments preset="add_a_battery" />
+	</type>
+	<type name="dzn_detector" >
+		<attachments preset="add_a_battery" />
+	</type>
+	<type name="UniversalLight" >
+		<attachments preset="add_a_battery" />
+	</type>
+	<type name="TLRLight" >
+		<attachments preset="add_a_battery" />
+	</type>
+	<type name="GPSReceiver" >
+		<attachments preset="add_a_battery" />
+	</type>
+	<type name="Rangefinder" >
+		<attachments preset="add_a_battery" />
+	</type>
+	<type name="Flashlight" >
+		<attachments preset="add_a_battery" />
+	</type>
+	<type name="Headtorch_Grey" >
+		<attachments preset="add_a_battery" />
+	</type>
+	<type name="Headtorch_Black" >
+		<attachments preset="add_a_battery" />
+	</type>
+```
+### Gaslamp and Gasstove
+```xml
+	<type name="PortableGasStove" >
+		<attachments chance="0.25" >
+			<item name="LargeGasCanister" chance="0.15"/>
+			<item name="MediumGasCanister" chance="0.35"/>
+			<item name="SmallGasCanister" chance="0.50"/>
+		</attachments>
+		<attachments chance="0.25" >
+			<item name="dzn_Pot" chance="0.50" />
+			<item name="FryingPan" chance="0.50" />
+		</attachments>
+	</type>
+	<type name="PortableGasLamp" >
+		<attachments chance="0.25" >
+			<item name="LargeGasCanister" chance="0.15"/>
+			<item name="MediumGasCanister" chance="0.35"/>
+			<item name="SmallGasCanister" chance="0.50"/>
+		</attachments>
+	</type>
+```
+### Example for a gun
+```xml
+	<type name="ASVAL" >
+		<attachments chance="1.00" >
+			<item name="UniversalLight" chance="1.00" >
+				<attachments chance="0.25" >
+					<item name="Battery9V" chance="1.00" />
+				</attachments>
+			</item>
+		</attachments>
+		<attachments chance="0.80" >
+			<item name="ReflexOptic" chance="0.38" />
+			<item name="M4_T3NRDSOptic" chance="0.27" />
+			<item name="M68Optic" chance="0.20" />
+			<item name="ACOGOptic" chance="0.15" />
+		</attachments>
+		<attachments chance="0.60" >
+			<item name="Mag_VSS_10Rnd" chance="0.40" />
+			<item name="Mag_VAL_20Rnd" chance="0.60" />
+		</attachments>
+	</type>
+```
+### Example for a pistol
+```xml
+	<type name="Colt1911" >
+		<attachments chance="0.80" >
+			<item name="Mag_1911_7Rnd" chance="1.00" />
+		</attachments>
+		<attachments chance="0.30" >
+			<item name="TLRLight" chance="1.00" >
+				<attachments preset="add_a_battery" />
+			</item>
+		</attachments>
+		<attachments chance="0.10" >
+			<item name="PistolSuppressor" chance="1.00" />
+		</attachments>
+	</type>
+```
+### Spawn with a knife attached
+```xml
+	<type name="MilitaryBoots_Beige" >
+		<attachments preset="add_a_knife" />
+	</type>
+	<type name="MilitaryBoots_Black" >
+		<attachments preset="add_a_knife" />
+	</type>
+	<type name="MilitaryBoots_Bluerock" >
+		<attachments preset="add_a_knife" />
+	</type>
+	<type name="MilitaryBoots_Brown" >
+		<attachments preset="add_a_knife" />
+	</type>
+	<type name="MilitaryBoots_Redpunk" >
+		<attachments preset="add_a_knife" />
+	</type>
+```
+### NVG changes (CJ187 mod => I removed the vanilla NVG)
+```xml
+	<!-- NVG and related - by Garageman -->
+	<type name="Mich2001Helmet" >
+		<attachments preset="add_a_NVG" />
+		<attachments preset="add_a_taclight" />
+	</type>
+	<type name="NVGHeadstrap" >
+		<attachments chance="0.25" >
+			<item name="NVGoggles" chance="1.00" >
+				<attachments preset="add_a_battery" />
+			</item>
+		</attachments>
+	</type>
+	<!-- <type name="NVGoggles" > -->
+	<!-- <attachments preset="add_a_battery" /> -->
+	<!-- </type> -->
+	<!-- End NVG changes -->
+```
 ## cfgramdompresets.xml
 I have added loot to be spawned in several objects (like the Zombies, clothing etc.)
 
@@ -1235,7 +1372,6 @@ I have added loot to be spawned in several objects (like the Zombies, clothing e
 ...
 </randompresets>
 ```
-
 ## Hardcore with base building
 I added the following required typpes from Chernarus to Namalsk hardcore types.xml:
 ```xml
