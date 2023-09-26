@@ -64,7 +64,7 @@ class Missions
 	Tier234
 	Tier12345
 
-## categories
+## category name =
 	tools	
 	containers	
 	clothes	
@@ -73,13 +73,13 @@ class Missions
 	weapons	
 	books	
 	
-## tags
+## tag name =
 	floor	
 	shelves	
 	ground	
 	civilian
 
-## usageflags
+## usage name =
 	Military	
 	Police	
 	Medic	
