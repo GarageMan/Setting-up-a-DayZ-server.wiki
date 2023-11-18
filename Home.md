@@ -1,4 +1,11 @@
-<h4 align="left">Our DayZ Server</h4>
+<h4 align="left">Our DayZ Servers</h4>
+<h3 align="left">Namalsk</h3>
+<div align="left" >
+    <a href="https://www.battlemetrics.com/servers/dayz/24533984">
+        <img width="100" src="https://user-images.githubusercontent.com/1233021/210261430-00a6732a-3b23-446f-986d-6c2a276ef0f6.png" />
+    </a>
+</div>
+<h3 align="left">Banov</h3>
 <div align="left" >
     <a href="https://www.battlemetrics.com/servers/dayz/24533984">
         <img width="100" src="https://user-images.githubusercontent.com/1233021/210261430-00a6732a-3b23-446f-986d-6c2a276ef0f6.png" />
