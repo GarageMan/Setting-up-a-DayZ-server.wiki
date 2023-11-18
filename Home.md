@@ -16,7 +16,7 @@
         <img width="100" src="https://user-images.githubusercontent.com/1233021/210210923-4701ce51-2aed-4684-aa75-aa4204852170.png" />
     </a> 
 </div>
-<h4 align="right">Our Discord Server</h4>
+<h3 align="right">Our Discord Server</h3>
 
 ***
 
