@@ -242,7 +242,7 @@ Root cause: The time to Life in the file **types.xml** is too low. Set the value
 
 That happens because the lifetime settings for these objects in the hardcore version of Namalsk are set to a few seconds only - base building is not in focus of the hardcore version!
 
-Mitigate that by rising the value of the lifetime to something like 3888000 seconds, so the object will last "forever".
+Mitigate that by rising the value of the lifetime to something like 3,888,000 seconds, so the object will last "forever" (or, more specific, 45 days).
 
 ```xml
 ...	
