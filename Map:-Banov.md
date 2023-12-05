@@ -191,7 +191,7 @@ I changed the temperatur-settings in **cfggameplay.json**:
 
 If you're hosting a server with WinterChernarus & NamalskSurvival you need do change the 1s to 0s in the file WinterChernarus.json:
 ```json
-// interChernarus.json
+// WinterChernarus.json
 
 {
     "Force winter months": 0,
