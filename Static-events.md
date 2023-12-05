@@ -55,7 +55,7 @@ To have spooky zones in some places you can define static events using `triggers
 | Smoke_bonfire | light column of smoke |
 | EffectTrigger | no damage |
 | contaminated_area_gas_bigass | green, flat smoke |
-| spooky_mist | Wwhite, flat smoke |
+| spooky_mist | white, flat smoke |
 | PPERequester_GlassesSportBlack | sunglasses effect, no damage |
 | PPERequester_GlassesSportBlue  | sunglasses effect, no damage |
 | PPERequester_GlassesSportGreen  | sunglasses effect, no damage |
