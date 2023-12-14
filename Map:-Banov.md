@@ -54,7 +54,7 @@ class Missions
 
 # Banov specific tags, flags, categories
 
-## user names
+## user name =
 	TownVillage
 	TownVillageOfficeSchool
 	Tier12
