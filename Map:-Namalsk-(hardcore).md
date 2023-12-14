@@ -189,44 +189,44 @@ Change the logon/logoff time
 
 # The types_dzn.types
 
-The file `dzn_types.xml`adds Namalsk-specifiz objects:
+The file `types_dzn.xml`adds Namalsk-specifiz objects:
 
--- | -- | -- | --
-dzn_alicebag_wintercamo | dzn_EpoxyPutty | dzn_milberet_red | dzn_smershvest_black
-dzn_apsi | dzn_FirstAidKit | dzn_milberet_specnaz | dzn_smershvest_white
-dzn_assaultbag_winter | dzn_ghilliebushragtandark | dzn_module_card | dzn_snowball_large
-dzn_athena_action1 | dzn_ghilliebushragwinter | dzn_module_ext | dzn_snowball_medium
-dzn_athena_action2 | dzn_ghilliehoodtandark | dzn_module_ext2 | dzn_snowball_small
-dzn_athena_planning | dzn_ghilliehoodwinter | dzn_module_lantia | dzn_SodaCan_Cola
-dzn_athena3_august | dzn_ghilliesuittandark | dzn_module_surge | dzn_SodaCan_Fronta
-dzn_athena3_exp1 | dzn_ghilliesuitwinter | dzn_netanyas_log | dzn_SodaCan_Kvass
-dzn_athena3_exp2 | dzn_ghillietoptandark | dzn_oxygenated_blood | dzn_SodaCan_Pipsi
-dzn_athena3_october | dzn_ghillietopwinter | dzn_Pajka | dzn_SodaCan_Spite
-dzn_att_ghillie_tandark | dzn_gorka_pants_winter | dzn_Pajka_Opened | dzn_SpaghettiCan
-dzn_att_ghillie_winter | dzn_gorka_up_winter | dzn_Pate | dzn_SpaghettiCan_Opened
-dzn_bagtortilla_white | dzn_GorkaHelmet_White | dzn_Pate_Opened | dzn_sumrak_pants_coldw
-dzn_BakedBeansCan | dzn_gorkahood_autumn | dzn_PeachesCan | dzn_sumrak_up_coldw
-dzn_BakedBeansCan_Opened | dzn_gorkahood_flat | dzn_PeachesCan_Opened | dzn_sumrakhood_coldw
-dzn_BallisticHelmet_White | dzn_gorkahood_pautrev | dzn_phoenix_log_1 | dzn_tacticalshirt_olive_ru
-dzn_ballisticvest_nac | dzn_gorkahood_winter | dzn_phoenix_log_2 | dzn_tacticalshirt_tan_ru
-dzn_bandana_wintercamopattern | dzn_highcapacityvest_nac | dzn_phoenix_log_3 | dzn_tacticalshirt_white_ru
-dzn_blueprint_lehs | dzn_Honey | dzn_phoenix_log_4 | dzn_tool_watch
-dzn_BrisketSpread | dzn_lantia_december | dzn_phoenix_log_5 | dzn_tool_watch2
-dzn_BrisketSpread_Opened | dzn_lantia_vega7 | dzn_phoenix_stash | dzn_TunaCan
-dzn_bubblegoose_blue | dzn_lehs | dzn_platecarrierholster_nac | dzn_TunaCan_Opened
-dzn_bubblegoose_green | dzn_lehs_battery | dzn_platecarrierpouches_nac | dzn_ukassvest_white
-dzn_bubblegoose_orange | dzn_lehs_helmet | dzn_platecarriervest_nac | dzn_UnknownFoodCan
-dzn_bubblegoose_red | dzn_lehs_helmet_visor | dzn_PorkCan | dzn_UnknownFoodCan_Opened
-dzn_Canteen | dzn_lehs_o2tank | dzn_PorkCan_Opened | dzn_vega7_enzyme
-dzn_CatFoodCan | dzn_Lunchmeat | dzn_Pot | dzn_vinyl_bubson
-dzn_CatFoodCan_Opened | dzn_Lunchmeat_Opened | dzn_printer_filament_abs | dzn_WaterBottle
-dzn_coyotebag_white | dzn_map_namalsk | dzn_printer_filament_nylon | dzn_yeger_pants_coldw
-dzn_ | dzn_Marmalade | dzn_printer_filament_tpc | dzn_yeger_pants_woodl
-dzn_DogFoodCan | dzn_meme_banana | dzn_SardinesCan | dzn_yeger_up_coldw
-dzn_DogFoodCan_Opened | dzn_milberet_black | dzn_SardinesCan_Opened | dzn_yeger_up_woodl
-dzn_DuctTape | dzn_milberet_blue | dzn_smershbackpack_black | dzn_yegerhood_coldw
-dzn_ElectronicRepairKit | dzn_milberet_green | dzn_smershbackpack_white | dzn_yegerhood_woodl
-
+| Object1 | Objec2 | Objec3 | Objec4 |
+| :---: | :---: | :---: | :---: |
+| dzn_alicebag_wintercamo | dzn_EpoxyPutty | dzn_milberet_red | dzn_smershvest_black |
+| dzn_apsi | dzn_FirstAidKit | dzn_milberet_specnaz | dzn_smershvest_white |
+| dzn_assaultbag_winter | dzn_ghilliebushragtandark | dzn_module_card | dzn_snowball_large |
+| dzn_athena_action1 | dzn_ghilliebushragwinter | dzn_module_ext | dzn_snowball_medium |
+| dzn_athena_action2 | dzn_ghilliehoodtandark | dzn_module_ext2 | dzn_snowball_small |
+| dzn_athena_planning | dzn_ghilliehoodwinter | dzn_module_lantia | dzn_SodaCan_Cola |
+| dzn_athena3_august | dzn_ghilliesuittandark | dzn_module_surge | dzn_SodaCan_Fronta |
+| dzn_athena3_exp1 | dzn_ghilliesuitwinter | dzn_netanyas_log | dzn_SodaCan_Kvass |
+| dzn_athena3_exp2 | dzn_ghillietoptandark | dzn_oxygenated_blood | dzn_SodaCan_Pipsi |
+| dzn_athena3_october | dzn_ghillietopwinter | dzn_Pajka | dzn_SodaCan_Spite |
+| dzn_att_ghillie_tandark | dzn_gorka_pants_winter | dzn_Pajka_Opened | dzn_SpaghettiCan |
+| dzn_att_ghillie_winter | dzn_gorka_up_winter | dzn_Pate | dzn_SpaghettiCan_Opened |
+| dzn_bagtortilla_white | dzn_GorkaHelmet_White | dzn_Pate_Opened | dzn_sumrak_pants_coldw |
+| dzn_BakedBeansCan | dzn_gorkahood_autumn | dzn_PeachesCan | dzn_sumrak_up_coldw |
+| dzn_BakedBeansCan_Opened | dzn_gorkahood_flat | dzn_PeachesCan_Opened | dzn_sumrakhood_coldw |
+| dzn_BallisticHelmet_White | dzn_gorkahood_pautrev | dzn_phoenix_log_1 | dzn_tacticalshirt_olive_ru |
+| dzn_ballisticvest_nac | dzn_gorkahood_winter | dzn_phoenix_log_2 | dzn_tacticalshirt_tan_ru |
+| dzn_bandana_wintercamopattern | dzn_highcapacityvest_nac | dzn_phoenix_log_3 | dzn_tacticalshirt_white_ru |
+| dzn_blueprint_lehs | dzn_Honey | dzn_phoenix_log_4 | dzn_tool_watch |
+| dzn_BrisketSpread | dzn_lantia_december | dzn_phoenix_log_5 | dzn_tool_watch2 |
+| dzn_BrisketSpread_Opened | dzn_lantia_vega7 | dzn_phoenix_stash | dzn_TunaCan |
+| dzn_bubblegoose_blue | dzn_lehs | dzn_platecarrierholster_nac | dzn_TunaCan_Opened |
+| dzn_bubblegoose_green | dzn_lehs_battery | dzn_platecarrierpouches_nac | dzn_ukassvest_white |
+| dzn_bubblegoose_orange | dzn_lehs_helmet | dzn_platecarriervest_nac | dzn_UnknownFoodCan |
+| dzn_bubblegoose_red | dzn_lehs_helmet_visor | dzn_PorkCan | dzn_UnknownFoodCan_Opened |
+| dzn_Canteen | dzn_lehs_o2tank | dzn_PorkCan_Opened | dzn_vega7_enzyme |
+| dzn_CatFoodCan | dzn_Lunchmeat | dzn_Pot | dzn_vinyl_bubson |
+| dzn_CatFoodCan_Opened | dzn_Lunchmeat_Opened | dzn_printer_filament_abs | dzn_WaterBottle |
+| dzn_coyotebag_white | dzn_map_namalsk | dzn_printer_filament_nylon | dzn_yeger_pants_coldw |
+| dzn_  | dzn_Marmalade | dzn_printer_filament_tpc | dzn_yeger_pants_woodl |
+| dzn_DogFoodCan | dzn_meme_banana | dzn_SardinesCan | dzn_yeger_up_coldw |
+| dzn_DogFoodCan_Opened | dzn_milberet_black | dzn_SardinesCan_Opened | dzn_yeger_up_woodl |
+| dzn_DuctTape | dzn_milberet_blue | dzn_smershbackpack_black | dzn_yegerhood_coldw |
+| dzn_ElectronicRepairKit | dzn_milberet_green | dzn_smershbackpack_white | dzn_yegerhood_woodl |
 # Modifications
 
 ## Increasing the EVR storms etc.
