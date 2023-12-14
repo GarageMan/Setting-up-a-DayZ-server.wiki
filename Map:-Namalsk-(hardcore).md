@@ -121,6 +121,62 @@ Change the logon/logoff time
 ```
 ### anything else?
 
+# Namalsk specific tags, flags, categories
+
+## user name =
+	Tier1
+	Tier2
+	Tier3
+	Tier4
+	Tier5
+	Tier6
+	Tier7
+	Tier12
+	Tier23
+	Tier34
+	Tier45
+	Tier56
+	Tier67
+	Tier123
+	Tier234
+	Tier345
+	Tier567
+	Tier1234
+
+## category name =
+	bags
+	clothes
+	containers
+	explosives
+	food
+	lantia
+	lore
+	lore
+	pistols
+	rifles
+	tools
+	vehiclesparts
+	weapons
+	
+## tag name =
+	civilian
+	farm
+	firefighter
+	fishing
+	hunting
+	industrial
+	medical
+	military
+	police
+	seaice
+	seasonalevent
+
+## usage name =
+	Does not exist on Namalsk!!
+
+## value name =
+	Does not exist on Namalsk!
+
 ## Increasing the EVR storms etc.
 
 ```
