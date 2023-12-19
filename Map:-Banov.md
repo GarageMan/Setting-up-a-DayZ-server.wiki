@@ -141,7 +141,19 @@ The original non-emmisive Canon is un-touched. You will have to edit your Types/
 ## Add more Zombies (SpawnerBabuka)
 Use the workshop [SpawnerBubaka](https://steamcommunity.com/sharedfiles/filedetails/?id=2482312670) with the json file posted in the workshop’s comments ([G-Drive](https://drive.google.com/file/d/1TyDGkUA4OS6b8vy0wRV0_2ac9uw0fny_/view?usp=sharing)).
 
-That will add zombie spawns at vey unexpected places on Banov!!! HIGHLY RECOMMENDED BY ME!
+The configuration is related to Stalker Mutants, which is not an open-source workshop. I exchanged all the Stalker-entries with Mutants from the following workshop: XZ_...
+
+I am using only a few of these mutants on our Banov server.
+Due to these mutants only spawn in controlled by SpawnerBubaku we do not need entries in the events.xml, etc. 
+
+types.xml
+spawnabletypes.xml
+
+spawnabubaka-configuration file
+
+## Make Zombies harder
+To make the Zombies in harder in general, I am using the workshop PvP...
+
 ## Winter on Banov
 Subscribe to the Steam workshops, and copy/paste the content AND keys to your server.
 
@@ -208,3 +220,9 @@ Read more in the [workshop’s comments on Steam](https://steamcommunity.com/sha
 [BloodyNightmare WinterCamoSets](https://steamcommunity.com/sharedfiles/filedetails/?id=2305428019)
 
 [AdditionalFrozenFoodNamalsk](https://steamcommunity.com/sharedfiles/filedetails/?id=2392955057)
+
+## Trader on Banov
+We are using the "standard" Trader mod "Dr. Jones".
+The trader location it self will be loader by DayZEditorLoader as .dze files (link to our files)
+
+TraderObjects.xml, TraderConfig.xml, and TraderVehicleParts.xml
