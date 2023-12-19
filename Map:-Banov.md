@@ -146,12 +146,10 @@ The configuration file is related to Stalker Mutants, which is not an open-sourc
 I am using only a few of these mutants on our Banov server.
 Due to these mutants only spawn in controlled by SpawnerBubaku we do not need entries in the `events.xml`, etc. 
 
-types.xml
-spawnabletypes.xml
-spawnabubaka-configuration file
+Download our [example files](https://github.com/GarageMan/Setting-up-a-DayZ-server/tree/main/DayZ_Files/XZone%20STALKER%20Mutants)
 
 ## Make Zombies harder
-To make the Zombies in harder in general, I am using the workshop PvP...
+To make the Zombies in harder in general, I am using the workshop [PvZmod Customizable Zombies](https://steamcommunity.com/sharedfiles/filedetails/?id=2051775667.)
 
 ## Winter on Banov
 Subscribe to the Steam workshops, and copy/paste the content AND keys to your server.
@@ -163,7 +161,7 @@ Subscribe to the Steam workshops, and copy/paste the content AND keys to your se
 3. @WinterLivonia ([1984446692](https://steamcommunity.com/sharedfiles/filedetails/?id=1984446692)).
 
 
-I have added `@ColdChernarus` and `@Namalsk_Survival` (plus the **types_dzn.xml** from **Namalsk (hardcore)** with some light modifications for the use on non-Namalsk servers).
+I have added **ColdChernarus** and **Namalsk_Survival** (plus the `types_dzn.xml` from **Namalsk (hardcore)** with some light modifications for the use on non-Namalsk servers).
 
 I am using the original Namalsk `init.c` instead of the Banov version, and set the game date to mid of December (fixed).
 
@@ -201,7 +199,7 @@ I changed the temperatur-settings in **cfggameplay.json**:
 
 ### @ColdChernarus ([2328820510)](https://steamcommunity.com/sharedfiles/filedetails/?id=2328820510)
 
-If you're hosting a server with WinterChernarus & NamalskSurvival you need do change the 1s to 0s in the file WinterChernarus.json:
+If you're hosting a server with WinterChernarus & NamalskSurvival you need do change the 1s to 0s in the file `WinterChernarus.json`:
 
 ```json
 // WinterChernarus.json
@@ -227,7 +225,7 @@ We are using the "standard" [Trader (Dr. Jones)](https://steamcommunity.com/shar
 
 The trader location it self will be loader by DayZEditorLoader as .dze files ([link to our files](https://github.com/GarageMan/Setting-up-a-DayZ-server/blob/main/DayZ_Files/Banov_Trader%20v2.zip))
 
-[TraderObjects.xml](https://github.com/GarageMan/Setting-up-a-DayZ-server/blob/main/DayZ_Files/TraderObjects.txt), [TraderConfig.xml](https://github.com/GarageMan/Setting-up-a-DayZ-server/blob/main/DayZ_Files/TraderConfig.txt), and [TraderVehicleParts.xml](https://github.com/GarageMan/Setting-up-a-DayZ-server/blob/main/DayZ_Files/TraderVehicleParts.txt)
+[Our Trader files}(https://github.com/GarageMan/Setting-up-a-DayZ-server/tree/main/DayZ_Files/Banov%20Trader)
 
 ![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/889b30f6-99fd-4dc6-b7df-b4952d06112f)
 
