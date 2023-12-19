@@ -138,17 +138,16 @@ The original non-emmisive Canon is un-touched. You will have to edit your Types/
 		<usage name="Military"/>
 	</type>
 ```
-## Add more Zombies (SpawnerBabuka)
-Use the workshop [SpawnerBubaka](https://steamcommunity.com/sharedfiles/filedetails/?id=2482312670) with the json file posted in the workshop’s comments ([G-Drive](https://drive.google.com/file/d/1TyDGkUA4OS6b8vy0wRV0_2ac9uw0fny_/view?usp=sharing)).
+## Add more Zombies (SpawnerBubaku)
+Use the workshop [SpawnerBubaku](https://steamcommunity.com/sharedfiles/filedetails/?id=2482312670) with the json file posted in the workshop’s comments ([G-Drive](https://drive.google.com/file/d/1TyDGkUA4OS6b8vy0wRV0_2ac9uw0fny_/view?usp=sharing)).
 
-The configuration is related to Stalker Mutants, which is not an open-source workshop. I exchanged all the Stalker-entries with Mutants from the following workshop: XZ_...
+The configuration file is related to Stalker Mutants, which is not an open-source workshop. I exchanged all the Stalker-entries with Mutants from the following workshop: [XZone_STALKER_Mutants](https://steamcommunity.com/sharedfiles/filedetails/?id=2525642572)
 
 I am using only a few of these mutants on our Banov server.
-Due to these mutants only spawn in controlled by SpawnerBubaku we do not need entries in the events.xml, etc. 
+Due to these mutants only spawn in controlled by SpawnerBubaku we do not need entries in the `events.xml`, etc. 
 
 types.xml
 spawnabletypes.xml
-
 spawnabubaka-configuration file
 
 ## Make Zombies harder
