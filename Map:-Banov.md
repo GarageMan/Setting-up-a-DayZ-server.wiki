@@ -163,11 +163,12 @@ Subscribe to the Steam workshops, and copy/paste the content AND keys to your se
 
 3. @WinterLivonia ([1984446692](https://steamcommunity.com/sharedfiles/filedetails/?id=1984446692)).
 
-Add the workshop names to the starting parameters for your server:
 
 I have added `@ColdChernarus` and `@Namalsk_Survival` (plus the **types_dzn.xml** from **Namalsk (hardcore)** with some light modifications for the use on non-Namalsk servers).
 
-I am using the original Namalsk **init.c** instead of the Banov version, and set the game date to mid of December (fixed):
+I am using the original Namalsk `init.c` instead of the Banov version, and set the game date to mid of December (fixed).
+
+Add the static date to your `init.c`:
 
 ```c
 // init.c
@@ -202,6 +203,7 @@ I changed the temperatur-settings in **cfggameplay.json**:
 ### @ColdChernarus ([2328820510)](https://steamcommunity.com/sharedfiles/filedetails/?id=2328820510)
 
 If you're hosting a server with WinterChernarus & NamalskSurvival you need do change the 1s to 0s in the file WinterChernarus.json:
+
 ```json
 // WinterChernarus.json
 
@@ -212,7 +214,7 @@ If you're hosting a server with WinterChernarus & NamalskSurvival you need do ch
 ```
 Read more in the [workshop’s comments on Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2328820510).
 
-### Additional workshops
+### Additional winter-related workshops
 [Cold Chernarus](https://steamcommunity.com/sharedfiles/filedetails/?id=2328820510)
 
 [Namalsk Survival](https://steamcommunity.com/sharedfiles/filedetails/?id=2289461232)
