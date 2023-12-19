@@ -222,7 +222,13 @@ Read more in the [workshop’s comments on Steam](https://steamcommunity.com/sha
 [AdditionalFrozenFoodNamalsk](https://steamcommunity.com/sharedfiles/filedetails/?id=2392955057)
 
 ## Trader on Banov
-We are using the "standard" Trader mod "Dr. Jones".
-The trader location it self will be loader by DayZEditorLoader as .dze files (link to our files)
+We are using the "standard" [Trader (Dr. Jones)](https://steamcommunity.com/sharedfiles/filedetails/?id=1590841260).
 
-TraderObjects.xml, TraderConfig.xml, and TraderVehicleParts.xml
+The trader location it self will be loader by DayZEditorLoader as .dze files ([link to our files](https://github.com/GarageMan/Setting-up-a-DayZ-server/blob/main/DayZ_Files/Banov_Trader%20v2.zip))
+
+[TraderObjects.xml](https://github.com/GarageMan/Setting-up-a-DayZ-server/blob/main/DayZ_Files/TraderObjects.txt), [TraderConfig.xml](https://github.com/GarageMan/Setting-up-a-DayZ-server/blob/main/DayZ_Files/TraderConfig.txt), and [TraderVehicleParts.xml](https://github.com/GarageMan/Setting-up-a-DayZ-server/blob/main/DayZ_Files/TraderVehicleParts.txt)
+
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/889b30f6-99fd-4dc6-b7df-b4952d06112f)
+
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/b9b18ec5-39b3-4bd6-a5ac-093dbc8dbc78)
+
