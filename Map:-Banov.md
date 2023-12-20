@@ -163,7 +163,7 @@ Subscribe to the Steam workshops, and copy/paste the content AND keys to your se
 
 I have added **ColdChernarus** and **Namalsk_Survival** (plus the `types_dzn.xml` from **Namalsk (hardcore)** with some light modifications for the use on non-Namalsk servers).
 
-**IMPORTANT**: I'd recommend commenting out the beginning of the EVR event with a "//". EVR storms don't work as intended on Chernarus since the assets from Namalsk are not present.
+**IMPORTANT**: I do recommend commenting out the beginning of the EVR event with a "//". EVR storms don't work as intended on Chernarus since the assets from Namalsk are not present.
 
 I am using the original Namalsk `init.c` instead of the Banov version, and set the game date to mid of December (fixed).
 
@@ -227,7 +227,7 @@ We are using the "standard" [Trader (Dr. Jones)](https://steamcommunity.com/shar
 
 The trader location it self will be loader by DayZEditorLoader as .dze files ([link to our files](https://github.com/GarageMan/Setting-up-a-DayZ-server/blob/main/DayZ_Files/Banov_Trader%20v2.zip))
 
-[Our Trader files}(https://github.com/GarageMan/Setting-up-a-DayZ-server/tree/main/DayZ_Files/Banov%20Trader)
+[Our Trader files](https://github.com/GarageMan/Setting-up-a-DayZ-server/tree/main/DayZ_Files/Banov%20Trader)
 
 ![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/889b30f6-99fd-4dc6-b7df-b4952d06112f)
 
