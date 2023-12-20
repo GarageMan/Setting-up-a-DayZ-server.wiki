@@ -180,14 +180,21 @@ Add the static date to your `init.c`:
 		GetGame().GetWorld().SetDate( year, month, day, hour, minute );
 	}
 ...
+class CustomMission: MissionServer
+{
+	
+	override void OnInit()
+	{
+		super.OnInit();
+
 		if ( m_EventManagerServer )
 		{
 			m_EventManagerServer.OnInitServer( true, 550, 1000, 2 );
 			m_EventManagerServer.RegisterEvent( Aurora, 0.85 );
 			m_EventManagerServer.RegisterEvent( Blizzard, 0.8 );
-			m_EventManagerServer.RegisterEvent( ExtremeCold, 0.6 );
-			m_EventManagerServer.RegisterEvent( Snowfall, 0.8 );
-			m_EventManagerServer.RegisterEvent( HeavyFog, 0.8 );
+			m_EventManagerServer.RegisterEvent( ExtremeCold, 0.4 );
+			m_EventManagerServer.RegisterEvent( Snowfall, 0.7 );
+			m_EventManagerServer.RegisterEvent( HeavyFog, 0.5 );
 		}
 	}
 ...
