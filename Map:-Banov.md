@@ -156,7 +156,7 @@ Subscribe to the Steam workshops, and copy/paste the content AND keys to your se
 
 1. @Winter_Banov ([2599190826](https://steamcommunity.com/sharedfiles/filedetails/?id=2599190826)), 
 
-2. @WinterChernarus ([1597140327](https://steamcommunity.com/sharedfiles/filedetails/?id=1597140327)), and 
+2. @WinterChernarus**V2** ([2981609048](https://steamcommunity.com/sharedfiles/filedetails/?id=2981609048)), and 
 
 3. @WinterLivonia ([1984446692](https://steamcommunity.com/sharedfiles/filedetails/?id=1984446692)).
 
@@ -208,7 +208,7 @@ I changed the temperatur-settings in **cfggameplay.json**:
 
 ### @ColdChernarus ([2328820510)](https://steamcommunity.com/sharedfiles/filedetails/?id=2328820510)
 
-If you're hosting a server with WinterChernarus & NamalskSurvival you need to switch the 1s to 0s in the file `WinterChernarus.json`:
+If you're hosting a server with WinterChernarusV2 & NamalskSurvival you need to switch the 1s to 0s in the file `WinterChernarus.json`:
 
 ```json
 // WinterChernarus.json
