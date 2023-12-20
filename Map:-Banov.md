@@ -208,7 +208,7 @@ I changed the temperatur-settings in **cfggameplay.json**:
 
 ### @ColdChernarus ([2328820510)](https://steamcommunity.com/sharedfiles/filedetails/?id=2328820510)
 
-If you're hosting a server with WinterChernarus & NamalskSurvival you need do change the 1s to 0s in the file `WinterChernarus.json`:
+If you're hosting a server with WinterChernarus & NamalskSurvival you need to switch the 1s to 0s in the file `WinterChernarus.json`:
 
 ```json
 // WinterChernarus.json
