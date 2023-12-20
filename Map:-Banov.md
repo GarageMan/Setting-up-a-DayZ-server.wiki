@@ -163,6 +163,8 @@ Subscribe to the Steam workshops, and copy/paste the content AND keys to your se
 
 I have added **ColdChernarus** and **Namalsk_Survival** (plus the `types_dzn.xml` from **Namalsk (hardcore)** with some light modifications for the use on non-Namalsk servers).
 
+**IMPORTANT**: I'd recommend commenting out the beginning of the EVR event with a "//". EVR storms don't work as intended on Chernarus since the assets from Namalsk are not present.
+
 I am using the original Namalsk `init.c` instead of the Banov version, and set the game date to mid of December (fixed).
 
 Add the static date to your `init.c`:
