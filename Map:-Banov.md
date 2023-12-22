@@ -236,7 +236,14 @@ The trader location it self will be loader by DayZEditorLoader as .dze files ([l
 
 [Our Trader files](https://github.com/GarageMan/Setting-up-a-DayZ-server/tree/main/DayZ_Files/Banov%20Trader)
 
-![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/889b30f6-99fd-4dc6-b7df-b4952d06112f)
-
-![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/b9b18ec5-39b3-4bd6-a5ac-093dbc8dbc78)
+![Banov Trader - Vehicle Parts and Tools](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/2cb11f92-ff69-41db-b378-5ebb51f6b6b9)
+![Banov Trader - Food and Hunting Equipment](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/4df1d72e-1e91-41dc-b32e-80a9ea05c1f0)
+![Banov Trader - Military Clothing](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/273b2746-a000-498a-963a-06988603cad2)
+![Banov Trader - Weapons](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/b77bd0d3-4158-422d-8133-1616bed79e47)
+![Banov Trader - Ammo](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/49a83b57-1199-4f5d-8d29-4d90979e3c0a)
+![Banov Trader - Cars](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/c696cff5-8766-45cd-9d29-be948958177f)
+![Banov Trader - Rare items](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/6467267b-d060-4fd1-ab2d-5b13dd6a8f56)
+![Banov Trader - Civiilian Clothing](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/9531f7bd-a69b-4a1f-b4c9-c7440ee528a1)
+![Banov Trader - Medic](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/1af7aba0-0d70-4b34-8a54-f37149eb7f33)
+![Banov Trader - Airport](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/26c09f06-82d9-45be-89ef-42c20d94685c)
 
