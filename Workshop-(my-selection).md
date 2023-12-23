@@ -318,8 +318,7 @@ The following mods seem to be a good basic for a real survival feeling in DayZ, 
 
 ### Workshops by Hunterz
 
-*
-[Treasure](https://steamcommunity.com/sharedfiles/filedetails/?id=1982919196) plus [TreasurePhotos](https://steamcommunity.com/sharedfiles/filedetails/?id=2098595838)
+* [Treasure](https://steamcommunity.com/sharedfiles/filedetails/?id=1982919196) plus [TreasurePhotos](https://steamcommunity.com/sharedfiles/filedetails/?id=2098595838)
 
 * [Search For Loot](https://steamcommunity.com/sharedfiles/filedetails/?id=2863278667)
 
