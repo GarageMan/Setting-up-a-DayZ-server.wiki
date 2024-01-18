@@ -34,6 +34,16 @@ class Missions
 <img width="500px"
      src="https://user-images.githubusercontent.com/1233021/210232902-23c492fa-1ff1-4383-b25e-7999059980ae.png" />
 
+### Error in events.xml file
+
+The config lines for the event "Sedan02" is using a configuration which causes an xml pharsing error.
+Remove that line, and the error will be gone ;-)
+
+'Unknown value of position element when parsing event VehicleSedan02'
+
+``<position>child</position>``
+
+I have no idea what that parameter is used for, but due to no other vehicle event is using that parameter it seems to me not needed.
 ## Client and server preparations
 
 1. On Steam subscribe to the DayZ workshop Banov ([2415195639](https://steamcommunity.com/sharedfiles/filedetails/?id=2415195639))
