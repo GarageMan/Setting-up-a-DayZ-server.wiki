@@ -779,10 +779,10 @@ I have added loot to be spawned in several objects (like the Zombies, clothing e
 		<item name="GPSReceiver" chance="0.05" >
 			<attachments chance="0.25" >
 				<item name="Battery9V" chance="0.33" />
-				<item name="Battery9V_1" chance="0.27" />				<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_2" chance="0.20" />				<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_3" chance="0.13" />				<!-- element of workshop "CJ187 More Items" -->
-				<item name="Battery9V_4" chance="0.07" />				<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_1" chance="0.27" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_2" chance="0.20" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_3" chance="0.13" />		<!-- element of workshop "CJ187 More Items" -->
+				<item name="Battery9V_4" chance="0.07" />		<!-- element of workshop "CJ187 More Items" -->
 			</attachments>
 		</item>
 	</cargo>
