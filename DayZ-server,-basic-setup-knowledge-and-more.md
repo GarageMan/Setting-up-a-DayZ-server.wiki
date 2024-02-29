@@ -175,7 +175,7 @@ To validate changed JSON files, always use the following page, for example: [JSO
 
 ## Error and issue handling
 
-## DayZ does not start in fullscreen
+### DayZ does not start in fullscreen
 That is, obviously, a client issue, which can be solved in two ways:
 1. Press ALT-RETURN when in windowed mode.
 2. Change the settings in the client menu.
@@ -201,7 +201,6 @@ AnisoFilter=2;
 TerrainDetail=3;
 FXAA=4;
 ```
-
 
 ### Type does not exist. (Typo?)
 
