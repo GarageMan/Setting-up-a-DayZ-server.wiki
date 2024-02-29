@@ -814,6 +814,35 @@ Namalsk is using `tag name` instead of `usage name`
 |  |  | UpperStorage |
 |  |  | Weapons  |
 
+## Loot Economy
+
+[helpthedeadwalk](https://www.reddit.com/user/helpthedeadwalk/) released an articel on reddit in February 2023, which describes the parameters for the loot economy:
+
+>how does the Central Loot Economy work?
+>
+>Loot spawns based on a number of attributes, but in general there is min/max/location. The server will spawn up to max, queue up what it can't spawn (due to lack of appropriate open locations) and will respawn when min is reached. Min can be reached by a player looting an item or having its lifetime expire. There are other attributes as well, but that's the TLDR.
+>
+>Loot items have the following attributes:
+>
+| attribute | description |
+| --- | --- |
+| LIFETIME (seconds) | time until despawn. Reset on last interaction or while in a container. |
+| RESTOCK (seconds) | time until an item is placed into the spawn queue. This can be used to prevent the "loot waves" of similar items, but is hardly used. |
+| NOMINAL(MAX) | maximum number of a particular item that the server will allow spawned into the world at once. |
+| MIN | minimum number os a particular item that server will allow until respawn starts. items are respawned up to NOMIMAL and/or queued RESTOCK seconds apart. |
+| QUANTMIN/MAX | percent range that a container may be filled on spawn. Use for items like water bottles, canteens, mags, pills, etc. |
+| VALUE | Tier 1,2,3,4 & Unique (any or all). Indicates which zone to spawn. Zones are specific areas of the map. Chernarus has 4 tiers, while Livonia has 3. |
+| | [Chernarus Loot Tier Map](https://www.reddit.com/r/dayz/comments/ldlj84/chernarus_loot_tier_map_using_the_current_data/) and [Livonia Loot Tier Map](https://www.reddit.com/r/dayz/comments/e5nfrt/livonia_loot_tier_map/). [Unique Map Areas](https://www.reddit.com/r/dayz/comments/vdabfd/these_limegreen_areas_is_where_the_new_unique_tag/) |
+| USAGE | Type of structure loot will spawn in or on (Military, Police, Farm, Village, Town, Hunting, School, Industrial, Medic, Firefighter, Prison, Coast). [Location definitions](https://dayz.gamepedia.com/Central_Loot_Economy#Location_Tag) |
+| FLAGS | various other attributes. |
+| IN_CARGO | when determining MAX, count items in cargo (vehicle inventory) |
+| IN_HOARDER | when determining MAX, count items in storage (tents, barrels, crates, chests as well as buried stashes). This is the attribute that makes items truly RARE since above ground storage items last for 45 days without interaction and buried stashes last 14 days without interaction. |
+| IN_MAP | when determining MAX, count items on the map. Always used. |
+| IN_PLAYER | when determining MAX, count items in a players inventory, but ONLY WHILE A PLAYER IS LOGGED IN. |
+| DELOOT | refers to items that can only be found at a Dynamic Events |
+| | Dyanmic Events generally spawn vehicle and wrecks of a certain type, which then determines the type of loot (PoliceConvoy/Police, HeliCrash/Military, MilitaryConvoy/Military, Train/Military+Industrial) |
+| CRAFTED | is an item that can only be crafted. |
+
 ## Server wipe
 
 1. Stop your server.
