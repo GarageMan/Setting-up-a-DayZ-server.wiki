@@ -239,6 +239,78 @@ Read more in the [workshop’s comments on Steam](https://steamcommunity.com/sha
 
 [AdditionalFrozenFoodNamalsk](https://steamcommunity.com/sharedfiles/filedetails/?id=2392955057)
 
+## Survivor Missions
+
+The workshop [Survivor Mission](https://steamcommunity.com/sharedfiles/filedetails/?id=1988925918) enables you to setup missions, not only on Chernarus, but also on Banov etc.
+
+Please refer to the [github](https://github.com/Bitverbieger/SurvivorMissions/tree/master) for more information.
+
+The installation is easy, as allays. Do not forget to copy/paste the key ;-)
+
+BUT!!! You have to modify a few files to get the missions running on the specific map (Banov in this case):
+
+1. In the workhop directory, open the folder `serverfiles`.
+2.1. Copy/paste the subfolder `SurvivorMissions` from the folder `profile` to your server's config folder (`config`)
+
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/c4d2b6d5-68ba-401a-a46b-e21b083b9fba)
+
+2.2. In that new folder, rename the file `SurvivorStories.txt`in `SurvivorStories - original.txt` (for example).
+2.3. Rename the file `SurvivorStories_banov.txt` into `SurvivorStories.txt`.
+
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/95ea4f48-0878-47ea-ace2-6765a1d086a0)
+
+3.1. Copy/Paste the content of the folder `mpmissions` to your server's mpmissions-folder (mpmissions/empty.banov).
+
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/90180213-6522-42bc-bd80-e107aade99ec)
+
+3.2 In that new folder, change the filename `EventWorldData_banov.c` into `EventWorldData.c`
+
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/b615784c-0991-4183-9fe9-4834ee27805c)
+
+3.3 Switch to the subfolder `Missions` in that folder on your server.
+
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/72e025f2-85af-4ab3-b80a-544836e1dc04)
+
+3.4. Open the file `Mission.h`:
+
+```c
+#include "$CurrentDir:\\mpmissions\\SurvivorEvents.chernarusplus\\SurvivorMissionModule\\Missions\\Apartment.c"
+#include "$CurrentDir:\\mpmissions\\SurvivorEvents.chernarusplus\\SurvivorMissionModule\\Missions\\BearHunt.c"
+#include "$CurrentDir:\\mpmissions\\SurvivorEvents.chernarusplus\\SurvivorMissionModule\\Missions\\Camp.c"
+#include "$CurrentDir:\\mpmissions\\SurvivorEvents.chernarusplus\\SurvivorMissionModule\\Missions\\CityMall.c"
+#include "$CurrentDir:\\mpmissions\\SurvivorEvents.chernarusplus\\SurvivorMissionModule\\Missions\\CityStore.c"
+#include "$CurrentDir:\\mpmissions\\SurvivorEvents.chernarusplus\\SurvivorMissionModule\\Missions\\FreePigs.c"
+#include "$CurrentDir:\\mpmissions\\SurvivorEvents.chernarusplus\\SurvivorMissionModule\\Missions\\Ganja.c"
+#include "$CurrentDir:\\mpmissions\\SurvivorEvents.chernarusplus\\SurvivorMissionModule\\Missions\\Graveyard.c"
+#include "$CurrentDir:\\mpmissions\\SurvivorEvents.chernarusplus\\SurvivorMissionModule\\Missions\\Horde.c"
+#include "$CurrentDir:\\mpmissions\\SurvivorEvents.chernarusplus\\SurvivorMissionModule\\Missions\\PlaneCrash.c"
+#include "$CurrentDir:\\mpmissions\\SurvivorEvents.chernarusplus\\SurvivorMissionModule\\Missions\\Psilos.c"
+#include "$CurrentDir:\\mpmissions\\SurvivorEvents.chernarusplus\\SurvivorMissionModule\\Missions\\Shrooms.c"
+#include "$CurrentDir:\\mpmissions\\SurvivorEvents.chernarusplus\\SurvivorMissionModule\\Missions\\Transport.c"
+#include "$CurrentDir:\\mpmissions\\SurvivorEvents.chernarusplus\\SurvivorMissionModule\\Missions\\UrbanMall.c"
+```
+
+Notice the folder `SurvivorEvents.chernarusplus`. These entries have to be changed to the name of your mission's folder:
+
+```c
+#include "$CurrentDir:\\mpmissions\\\empty.banov\\\SurvivorMissionModule\\Missions\\Apartment.c"
+#include "$CurrentDir:\\mpmissions\\\empty.banov\\\SurvivorMissionModule\\Missions\\BearHunt.c"
+#include "$CurrentDir:\\mpmissions\\\empty.banov\\\SurvivorMissionModule\\Missions\\Camp.c"
+#include "$CurrentDir:\\mpmissions\\\empty.banov\\\SurvivorMissionModule\\Missions\\CityMall.c"
+#include "$CurrentDir:\\mpmissions\\\empty.banov\\\SurvivorMissionModule\\Missions\\CityStore.c"
+#include "$CurrentDir:\\mpmissions\\\empty.banov\\\SurvivorMissionModule\\Missions\\FreePigs.c"
+#include "$CurrentDir:\\mpmissions\\\empty.banov\\\SurvivorMissionModule\\Missions\\Ganja.c"
+#include "$CurrentDir:\\mpmissions\\\empty.banov\\\SurvivorMissionModule\\Missions\\Graveyard.c"
+#include "$CurrentDir:\\mpmissions\\\empty.banov\\\SurvivorMissionModule\\Missions\\Horde.c"
+#include "$CurrentDir:\\mpmissions\\\empty.banov\\\SurvivorMissionModule\\Missions\\PlaneCrash.c"
+#include "$CurrentDir:\\mpmissions\\\empty.banov\\\SurvivorMissionModule\\Missions\\Psilos.c"
+#include "$CurrentDir:\\mpmissions\\\empty.banov\\\SurvivorMissionModule\\Missions\\Shrooms.c"
+#include "$CurrentDir:\\mpmissions\\\empty.banov\\\SurvivorMissionModule\\Missions\\Transport.c"
+#include "$CurrentDir:\\mpmissions\\\empty.banov\\\SurvivorMissionModule\\Missions\\UrbanMall.c"
+```
+
+4. Save that file and restart your server.
+
 ## Trader on Banov
 We are using the "standard" [Trader (Dr. Jones)](https://steamcommunity.com/sharedfiles/filedetails/?id=1590841260).
 
