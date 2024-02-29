@@ -245,9 +245,12 @@ The workshop [Survivor Mission](https://steamcommunity.com/sharedfiles/filedetai
 
 You will find the Banov-specific files on the  [Banov Discord](https://discord.com/channels/638061185106837504/1152320150666739824).
 
-For more instructions for the installation please refer the to [github](https://github.com/Bitverbieger/SurvivorMissions/tree/master), and check [joe davies' guideline on YouTube](https://youtu.be/3c9-WtIZDWI).
+THIS IS A SERVER-SIDE-ONLY workshop.
+So, copy/paste the pbo not to a workshop folder (like '@SurvivorMissions'), but to the folder 'addons'.
 
-The installation is easy, as allays. Do not forget to copy/paste the key ;-)
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/049ff737-7947-42b7-aecc-79086e4fb628)
+
+Do not forget to copy/paste the key, to!
 
 BUT!!! You have to modify a few files to get the missions running on the specific map (Banov in this case):
 
@@ -344,6 +347,8 @@ Notice the folder `SurvivorEvents.chernarusplus`. These entries have to be chang
 ```
 
 4. Save that file and restart your server.
+
+5. For more instructions for the installation please refer the to [github](https://github.com/Bitverbieger/SurvivorMissions/tree/master), and check [joe davies' guideline on YouTube](https://youtu.be/3c9-WtIZDWI).
 
 ## Trader on Banov
 We are using the "standard" [Trader (Dr. Jones)](https://steamcommunity.com/sharedfiles/filedetails/?id=1590841260).
