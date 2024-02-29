@@ -243,7 +243,9 @@ Read more in the [workshop’s comments on Steam](https://steamcommunity.com/sha
 
 The workshop [Survivor Mission](https://steamcommunity.com/sharedfiles/filedetails/?id=1988925918) enables you to setup missions, not only on Chernarus, but also on Banov etc.
 
-Please refer to the [github](https://github.com/Bitverbieger/SurvivorMissions/tree/master) for more information.
+You will find the Banov-specific files on the  [Banov Discord](https://discord.com/channels/638061185106837504/1152320150666739824).
+
+For more instructions for the installation please refer the to [github](https://github.com/Bitverbieger/SurvivorMissions/tree/master), and check [joe davies' guideline on YouTube](https://youtu.be/3c9-WtIZDWI).
 
 The installation is easy, as allays. Do not forget to copy/paste the key ;-)
 
