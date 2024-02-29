@@ -1783,49 +1783,21 @@ I added the following required typpes from Chernarus to Namalsk hardcore types.x
 
 Source: https://cdn.discordapp.com/attachments/785222119889698837/1154190852839714836/namalsk.png
 
-# Trader on Tara isle 
+# Traders
 
-The basis of my trader is the data created by [Krylor](https://steamcommunity.com/sharedfiles/filedetails/?id=2349107969)Krylor, which I have imported to DayZEditor and modified it a bit:
+The main trader is located on Tara island.
+The vehicle trader, rare item trader, and the heli trader are located at other locations.
 
-1. I deleted some of the vanilla objects using the DayZEditor, like:
-```
-	Land_Shed_W6
-	Land_Workshop4
-	Land_Workshop2
-	Land_Shed_Closed
-	land_seb_bouda_plech
-	land_misc_barel_fire_2
-```
-2. I saved the file as .dze to load it via the DayZEditor Loader.
+I removed the (one) Zombie spawn point from `zombie_territories.xml`. Read more about that in [chapter](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/How-to-build-a-Trader#an-example)
 
-3a. I added a few objects (broken trees, [Forever_Lights_and_Campofires by Helkhiana](https://steamcommunity.com/sharedfiles/filedetails/?id=1890912719)
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/989fceeb-1714-4c0a-a30f-231316fceaff)
 
-3b. And deleted (CTRL-G) these line from the mapgrouppos.xml to avoid loot spawning in (without the buildings/objects):
-```xml
-	<group name="Land_Workshop4" pos="7265.928711 239.712799 7032.719238" rpy="0.025076 0.012405 -26.322222" a="116.322212" />
-	<group name="Land_Workshop2" pos="7259.395996 239.348907 7022.539551" rpy="-0.013943 0.024255 -119.892105" a="-150.107880" />
-	<group name="Land_Shed_W6" pos="7279.131836 240.109543 7040.708496" rpy="-0.000000 0.000000 154.537323" a="-64.537331" />
-	<group name="Land_Shed_Closed" pos="7272.294434 244.105789 7061.159668" rpy="-0.000000 0.000000 154.105789" a="-64.105797" />
-	<group name="Land_Sawmill_Illuminanttower" pos="7269.695313 248.797791 7074.691406" rpy="-0.000000 0.000000 -25.295294" a="115.295296" />
-```
-4. Load the mod [DayZ Editor Loader](https://steamcommunity.com/sharedfiles/filedetails/?id=2276010135) on your server. On the first run this mod will generated a folder called `EditorFiles` in your servers mission folder `mpmissions/hardcore.namalsk/EditorFiles`
+You will find all files (dze, and the configuration files for the traders) [here](https://github.com/GarageMan/Setting-up-a-DayZ-server/tree/main/DayZ%20Namalsk%20Server%20Files/DayZ%20Editor%20Files/Traders).
 
-![image](https://user-images.githubusercontent.com/1233021/218260443-5456dfa8-52f9-47db-bda7-a23ad3293a31.png)
+The dze.-files have to be copy/pasted into the folder `EditorFiles`, so that the DayZEditorLoader will load these files.
+You have to remove a few lines from the `mapgrouppos.xml`, so that no loot will spawn at the trader locations ;-)
 
-5. I removed the (one) Zombie spawn point from zombie_territories.xml. Read more about that in that [chapter](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/How-to-build-a-Trader#an-example)
-
-5. Stop the server.
-
-6. Drag the .dze files from the DayZ Editor working directory on your client and drop it in that new folder `EditorFiles` on your server.
-
-![image](https://user-images.githubusercontent.com/1233021/218260458-1d11da6d-a2d7-4e54-9fc9-3d1cd021c4de.png)
-
-7. Spawning Loot: Add this line of code to the end if your `init.c` main function to export loot to your storage_1 folder `EditorLoaderModule.ExportLootData = true;`
-
-8. Run the server!
-
-## Work in progress: The trader configuration
-The configuration of [`Dr_J0nes workshop Trader`](https://steamcommunity.com/sharedfiles/filedetails/?id=1590841260) is still work in progress.
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/50b1c16f-9a49-4efd-8c84-6b80bb494647)
 
 # Custom locations on Namalsk
 ## Medical Tents, city of Vorkuta
