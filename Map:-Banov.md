@@ -246,7 +246,7 @@ The workshop [Survivor Mission](https://steamcommunity.com/sharedfiles/filedetai
 You will find the Banov-specific files on the  [Banov Discord](https://discord.com/channels/638061185106837504/1152320150666739824).
 
 THIS IS A SERVER-SIDE-ONLY workshop.
-So, copy/paste the pbo not to a workshop folder (like '@SurvivorMissions'), but to the folder 'addons'.
+So, copy/paste the pbo not to a workshop folder (like `@SurvivorMissions`), but to the folder `addons`.
 
 ![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/049ff737-7947-42b7-aecc-79086e4fb628)
 
