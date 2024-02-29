@@ -156,6 +156,13 @@ The root of the mission folder (e.g. /dayzOffline.chernarusplus) allways holds t
 Read on https://community.bistudio.com/wiki/DayZ:Central_Economy_setup_for_custom_terrains for more detailed information.
 I will describe some of the files in that guide - check the table of contents below.
 
+## Server sid and Client side mods/Workshops
+
+There is a difference between client side mods, and server side mods.
+Some workshops only needs to be installed on and loaded by the server - not the client!
+Watch [TEAM LTK's video on Youtube](https://youtu.be/tzQzh0g4xkM).
+
+One example is the workshop 'Survivor Missions'.
 
 ## XML Basics
 
