@@ -295,20 +295,20 @@ BUT!!! You have to modify a few files to get the missions running on the specifi
 Notice the folder `SurvivorEvents.chernarusplus`. These entries have to be changed to the name of your mission's folder:
 
 ```c
-#include "$CurrentDir:\\mpmissions\\\empty.banov\\\SurvivorMissionModule\\Missions\\Apartment.c"
-#include "$CurrentDir:\\mpmissions\\\empty.banov\\\SurvivorMissionModule\\Missions\\BearHunt.c"
-#include "$CurrentDir:\\mpmissions\\\empty.banov\\\SurvivorMissionModule\\Missions\\Camp.c"
-#include "$CurrentDir:\\mpmissions\\\empty.banov\\\SurvivorMissionModule\\Missions\\CityMall.c"
-#include "$CurrentDir:\\mpmissions\\\empty.banov\\\SurvivorMissionModule\\Missions\\CityStore.c"
-#include "$CurrentDir:\\mpmissions\\\empty.banov\\\SurvivorMissionModule\\Missions\\FreePigs.c"
-#include "$CurrentDir:\\mpmissions\\\empty.banov\\\SurvivorMissionModule\\Missions\\Ganja.c"
-#include "$CurrentDir:\\mpmissions\\\empty.banov\\\SurvivorMissionModule\\Missions\\Graveyard.c"
-#include "$CurrentDir:\\mpmissions\\\empty.banov\\\SurvivorMissionModule\\Missions\\Horde.c"
-#include "$CurrentDir:\\mpmissions\\\empty.banov\\\SurvivorMissionModule\\Missions\\PlaneCrash.c"
-#include "$CurrentDir:\\mpmissions\\\empty.banov\\\SurvivorMissionModule\\Missions\\Psilos.c"
-#include "$CurrentDir:\\mpmissions\\\empty.banov\\\SurvivorMissionModule\\Missions\\Shrooms.c"
-#include "$CurrentDir:\\mpmissions\\\empty.banov\\\SurvivorMissionModule\\Missions\\Transport.c"
-#include "$CurrentDir:\\mpmissions\\\empty.banov\\\SurvivorMissionModule\\Missions\\UrbanMall.c"
+#include "$CurrentDir:\mpmissions\\empty.banov\\SurvivorMissionModule\Missions\Apartment.c"
+#include "$CurrentDir:\mpmissions\\empty.banov\\SurvivorMissionModule\Missions\BearHunt.c"
+#include "$CurrentDir:\mpmissions\\empty.banov\\SurvivorMissionModule\Missions\Camp.c"
+#include "$CurrentDir:\mpmissions\\empty.banov\\SurvivorMissionModule\Missions\CityMall.c"
+#include "$CurrentDir:\mpmissions\\empty.banov\\SurvivorMissionModule\Missions\CityStore.c"
+#include "$CurrentDir:\mpmissions\\empty.banov\\SurvivorMissionModule\Missions\FreePigs.c"
+#include "$CurrentDir:\mpmissions\\empty.banov\\SurvivorMissionModule\Missions\Ganja.c"
+#include "$CurrentDir:\mpmissions\\empty.banov\\SurvivorMissionModule\Missions\Graveyard.c"
+#include "$CurrentDir:\mpmissions\\empty.banov\\SurvivorMissionModule\Missions\Horde.c"
+#include "$CurrentDir:\mpmissions\\empty.banov\\SurvivorMissionModule\Missions\PlaneCrash.c"
+#include "$CurrentDir:\mpmissions\\empty.banov\\SurvivorMissionModule\Missions\Psilos.c"
+#include "$CurrentDir:\mpmissions\\empty.banov\\SurvivorMissionModule\Missions\Shrooms.c"
+#include "$CurrentDir:\mpmissions\\empty.banov\\SurvivorMissionModule\Missions\Transport.c"
+#include "$CurrentDir:\mpmissions\\empty.banov\\SurvivorMissionModule\Missions\UrbanMall.c"
 ```
 
 4. Save that file and restart your server.
