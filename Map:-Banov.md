@@ -261,6 +261,22 @@ BUT!!! You have to modify a few files to get the missions running on the specifi
 
 ![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/95ea4f48-0878-47ea-ace2-6765a1d086a0)
 
+2.4 Open the file `MissionSettings.c` and change the path to the mission files:
+
+```c
+//This file was created to make a "Multi Server" setup possible. Change mission and map for this server if needed. 
+//Modify between "$CurrentDir:\\mpmissions\\      and 		\\SurvivorMissionModule\\...
+#include "$CurrentDir:\\mpmissions\\SurvivorEvents.chernarusplus\\SurvivorMissionModule\\EventsWorldData.c"
+#include "$CurrentDir:\\mpmissions\\SurvivorEvents.chernarusplus\\SurvivorMissionModule\\Missions\\Missions.h"
+```
+
+```c
+//This file was created to make a "Multi Server" setup possible. Change mission and map for this server if needed. 
+//Modify between "$CurrentDir:\\mpmissions\\      and 		\\SurvivorMissionModule\\...
+#include "$CurrentDir:\\mpmissions\\empty.banov\\SurvivorMissionModule\\EventsWorldData.c"
+#include "$CurrentDir:\\mpmissions\\empty.banov\\SurvivorMissionModule\\Missions\\Missions.h"
+```
+
 3.1. Copy/Paste the content of the folder `mpmissions` to your server's mpmissions-folder (mpmissions/empty.banov).
 
 ![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/90180213-6522-42bc-bd80-e107aade99ec)
