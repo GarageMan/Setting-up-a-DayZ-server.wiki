@@ -250,7 +250,7 @@ So, copy/paste the pbo not to a workshop folder (like `@SurvivorMissions`), but 
 
 ![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/049ff737-7947-42b7-aecc-79086e4fb628)
 
-Do not forget to copy/paste the key, to!
+DO NOT COPY/PASTE THE KEY TO THE KEY FOLDER!!! THIS IS A SERVER SIDE-ONLY MOD!!!
 
 BUT!!! You have to modify a few files to get the missions running on the specific map (Banov in this case):
 
