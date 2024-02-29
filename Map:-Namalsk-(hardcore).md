@@ -244,38 +244,11 @@ init.c
 ### Namalsk Redux
 ### GameLabs
 RCON password is stored in the file `BEServer.cfg` in the folder `/battleye`
-
-### GainZ_Server_FPS_boost
-### Dovecote_LSSS       - My loading Screen workshopp
-### Dovecote_ModPack    - My Dovecote item pack
-### SchanaModGlobalChat
-### InventoryMoveSounds
-### BetterSnapSounds
-### InventoryPlus
-### ServerInformationPanel
-### DayZ_Editor_Loader
-### VPP_AdminTools
-### Notifications
-### UnlimitedStamina
-### StreetLighting
-### BuilderItems
-### ForeverLights
-### FirePlace+
-### UndergroundBases
-### EnterableBuildings
-### BuildAnywherev3
-### CodeLock
-### BuildingFortifications
-### BoomLaysThings
 ### EVR_Zombies
 ### FlyinigBirds
-### ZenChessBoard
 ### ZenVirus
 ### ZenBarbedWire
-### ZenFirewoodPiles
 ### HeadtorchHeadgear
-### ZenTrees
-### SkyZ
 ### PvZmod_CustomizableZombies
 ### NamalskBloodsuckerContaminatedResistance
 ### SpawnerBubaku
@@ -309,123 +282,13 @@ Add the following lines to the `events.xml`:
 	</event>
 	<!-- dbo_creatures END -->
 ```
-### DayZ_Rabbits
-### DayZ_Rats
-### DayZ_Ravens
-### DayZ_Seagulls
-### WillotheWisp
-### GearPDA
-### CJ187_PokemonCards
-### CollectableItems
-### CJ187_MoreItems
-### CJ187_ImmersiveNVG
-### EDO_Weapons
-### AmmunitionExpansion
 ### ER7GaussRifle
-### Stalker2013_SuppressionMod
-### NBCcase
-### MoreFood
 ### ZenLeftOvers
 ### FrozenSteaksNamalsk
 ### AdditionalFrozenFoodNamalsk
 ### CansOnFirePlace
-### AdditionalMedicSupplies
-### BloodyNightmareWinterCamoSets
-### WindstridesClothingPack
-### LoftDModGRClothesPack
 ### Namalsk_ClothingExpansion
-### SQUAD_MSFC
-### VPP Map
-### VPP Map Item Requirements
-Extend the types.xml by the pen(s) from Chernarus to enable the usage of the map markers
 
-Required items are: pen, compass, gps
-
-```xml
-<!-- vvvvvv added the Chernarus pens for the VPPmap Item Requirements mod! vvvvvv -->
-	<type name="Pen_Black">
-		<nominal>3</nominal>
-		<lifetime>3600</lifetime>
-		<restock>0</restock>
-		<min>0</min>
-		<quantmin>-1</quantmin>
-		<quantmax>-1</quantmax>
-		<cost>100</cost>
-		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
-		<category name="tools"/>
-		<value user="Tier12" />
-		<tag name="medical" />
-		<tag name="civilian" />
-		<tag name="farm" />
-		<tag name="military" />
-		<tag name="hunting" />
-		<tag name="industrial" />
-		<tag name="police" />
-		<tag name="firefighter" />
-	</type>
-	<type name="Pen_Blue">
-		<nominal>3</nominal>
-		<lifetime>3600</lifetime>
-		<restock>0</restock>
-		<min>0</min>
-		<quantmin>-1</quantmin>
-		<quantmax>-1</quantmax>
-		<cost>100</cost>
-		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
-		<category name="tools"/>
-		<value user="Tier12" />
-		<tag name="medical" />
-		<tag name="civilian" />
-		<tag name="farm" />
-		<tag name="military" />
-		<tag name="hunting" />
-		<tag name="industrial" />
-		<tag name="police" />
-		<tag name="firefighter" />
-	</type>
-	<type name="Pen_Green">
-		<nominal>3</nominal>
-		<lifetime>3600</lifetime>
-		<restock>0</restock>
-		<min>0</min>
-		<quantmin>-1</quantmin>
-		<quantmax>-1</quantmax>
-		<cost>100</cost>
-		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
-		<category name="tools"/>
-		<value user="Tier12" />
-		<tag name="medical" />
-		<tag name="civilian" />
-		<tag name="farm" />
-		<tag name="military" />
-		<tag name="hunting" />
-		<tag name="industrial" />
-		<tag name="police" />
-		<tag name="firefighter" />
-	</type>
-	<type name="Pen_Red">
-		<nominal>3</nominal>
-		<lifetime>3600</lifetime>
-		<restock>0</restock>
-		<min>0</min>
-		<quantmin>-1</quantmin>
-		<quantmax>-1</quantmax>
-		<cost>100</cost>
-		<flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
-		<category name="tools"/>
-		<value user="Tier12" />
-		<tag name="medical" />
-		<tag name="civilian" />
-		<tag name="farm" />
-		<tag name="military" />
-		<tag name="hunting" />
-		<tag name="industrial" />
-		<tag name="police" />
-		<tag name="firefighter" />
-	</type>
-<!-- ^^^^^^ added the Chernarus pens for the VPPmap Item Requirements mod! ^^^^^^ -->
-```
-## May be required: Dabs Framework (DF)
 ## cfgspawnabletypes.xml
 Although most of the customized spawnable.xml objects are stored in the individual files (in my case in folder `custom_types` some changes are necessary to the original `cfgspawnabletypes.xml`:
 ### Zombie loot (as one example for all the Zombies)
