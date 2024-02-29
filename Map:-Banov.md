@@ -293,7 +293,7 @@ to set the correct SurvivorStories to be loaded:
 
 ```c
 	//Survivor Stories path (Do not change unless you are using a different folder name!) The second part of the file name gets added by SMM internally
-	static string StoriesFilePath = "$profile:\\SurvivorMissions\\SurvivorStories";
+	static string StoriesFilePath = "$profile:\\SurvivorMissions\\SurvivorStories.txt";
 ```
 
 3.1. Copy/Paste the content of the folder `mpmissions` to your server's mpmissions-folder (mpmissions/empty.banov).
