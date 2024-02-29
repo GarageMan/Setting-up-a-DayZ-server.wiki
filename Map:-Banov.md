@@ -261,7 +261,9 @@ BUT!!! You have to modify a few files to get the missions running on the specifi
 
 ![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/95ea4f48-0878-47ea-ace2-6765a1d086a0)
 
-2.4 Open the file `MissionSettings.c` and change the path to the mission files:
+2.4 Open the file `MissionSettings.c` 
+
+2.4.1 and change the path to the mission files:
 
 ```c
 //This file was created to make a "Multi Server" setup possible. Change mission and map for this server if needed. 
@@ -275,6 +277,20 @@ BUT!!! You have to modify a few files to get the missions running on the specifi
 //Modify between "$CurrentDir:\\mpmissions\\      and 		\\SurvivorMissionModule\\...
 #include "$CurrentDir:\\mpmissions\\empty.banov\\SurvivorMissionModule\\EventsWorldData.c"
 #include "$CurrentDir:\\mpmissions\\empty.banov\\SurvivorMissionModule\\Missions\\Missions.h"
+```
+
+2.4.2. You have to change the following, to:
+
+```c
+	//Survivor Stories path (Do not change unless you are using a different folder name!) The second part of the file name gets added by SMM internally
+	static string StoriesFilePath = "$profile:\\SurvivorMissions\\SurvivorStories_";
+```
+
+to set the correct SurvivorStories to be loaded:
+
+```c
+	//Survivor Stories path (Do not change unless you are using a different folder name!) The second part of the file name gets added by SMM internally
+	static string StoriesFilePath = "$profile:\\SurvivorMissions\\SurvivorStories";
 ```
 
 3.1. Copy/Paste the content of the folder `mpmissions` to your server's mpmissions-folder (mpmissions/empty.banov).
