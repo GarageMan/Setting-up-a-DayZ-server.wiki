@@ -816,7 +816,7 @@ Namalsk is using `tag name` instead of `usage name`
 
 ## Loot Economy
 
-[helpthedeadwalk](https://www.reddit.com/user/helpthedeadwalk/) released an articel on reddit in February 2023, which describes the parameters for the loot economy:
+[helpthedeadwalk](https://www.reddit.com/user/helpthedeadwalk/) released an articel on [reddit](https://www.reddit.com/r/dayz/comments/11lzyj6/chernarus_weapons_misc_loot_spawn_info_updated/?utm_source=share&utm_medium=android_app&utm_name=androidcss&utm_term=1&utm_content=share_button) in February 2023, which describes the parameters for the loot economy:
 
 >how does the Central Loot Economy work?
 >
