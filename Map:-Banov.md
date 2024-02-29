@@ -259,41 +259,18 @@ BUT!!! You have to modify a few files to get the missions running on the specifi
 
 ![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/c4d2b6d5-68ba-401a-a46b-e21b083b9fba)
 
-2.2. In that new folder, rename the file `SurvivorStories.txt`in `SurvivorStories - original.txt` (for example).
-2.3. Rename the file `SurvivorStories_banov.txt` into `SurvivorStories.txt`.
-
-![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/95ea4f48-0878-47ea-ace2-6765a1d086a0)
-
 2.4 Open the file `MissionSettings.c` 
 
 2.4.1 and change the path to the mission files:
 
 ```c
-//This file was created to make a "Multi Server" setup possible. Change mission and map for this server if needed. 
-//Modify between "$CurrentDir:\\mpmissions\\      and 		\\SurvivorMissionModule\\...
 #include "$CurrentDir:\\mpmissions\\SurvivorEvents.chernarusplus\\SurvivorMissionModule\\EventsWorldData.c"
 #include "$CurrentDir:\\mpmissions\\SurvivorEvents.chernarusplus\\SurvivorMissionModule\\Missions\\Missions.h"
 ```
 
 ```c
-//This file was created to make a "Multi Server" setup possible. Change mission and map for this server if needed. 
-//Modify between "$CurrentDir:\\mpmissions\\      and 		\\SurvivorMissionModule\\...
 #include "$CurrentDir:\\mpmissions\\empty.banov\\SurvivorMissionModule\\EventsWorldData.c"
 #include "$CurrentDir:\\mpmissions\\empty.banov\\SurvivorMissionModule\\Missions\\Missions.h"
-```
-
-2.4.2. You have to change the following, to:
-
-```c
-	//Survivor Stories path (Do not change unless you are using a different folder name!) The second part of the file name gets added by SMM internally
-	static string StoriesFilePath = "$profile:\\SurvivorMissions\\SurvivorStories_";
-```
-
-to set the correct SurvivorStories to be loaded:
-
-```c
-	//Survivor Stories path (Do not change unless you are using a different folder name!) The second part of the file name gets added by SMM internally
-	static string StoriesFilePath = "$profile:\\SurvivorMissions\\SurvivorStories.txt";
 ```
 
 3.1. Copy/Paste the content of the folder `mpmissions` to your server's mpmissions-folder (mpmissions/empty.banov).
@@ -327,7 +304,7 @@ to set the correct SurvivorStories to be loaded:
 #include "$CurrentDir:\\mpmissions\\SurvivorEvents.chernarusplus\\SurvivorMissionModule\\Missions\\UrbanMall.c"
 ```
 
-Notice the folder `SurvivorEvents.chernarusplus`. These entries have to be changed to the name of your mission's folder:
+Notice the folder `SurvivorEvents.chernarusplus`. These entries have to be changed to the name of your mission's folder, which is for Banov: `empty.banov`
 
 ```c
 #include "$CurrentDir:\mpmissions\\empty.banov\\SurvivorMissionModule\Missions\Apartment.c"
