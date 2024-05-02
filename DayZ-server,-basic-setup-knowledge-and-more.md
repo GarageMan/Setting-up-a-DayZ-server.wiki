@@ -897,7 +897,7 @@ If a user is crashing the server while logging in, or a user should be removed f
 
 14. Save the change by clicking `Write Changes`
 
-![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/83165b71-0a8e-4c6a-a2a6-9f9bcbaeb4ff)
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/07a32e6e-c852-413d-89ed-13ac221b54bd)
 
 15. Upload the changed database file to your server.
 
