@@ -850,8 +850,8 @@ Namalsk is using `tag name` instead of `usage name`
 | | Dyanmic Events generally spawn vehicle and wrecks of a certain type, which then determines the type of loot (PoliceConvoy/Police, HeliCrash/Military, MilitaryConvoy/Military, Train/Military+Industrial) |
 | CRAFTED | is an item that can only be crafted. |
 
-## Deleting a single user
-If a user is crashing the server while logging in, or a user should be removed for other reasons, the following steps should be taken to remove the player from the server's database:
+## Deleting user from the server's database
+If a user is crashing the server while logging in, or a user has to be removed for other reasons, the following steps should be taken to remove the player from the server's database:
 
 1. Stop the server! Do not modify the database while the server is running!
 2. Download and install [DB Browser for SQLite](https://sqlitebrowser.org/dl/)
