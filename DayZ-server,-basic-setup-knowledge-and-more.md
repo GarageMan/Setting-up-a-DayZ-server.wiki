@@ -850,6 +850,28 @@ Namalsk is using `tag name` instead of `usage name`
 | | Dyanmic Events generally spawn vehicle and wrecks of a certain type, which then determines the type of loot (PoliceConvoy/Police, HeliCrash/Military, MilitaryConvoy/Military, Train/Military+Industrial) |
 | CRAFTED | is an item that can only be crafted. |
 
+## Deleting a single user
+If a user is crashing the server while logging in, or a user should be removed for other reasons, the following steps should be taken to remove the player from the server's database:
+
+1. Stop the server! Do not modify the database while the server is running!
+2. Download and install [DB Browser for SQLite](https://sqlitebrowser.org/dl/)
+3. Run SQLite 
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/beee4ce3-0ad9-431a-890f-5f996d708113)
+
+4. Download the database `players.db` file from your server (path is /mpmissions/server.name/storage_1)
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/b9f8ec5e-0be1-446f-abc3-01ca978e1576)
+
+5. Open that file in SQLite
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/9d88781f-ac80-4a4e-b41d-72bcfa7f06f8)
+
+6. In SQLite go to the tab "Browse Data"
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/a4ba1ac2-af8c-42d1-9377-b9403ec73e2b)
+
+7. Search for ...
+
+
+
+
 ## Server wipe
 
 1. Stop your server.
