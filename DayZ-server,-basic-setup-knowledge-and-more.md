@@ -883,17 +883,25 @@ If a user is crashing the server while logging in, or a user should be removed f
 
 ![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/790ab5eb-4dff-4c28-b802-6012ac6ecaec)
 
-10. Search for the player ID, which you can find either using CFTools, or open one of the ADM-files
+10. Search for the player ID, which you can find either using CFTools:
 
-![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/c0ae7a93-0cde-46a1-ab01-1775d51de5a6)
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/bad94d6c-a9ed-46d0-9f68-7760fd9136f7)
+
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/60331048-6059-462f-b863-0dcd15cf33be)
+
+or open one of the ADM-files in the servers `congig` folder
+
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/716b022a-d052-4bcd-b8a8-4f52d37b1d7d)
+
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/00fe59d7-55e2-4f38-8681-35cef815dc23)
 
 12. Copy&Paste the ID into the fiter
 
-![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/471f14ba-18dd-4c3f-a80b-0632fb436f0c)
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/34af1afa-ef90-419c-b213-f75e813ec5cf)
 
 13. Select the UID and click the `delete record` icon in the icon rib:
 
-![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/554b42a8-9c8c-4f5c-8003-8f8ebf37133f)
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/fb6b6b04-25a9-4c94-b9d5-6056589b3845)
 
 14. Save the change by clicking `Write Changes`
 
