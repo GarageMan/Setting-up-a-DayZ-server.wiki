@@ -855,22 +855,53 @@ If a user is crashing the server while logging in, or a user should be removed f
 
 1. Stop the server! Do not modify the database while the server is running!
 2. Download and install [DB Browser for SQLite](https://sqlitebrowser.org/dl/)
-3. Run SQLite 
-![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/beee4ce3-0ad9-431a-890f-5f996d708113)
+3. Run SQLite
 
-4. Download the database `players.db` file from your server (path is /mpmissions/server.name/storage_1)
-![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/b9f8ec5e-0be1-446f-abc3-01ca978e1576)
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/89281706-fa2d-471d-84b5-2a3ff132e4dd)
 
-5. Open that file in SQLite
-![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/9d88781f-ac80-4a4e-b41d-72bcfa7f06f8)
+4. Download the database `players.db` file from your server (path is /mpmissions/server.name/storage_1):
 
-6. In SQLite go to the tab "Browse Data"
-![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/a4ba1ac2-af8c-42d1-9377-b9403ec73e2b)
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/b9f8ec5e-0be1-446f-abc3-01ca978e1576))
 
-7. Search for ...
+5. Select Open file in SQLite:
 
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/f41422e4-3871-4cb9-a523-4bc1e2349b78)
 
+6. and select the file `player.db`:
 
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/83ccd531-8fee-4fe6-bb4e-8a98d99e53f3)
+
+7. That should result in something like:
+
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/96ae4b39-2d2c-4b78-bd39-a250fd7746e4)
+
+8. In SQLite go to the tab "Browse Data":
+
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/a4a79496-17c9-4f4d-b7f3-c384006c6039)
+
+9. Select `Players`:
+
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/790ab5eb-4dff-4c28-b802-6012ac6ecaec)
+
+10. Search for the player ID, which you can find either using CFTools, or open one of the ADM-files
+
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/c0ae7a93-0cde-46a1-ab01-1775d51de5a6)
+
+12. Copy&Paste the ID into the fiter
+
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/471f14ba-18dd-4c3f-a80b-0632fb436f0c)
+
+13. Select the UID and click the `delete record` icon in the icon rib:
+
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/554b42a8-9c8c-4f5c-8003-8f8ebf37133f)
+
+14. Save the change by clicking `Write Changes`
+
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/83165b71-0a8e-4c6a-a2a6-9f9bcbaeb4ff)
+
+15. Upload the changed database file to your server.
+
+16. Restart your server. The player will start as a fresh spawn ;-)
 
 ## Server wipe
 
