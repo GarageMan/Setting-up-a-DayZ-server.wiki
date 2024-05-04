@@ -158,7 +158,6 @@ Change the logon/logoff time
 	food
 	lantia
 	lore
-	lore
 	pistols
 	rifles
 	tools
