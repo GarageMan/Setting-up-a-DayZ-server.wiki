@@ -1137,7 +1137,37 @@ void main()
 
 ## Base Building
 
-### BBP
+### BBP, Base Building Plus
+Since Dayz 1.24 BBP has a problem with constantly (each server restart) spawning in the static cement mixer (if part of the BBP
+
+Workaround:
+
+0. "Install" the workshop [DayZ Editor Loader](https://steamcommunity.com/sharedfiles/filedetails/?id=2276010135) on your server.
+
+1. Open the file BBP_Settings.json located in the BBP configuration folder `\config\BaseBuildingPlus`.
+
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/babdbcd4-f68c-4342-9765-f7d75bd4650b)
+
+2. Delete all entries between the brackets:
+
+```json
+    "BBP_CementMixerLocations": []
+```
+
+3. Commit changes.
+
+4. Use [DayZ Editor](https://steamcommunity.com/sharedfiles/filedetails/?id=2250764298) to create a dze-file containing only the required BBP_static_cement_mixer at the required locations.
+
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/39cbd65b-f732-4c8b-9036-fc3d9563cd62)
+
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/fb935b58-203a-450e-baf0-2ddf1ff81ece)
+
+5. Store that file in the mpmissions folder of your server:
+
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/6f38a687-a4b3-45eb-81ee-6a8466f2496c)
+
+6. Restart the server
+
 
 ### Building Fortification
 
