@@ -406,7 +406,7 @@ I use this for the builder items and objects that I use to design the Trader Zon
 
 #### Temperatures
 
-You can adopt the temperatures on your server per month (min/max) in the **cfggameplay.json**, to.
+You can adjust the temperatures on your server per month (min/max) in the **cfggameplay.json**, to.
 
 ```json
 	"WorldsData":
