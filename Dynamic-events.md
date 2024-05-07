@@ -1,5 +1,12 @@
 # Dynamic events
 
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/97e3835e-0aab-407b-9976-d893983138c5)
+Diagram: Vehicles spawn
+
+Diagram: Dynamic heli crashes
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/ef7014f5-d14c-46bf-b3e3-6a52e64f28ac)
+
+
 ## An example: Camp fires
 
 Source: [DonSibiley’s PasteBin](https://pastebin.com/H8B8acd2)
