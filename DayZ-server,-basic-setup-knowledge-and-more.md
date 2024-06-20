@@ -427,10 +427,10 @@ You can adjust the temperatures on your server per month (min/max) in the **cfgg
 		<lifetime>time_in_sec</lifetime>		: Time to despawn if dropped
 		<restock>time_in_sec</restock>			: Time to respawn an item after it has been picked up from a spawn point
 		<min>number</min>				: Min amount of that item to be on the map in any given time BEFOR respawning starts!
-		<quantmin>negative_number</quantmin>		: no idea 
-		<quantmax>negative_number</quantmax>		: no idea
-		<cost>number</cost>				: priority to spawn in, importance of item to spawn in
-
+		<quantmin>number</quantmin>			: The minimum quantity of a consumable within the item. Values: -1.0=empty, up to +100.0%=full.
+		<quantmax>number</quantmax>			: The maximum quantity of a consumable within the item. Values: -1.0=empty, up to +100.0%=full.
+								  - Used with weeapons: quantmin=30, quantmax=80 - the chance the gun will spawn in with a bullet loaded!
+		<cost>number</cost>				: Priority to spawn in, importance of item to spawn in; Sets the spawn chance of an item, where 100 means an item will spawn in 100% of the time.
 		<flags 
 			count_in_cargo="boolean"		: counts items in cargo = exists in a car => will be counted and spawned in if less than min
 			count_in_hoarder="boolean"		: counts items in hoarder = tents?
@@ -441,7 +441,6 @@ You can adjust the temperatures on your server per month (min/max) in the **cfgg
 			deloot="boolean"			: counts items in deloot = dynamic event loot, like the FAMAS spawning in by dynamic events 
 								  - can be combined with  nominal and min other than 0!
 		</flags>
-
 		<category name="kind_of_the_item" />		: like weapons, food, clothes, etc.
 		<usage name="Area_usage_of_the_item" />		: like Police, Industrial, Farms, Town, etc. - more than one "usage" line is possible!
 		<tag name="A_tag_for_the_item" />		: like floor, shelves, etc.
