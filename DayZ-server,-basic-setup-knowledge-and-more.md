@@ -846,7 +846,7 @@ Namalsk is using `tag name` instead of `usage name`
 | IN_MAP | when determining MAX, count items on the map. Always used. |
 | IN_PLAYER | when determining MAX, count items in a players inventory, but ONLY WHILE A PLAYER IS LOGGED IN. |
 | DELOOT | refers to items that can only be found at a Dynamic Events |
-| | Dyanmic Events generally spawn vehicle and wrecks of a certain type, which then determines the type of loot (PoliceConvoy/Police, HeliCrash/Military, MilitaryConvoy/Military, Train/Military+Industrial) |
+| | Dynamic Events generally spawn vehicle and wrecks of a certain type, which then determines the type of loot (PoliceConvoy/Police, HeliCrash/Military, MilitaryConvoy/Military, Train/Military+Industrial) |
 | CRAFTED | is an item that can only be crafted. |
 
 Another very good site to lookup for more information about the loot economy is [https://dayz.fandom.com/wiki/Loot#Conditions](https://dayz.fandom.com/wiki/Loot#Conditions).
