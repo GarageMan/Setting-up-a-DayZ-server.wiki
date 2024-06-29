@@ -423,10 +423,10 @@ You can adjust the temperatures on your server per month (min/max) in the **cfgg
 ```
 <type name="name_of_item_as_of_the_pbo">
 
-		<nominal>number</nominal>			: How many items of that name will spawn in at any given time (laying around)
+		<nominal>number</nominal>			: How many items of that classname will spawn in MAXIMUM at any given time (laying around)
 		<lifetime>time_in_sec</lifetime>		: Time to despawn if dropped
 		<restock>time_in_sec</restock>			: Time to respawn an item after it has been picked up from a spawn point
-		<min>number</min>				: Min amount of that item to be on the map in any given time BEFOR respawning starts!
+		<min>number</min>				: Minimum amount of that item to be on the map in any given time BEFOR respawning starts!
 		<quantmin>number</quantmin>			: The minimum quantity of a consumable within the item. Values: -1.0=empty, up to +100.0%=full.
 		<quantmax>number</quantmax>			: The maximum quantity of a consumable within the item. Values: -1.0=empty, up to +100.0%=full.
 								  - Used with weeapons: quantmin=30, quantmax=80 - the chance the gun will spawn in with a bullet loaded!
