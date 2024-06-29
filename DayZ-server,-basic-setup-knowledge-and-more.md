@@ -42,7 +42,7 @@ You will find additional log files in that folder, because the folder config is 
 ### /mpmissions
 
 The folder ´mpmissions´ holds all the so called mission file folders, for each map a specific folder.
-Preinstalled are /dayzOffline.chernarusplus and /dayzOffline.chernarusplus.
+Preinstalled are /dayzOffline.chernarusplus and /dayzOffline.enoch.
 
 Each of these mission folders is holding the following initial folders:
 
