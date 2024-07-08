@@ -526,6 +526,17 @@ preferredObjectViewDistance=808.56128;		==> set it to 2200
 ...
 ```
 ## messages.xml
+### Foreword
+For me, the most important feature provided by the **messages.xml** is (was!) the "shutdown" (restart) feature.
+Unfortunately, this feature does not restart the server in all the times requested - from time to time, it only stops the server, without restarting it. Not a reliable feature...
+(But!), Recently, I found a video by TheGamingchef on YT, in which he demonstrates a great tool for DayZ server management: BEC, BattlEye-Extended-Controls.
+
+[TheGamingChef on Youtube](https://youtu.be/IrIEj6o9YoM)
+
+[BEC on GitHub](https://github.com/TheGamingChief/BattlEye-Extended-Controls)
+
+### The parameters in messages.xml
+So, having said that, we come back to the **messages.xml** file.
 Check on [Youtube](https://youtu.be/6hf7UHbNIi8), and see on [BIstudio Community](https://community.bistudio.com/wiki/DayZ:Server_Messages) for more information.
 
 You will find an example **messages.xml** file in the folder **mpmissions/dayOfflince.enoch/db**.
