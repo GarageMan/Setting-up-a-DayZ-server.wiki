@@ -1,6 +1,20 @@
 # Convert PAA to PNG
 https://paa.gruppe-adler.de/ (1 to multiple files at the same time!)
 
+# Notepad++
+My recommendation for an editor (XML, JSON, CPP, C, etc.) is the wellknown [Notepad++](https://notepad-plus-plus.org/downloads/).
+It's free of charge, but you should consider a [donation](https://notepad-plus-plus.org/donate/)to the author Don Hu.
+
+# XML and JSON Validator and Beautifier
+My preferred validator and beautifier for XML and JSON is: https://jsonformatter.org/xml-formatter
+
+# C Validator and Beaufier
+Check this one: https://codebeautify.org/c-formatter-beautifier
+
+# CSV editor
+From time to time you may need to edit CVS files (
+I would like to recommend that tiny tools (Windows, Mac, and Linux): https://www.moderncsv.com/
+
 # DZSAlauncher
 
 Server claim: https://dayzsalauncher.com/#/user/claimserver
