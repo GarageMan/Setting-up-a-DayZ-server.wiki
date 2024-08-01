@@ -233,6 +233,8 @@ This is an itempack adding a plethora of new items to DayZ, all models and textu
 
 ### LoftD Mod GR Clothes Pack
 
+#### Fix available for Namalsk in discord (DISCORD COD: PaxmxuNyaR)
+
 ### Modular Vest System
 
 #### MVS Winter Camo
