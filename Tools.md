@@ -15,6 +15,10 @@ It's free of charge, but you should consider a [donation](https://notepad-plus-p
 # XML and JSON Validator and Beautifier
 My preferred validator and beautifier for XML and JSON is: https://jsonformatter.org/xml-formatter
 
+# XML Sorter
+A very nice project, which, unfortunately has been closed a while ago, but still very useful to sort the content of XML files, e.g. by the type name. 
+[Mike Foden's XmlSorter](https://github.com/MikeFoden/XmlSorter)
+
 # C Validator and Beaufier
 Check this one: https://codebeautify.org/c-formatter-beautifier
 
