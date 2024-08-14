@@ -17,7 +17,9 @@ My preferred validator and beautifier for XML and JSON is: https://jsonformatter
 
 # XML Sorter
 A very nice project, which, unfortunately has been closed a while ago, but still very useful to sort the content of XML files, e.g. by the type name. 
-[Mike Foden's XmlSorter](https://github.com/MikeFoden/XmlSorter)
+[XML Formatter With Sorting](https://www.easycodeforall.com/xml-formatter)
+
+
 
 # C Validator and Beaufier
 Check this one: https://codebeautify.org/c-formatter-beautifier
