@@ -346,6 +346,8 @@ The times for login and logoff can be set in the globals.xml file (default: 15 s
 
 [documentation on BI studio](https://community.bistudio.com/wiki/DayZ:Object_Spawner)
 
+```lightingConfig=``` 1: vanilla pitch black night, 2: vanilla bright night
+
 A quick and dirty description on [Youtube/Scalespeeder](https://www.youtube.com/watch?v=A9aftekgpgs&t=256s&ab_channel=ScalespeederGaming).
 
 Using that file make some server configurations much easier. 
