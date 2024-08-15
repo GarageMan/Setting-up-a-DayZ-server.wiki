@@ -23,12 +23,11 @@ The search-pattern is: '	<type name="Zmb*(.*)'
 
 The replacement-pattern is: '	<type name="Zmb\1\r\n		<cargo preset="Zmb_brain" />\r\n		<attachments preset="Zmb_headtorch" />'
 
-![image](https://github.com/user-attachments/assets/c339e526-44a4-4d9d-a4ef-4d19b5b3c43e)
+<img src="https://github.com/user-attachments/assets/c339e526-44a4-4d9d-a4ef-4d19b5b3c43e" width="600">
 
-![image](https://github.com/user-attachments/assets/7250b2c1-c59f-4ff8-8449-b1e86e4367c2)
+<img src="https://github.com/user-attachments/assets/7250b2c1-c59f-4ff8-8449-b1e86e4367c2" width="600">
 
-![image](https://github.com/user-attachments/assets/79eadbc2-8706-428a-8c29-6df8a97ad2e3)
-
+<img src="https://github.com/user-attachments/assets/79eadbc2-8706-428a-8c29-6df8a97ad2e3" width="600">
 
 # XML and JSON Validator and Beautifier
 My preferred validator and beautifier for XML and JSON is: https://jsonformatter.org/xml-formatter
