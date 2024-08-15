@@ -12,6 +12,24 @@ https://github.com/DomiStyle/DaRT
 My recommendation for an editor (XML, JSON, CPP, C, etc.) is the wellknown [Notepad++](https://notepad-plus-plus.org/downloads/).
 It's free of charge, but you should consider a [donation](https://notepad-plus-plus.org/donate/)to the author Don Hu.
 
+Notepad++ is my favorit tool for editing xml, json, etc. files.
+It makes it very easy to find&replace complex patterns, like:
+
+    Add after each Zombie-classname the following two lines: 
+      <cargo preset="Zmb_brain" />
+      <attachments preset="Zmb_headtorch" />
+
+The search-pattern is: '	<type name="Zmb*(.*)'
+
+The replacement-pattern is: '	<type name="Zmb\1\r\n		<cargo preset="Zmb_brain" />\r\n		<attachments preset="Zmb_headtorch" />'
+
+![image](https://github.com/user-attachments/assets/c339e526-44a4-4d9d-a4ef-4d19b5b3c43e)
+
+![image](https://github.com/user-attachments/assets/7250b2c1-c59f-4ff8-8449-b1e86e4367c2)
+
+![image](https://github.com/user-attachments/assets/79eadbc2-8706-428a-8c29-6df8a97ad2e3)
+
+
 # XML and JSON Validator and Beautifier
 My preferred validator and beautifier for XML and JSON is: https://jsonformatter.org/xml-formatter
 
