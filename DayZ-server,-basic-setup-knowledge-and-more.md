@@ -12,7 +12,7 @@ dayzstandalone/
 		appcache
 		battleye
 		bliss
-		config
+		config  or  profiles
 		docs
 		dta
 		keys
