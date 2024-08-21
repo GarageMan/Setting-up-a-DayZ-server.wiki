@@ -230,7 +230,7 @@ Solution: Exchange each and any `vehicleparts` with `vehiclesparts` in the file 
 
 ### Cars despawn after restart
 
-Root cause: The time to Life in the file **types.xml** is too low. Set the value to 3,888,000, and the car will live (allmost) for ever (45 days). ;-)
+Root cause: The time to Life in the file **types.xml** is too low. Set the value to 3,888,000, and the car will life (allmost) for ever (45 days). ;-)
 
 ```xml
 	<type name="OffroadHatchback">
