@@ -215,9 +215,9 @@ When ever you read a message like the following in the RPT or server.log file, y
 
 1. Check the config.cpp in the pbo for the class name mentioned. Potentially, the name is written incorrect, or it does not exist!
 
-2. Remove the item from the specific types.xml file
+2. Remove the item from the specific **types.xml** file
 
-3. If the item exists in the config.cpp, and it is written corretly, then you may have to change the order for loading the types.xml files in the cfgeconomycore.xml file.
+3. If the item exists in the config.cpp, and it is written corretly, then you may have to change the order for loading the **types.xml** files in the **cfgeconomycore.xml** file.
 
 ```
 20:33:12 !!!  Type 'BNGP_SnowCamo_Multicam_GhillieSuit' will be ignored. (Type does not exist. (Typo?))
@@ -335,7 +335,7 @@ serverNightTimeAcceleration = 1;
 
 ### Logon/logoff time
 
-The times for login and logoff can be set in the globals.xml file (default: 15 seconds, set to 5 seconds in this example):
+The times for login and logoff can be set in the **globals.xml** file (default: 15 seconds, set to 5 seconds in this example):
 ```xml
 ...
 <var name="TimeLogin" type="0" value="5"/>
@@ -354,7 +354,7 @@ Using that file make some server configurations much easier.
 
 The file **cfggameplay.json** can be located in the mission-folder below `mpmissions`
 
-To activate the usage of cfggameplay.json you have to set ``enableCfgGameplayFile = 1`` in **serverDZ.cfg**.
+To activate the usage of **cfggameplay.json** you have to set ``enableCfgGameplayFile = 1`` in **serverDZ.cfg**.
 
 The values ​​for stamina, weather and so on can be defined here. Above all, however, JSON files can be integrated here, via which objects are spawned.
 That is a much better method for object spawning then the init.c method (refer to [my Github](https://github.com/GarageMan/DayZ-adding-custom-object-using-the-init.c-method/wiki/DayZ,-Adding-custom-objects-using-the-init.c-method) for more information).
@@ -1066,7 +1066,7 @@ You can configure items like backpacks, weapons, etc. to spawn with attachments 
 	</type>
 ```
 
-Repeatable attachments or items can be configured as preset in the `cfgrandompresets.xml`
+Repeatable attachments or items can be configured as preset in the **cfgrandompresets.xml**
 
 ```xml
 	<!-- example for cfgramdompresets.xml -->
