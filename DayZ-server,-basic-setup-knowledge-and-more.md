@@ -361,16 +361,17 @@ That is a much better method for object spawning then the init.c method (refer t
 
 If using **cfggameplay.json** for object spawning, so my recommentation is to use a separat folder for these object files, like `custom_json`.
 
-![image](https://user-images.githubusercontent.com/1233021/209949612-e04bea1e-0417-4364-a87b-14986834db9c.png)
-
-![image](https://user-images.githubusercontent.com/1233021/209949647-b312e73f-0879-4370-bdbd-e3649aff7ecb.png)
+<img width="600px" src="https://user-images.githubusercontent.com/1233021/209949612-e04bea1e-0417-4364-a87b-14986834db9c.png" />
+<br/><br/>
+<img width="600px" src="https://user-images.githubusercontent.com/1233021/209949647-b312e73f-0879-4370-bdbd-e3649aff7ecb.png" />
+<br/><br/>
 
 [Link to the Object Spawner](https://community.bistudio.com/wiki/DayZ:Object_Spawner)
 
-![image](https://user-images.githubusercontent.com/1233021/209949724-542c9b76-65ad-4fad-8ff3-e3271ad85320.png)
-
+<img width="600px" src="https://user-images.githubusercontent.com/1233021/209949724-542c9b76-65ad-4fad-8ff3-e3271ad85320.png" />
+<br/><br/>
 Example from BI Studio:
-
+<br/><br/>
 ```json
 {
 	"Objects": [
@@ -494,7 +495,7 @@ Yes, use value 222 for dark and 223 for bright in your server config
 
 If using the **cfggameplay.json**, you have to activate/deactivate the lighting in that file:
 
-![image](https://user-images.githubusercontent.com/1233021/209954234-15974398-f721-4da5-a4e0-32679b42aa7d.png)
+<img width="600px" src="https://user-images.githubusercontent.com/1233021/209954234-15974398-f721-4da5-a4e0-32679b42aa7d.png" />
 
 ### Personal light
 
@@ -502,9 +503,9 @@ If using the **cfggameplay.json**, you have to activate/deactivate the lighting 
 
 If using the **cfggameplay.json**, you have to activate/deactivate personal light in that file:
 
-![image](https://user-images.githubusercontent.com/1233021/209954334-f6760d01-9daa-4916-84cf-2221af375bb9.png)
+<img width="600px" src="https://user-images.githubusercontent.com/1233021/209954334-f6760d01-9daa-4916-84cf-2221af375bb9.png" />
 
-![image](https://user-images.githubusercontent.com/1233021/209954347-a4e0bc53-5416-4226-834e-870eba916b62.png)
+<img width="600px" src="https://user-images.githubusercontent.com/1233021/209954347-a4e0bc53-5416-4226-834e-870eba916b62.png" />
 
 ## Adjusting view distance and draw distance
 The view or draw distance is configured in the (local) client, and on the server side. Which ever is the least one, „wins“.
@@ -519,7 +520,8 @@ defaultObjectViewDistance = 2200;
 ### DayZ client side
 Edit the parameters `viewDistance` and  `preferredObjectViewDistance` in the file **windowsusername_settings.DayZProfile** in the folder **documents/DayZ**.
 
-![image](https://user-images.githubusercontent.com/1233021/209954763-6aea5915-26f5-4975-8f5e-3ec85b58e881.png)
+<img width="600px" src="https://user-images.githubusercontent.com/1233021/209954763-6aea5915-26f5-4975-8f5e-3ec85b58e881.png" />
+
 ```
 ...
 shadowZDistance=250;				==> just testing with 500 instead of 250 (original); looking to rise the value to about 750/800.
@@ -871,55 +873,55 @@ If a user is crashing the server while logging in, or a user has to be removed f
 2. Download and install [DB Browser for SQLite](https://sqlitebrowser.org/dl/)
 3. Run SQLite
 
-![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/89281706-fa2d-471d-84b5-2a3ff132e4dd)
+<img width="600px" src="https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/89281706-fa2d-471d-84b5-2a3ff132e4dd" />
 
 4. Download the database `players.db` file from your server (path is /mpmissions/server.name/storage_1):
 
-![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/b9f8ec5e-0be1-446f-abc3-01ca978e1576))
+<img width="600px" src="https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/b9f8ec5e-0be1-446f-abc3-01ca978e1576" />
 
 5. Select Open file in SQLite:
 
-![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/f41422e4-3871-4cb9-a523-4bc1e2349b78)
+<img width="600px" src="https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/f41422e4-3871-4cb9-a523-4bc1e2349b78)" />
 
 6. and select the file `player.db`:
 
-![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/83ccd531-8fee-4fe6-bb4e-8a98d99e53f3)
+<img width="600px" src="https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/83ccd531-8fee-4fe6-bb4e-8a98d99e53f3" />
 
 7. That should result in something like:
 
-![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/96ae4b39-2d2c-4b78-bd39-a250fd7746e4)
+<img width="600px" src="https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/96ae4b39-2d2c-4b78-bd39-a250fd7746e4" />
 
 8. In SQLite go to the tab "Browse Data":
 
-![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/a4a79496-17c9-4f4d-b7f3-c384006c6039)
+<img width="600px" src="https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/a4a79496-17c9-4f4d-b7f3-c384006c6039" />
 
 9. Select `Players`:
 
-![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/790ab5eb-4dff-4c28-b802-6012ac6ecaec)
+<img width="600px" src="https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/790ab5eb-4dff-4c28-b802-6012ac6ecaec" />
 
 10. Search for the player ID, which you can find either using CFTools:
 
-![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/bad94d6c-a9ed-46d0-9f68-7760fd9136f7)
+<img width="600px" src="https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/bad94d6c-a9ed-46d0-9f68-7760fd9136f7" />
 
-![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/60331048-6059-462f-b863-0dcd15cf33be)
+<img width="600px" src="https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/60331048-6059-462f-b863-0dcd15cf33be" />
 
 or open one of the ADM-files in the servers `congig` folder
 
-![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/716b022a-d052-4bcd-b8a8-4f52d37b1d7d)
+<img width="600px" src="https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/716b022a-d052-4bcd-b8a8-4f52d37b1d7d" />
 
-![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/00fe59d7-55e2-4f38-8681-35cef815dc23)
+<img width="600px" src="https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/00fe59d7-55e2-4f38-8681-35cef815dc23" />
 
 12. Copy&Paste the ID into the fiter
 
-![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/34af1afa-ef90-419c-b213-f75e813ec5cf)
+<img width="600px" src="https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/34af1afa-ef90-419c-b213-f75e813ec5cf" />
 
 13. Select the UID and click the `delete record` icon in the icon rib:
 
-![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/fb6b6b04-25a9-4c94-b9d5-6056589b3845)
+<img width="600px" src="(https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/fb6b6b04-25a9-4c94-b9d5-6056589b3845" />
 
 14. Save the change by clicking `Write Changes`
 
-![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/07a32e6e-c852-413d-89ed-13ac221b54bd)
+<img width="600px" src="https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/07a32e6e-c852-413d-89ed-13ac221b54bd" />
 
 15. Upload the changed database file to your server.
 
@@ -977,18 +979,18 @@ Make sure that the alignment in the JSON and XML files is arranged differently:
 
 Scalespeeder offers a small Excel tool on his [Github](https://github.com/scalespeeder/DayZ-DayZ-YPR-To-A-Calculator-For-Mapgrouppos)- or you can export the data directly to the `DayZ Editor` as a **mapgrouppos** file!
 
-![image](https://user-images.githubusercontent.com/1233021/209964492-f72db044-b15f-433e-b6a2-52f7054ec095.png)
-
-![image](https://user-images.githubusercontent.com/1233021/209964503-c6eb780d-f1c6-4a22-a346-c0503052f2e5.png)
-
-![image](https://user-images.githubusercontent.com/1233021/209964515-9abc8bea-3f6b-48f5-b786-09975be0c5a5.png)
-
-![image](https://user-images.githubusercontent.com/1233021/209964533-fb7de9bc-00a9-4ef2-8cf0-88ad9a2cc772.png)
-
-![image](https://user-images.githubusercontent.com/1233021/209964545-d72bf59b-3675-4dd0-9ad9-ad284a42f09b.png)
-
-![image](https://user-images.githubusercontent.com/1233021/209964559-5cf78f45-f4d0-4914-b99d-088c27ba7003.png)
-
+<img width="600px" src="https://user-images.githubusercontent.com/1233021/209964492-f72db044-b15f-433e-b6a2-52f7054ec095.png" />
+<br/><br/>
+<img width="600px" src="https://user-images.githubusercontent.com/1233021/209964503-c6eb780d-f1c6-4a22-a346-c0503052f2e5.png" />
+<br/><br/>
+<img width="600px" src="https://user-images.githubusercontent.com/1233021/209964515-9abc8bea-3f6b-48f5-b786-09975be0c5a5.png" />
+<br/><br/>
+<img width="600px" src="https://user-images.githubusercontent.com/1233021/209964533-fb7de9bc-00a9-4ef2-8cf0-88ad9a2cc772.png" />
+<br/><br/>
+<img width="600px" src="https://user-images.githubusercontent.com/1233021/209964545-d72bf59b-3675-4dd0-9ad9-ad284a42f09b.png" />
+<br/><br/>
+<img width="600px" src="https://user-images.githubusercontent.com/1233021/209964559-5cf78f45-f4d0-4914-b99d-088c27ba7003.png" />
+<br/><br/>
 **Copy the JSON-file to your server:**
 
 ![image](https://user-images.githubusercontent.com/1233021/209964638-51760ce1-d341-41e6-8999-e54272399ecf.png)
