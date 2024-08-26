@@ -21,7 +21,7 @@ RConIP 192.168.169.123
 
 Soure: [TheGamingChef on YT](https://www.youtube.com/watch?v=_S7wzEe6Kwg)
 
-To test, or execute RCON connands, you may use the tool [MisCON](https://github.com/csprance/MisRCON/releases/tag/v3.0.4) by Chris Sprance.
+To test, or execute RCON connands, you may use the tool [MisCON](https://github.com/csprance/MisRCON/releases/tag/v3.0.4) by Chris Sprance, or [DaRT](https://github.com/DomiStyle/DaRT) by DomiStyle.
 
 # Convert PAA to PNG
 https://paa.gruppe-adler.de/ (1 to multiple files at the same time!)
