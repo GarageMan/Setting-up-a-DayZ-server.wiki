@@ -23,6 +23,13 @@ Soure: [TheGamingChef on YT](https://www.youtube.com/watch?v=_S7wzEe6Kwg)
 
 To test, or execute RCON connands, you may use the tool [MisCON](https://github.com/csprance/MisRCON/releases/tag/v3.0.4) by Chris Sprance, or [DaRT](https://github.com/DomiStyle/DaRT) by DomiStyle.
 
+# Workshop Updater
+`Do you own a game on a different platform than Steam (Like GOG or the Epic Games Store), and you always wanted to use mods from the Steam workshop? WorkshopDL allows you to download mods from the Steam workshop for free! It currently supports more than 1000+ games!`
+
+[WorkshopDL](https://github.com/imwaitingnow/WorkshopDL) by imwaitingnow.
+
+That workshop is a fork of https://github.com/fidget77/WorkshopDL by fidget77.
+
 # Convert PAA to PNG
 https://paa.gruppe-adler.de/ (1 to multiple files at the same time!)
 
