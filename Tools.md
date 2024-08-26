@@ -1,6 +1,6 @@
 # RCON
 
-If you need RCON-access to your DayZ server, you have to have a file called `BEServer_x64.cfg` in the folder `battleye` (normally located under `profiles` or `config` (depending on your server's configuration).
+If you need RCON-access to your DayZ server (e.g., CFtools), you have to have a file called `BEServer_x64.cfg` in the folder `battleye` (normally located under `profiles` or `config` (depending on your server's configuration).
 
 That folder contains at least the dll called `BSEServer_x64.dll`.
 
@@ -14,6 +14,8 @@ RConIP 192.168.169.123
 ```
 
 Soure: [TheGamingChef on YT](https://www.youtube.com/watch?v=_S7wzEe6Kwg)
+
+To test, or execute RCON connands, you may use the tool [MisCON](https://github.com/csprance/MisRCON/releases/tag/v3.0.4) by Chris Sprance.
 
 # Convert PAA to PNG
 https://paa.gruppe-adler.de/ (1 to multiple files at the same time!)
