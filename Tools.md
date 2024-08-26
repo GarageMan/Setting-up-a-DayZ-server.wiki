@@ -1,10 +1,16 @@
 # RCON
 
-If you need RCON-access to your DayZ server (e.g., CFtools), you have to have a file called `BEServer_x64.cfg` in the folder `battleye` (normally located under `profiles` or `config` (depending on your server's configuration).
+If you need RCON-access to your DayZ server (e.g., CFtools), you have to have a file called `BEServer_x64.cfg` in the folder `battleye` (normally located under `profiles`, `config`, or in the root directory (depending on your server's configuration).
+
+<img src="https://github.com/user-attachments/assets/ecad7573-a090-4a3c-a5cb-755ef0a3692c" width="600">
+<br/><br/>
 
 That folder contains at least the dll called `BSEServer_x64.dll`.
 
-if the required file `BEServer_x64.cfg` does not exist, you have to create it:
+<img src="https://github.com/user-attachments/assets/6597d954-eb23-4072-a790-bb26cd617a46" width="600">
+<br/><br/>
+
+If the required file `BEServer_x64.cfg` does not exist, you have to create it:
 
 ```
 RConPassword Your_choosen_RCON_Password
@@ -91,8 +97,11 @@ Press "Check Server". This will either show your server's status, or potentially
 
 <img src="https://github.com/user-attachments/assets/8eda455a-bc1c-47fd-881e-24175d61520f" width="600">
 <br/><br/>
+
 # Cloud CFtools
+
 Setup:
+
 1. Stop your server.
 
 2. Setup your RCON password:
