@@ -97,11 +97,11 @@ Setup:
 
 2. Setup your RCON password:
 
-![image](https://github.com/user-attachments/assets/c3f5a5fb-e86e-443d-a227-97c832a8668b)
-
-
+<img src="https://github.com/user-attachments/assets/c3f5a5fb-e86e-443d-a227-97c832a8668b" width="600">
+<br/><br/>
 <img src="https://user-images.githubusercontent.com/1233021/209944597-ff0b7622-db3e-4496-aaed-80261c0ffa1f.png" width="600">
 <br/><br/>
+
 Battleye creates a server-specific version of the BEserver_x64.cfg – in that case BEServer_x64_active_15ed.cfg. The folder holding these files is dayzstandalone/battleye
 
 3. Start your server
