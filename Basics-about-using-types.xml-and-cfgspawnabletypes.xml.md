@@ -8,7 +8,7 @@ Instead, you can create a set of two files per workshop, if needed, and load the
 
 2. Create the **types.xml** file for the specific mod (or just rename it)
 
-<img width="600px"
+<img width="1000px"
      src="https://user-images.githubusercontent.com/1233021/210077493-ee62652a-781a-4662-b6d4-794914908f08.png" />
 
 2.1. Add the following lines at the start/end of the xml file.
