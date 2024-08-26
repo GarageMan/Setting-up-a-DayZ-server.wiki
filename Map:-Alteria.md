@@ -120,7 +120,30 @@ Source: [iZurvive](https://dayz.ginfo.gg/alteria/)
 # Customized Loot Spawn
 
 ## Land_Tenement_Big - mapgroupproto.xml
-Based on Namalsk configuration
+The large building blocks (called Land_Tenement_Big) do not spawn any loot - as configured:
+
+```xml
+	<group name="Land_Tenement_Big" lootmax="0">
+		<usage name="Town" />
+		<container name="lootFloor" lootmax="0">
+			<category name="tools" />
+			<category name="containers" />
+			<category name="clothes" />
+			<tag name="floor" />
+		</container>
+		<container name="lootshelves" lootmax="0">
+			<category name="clothes" />
+			<category name="books" />
+			<tag name="shelves" />
+		</container>
+		<container name="lootweapons" lootmax="0">
+			<category name="weapons" />
+			<category name="explosives" />
+		</container>
+	</group>
+```
+
+I coped/pasted the configuration out of Namalsk's `mapgroupproto.xml`, and modified the categories and usage names:
 
 ```xml
 	<group name="Land_Tenement_Big" lootmax="32" >
