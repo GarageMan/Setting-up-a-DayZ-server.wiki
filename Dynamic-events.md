@@ -1,6 +1,6 @@
 # Dynamic events
 
-![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/97e3835e-0aab-407b-9976-d893983138c5)
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/97e3835e-0aab-407b-9976-d893983138c5)### 
 Diagram: Vehicles spawn
 
 Diagram: Dynamic heli crashes
