@@ -2,12 +2,12 @@
 
 If you need RCON-access to your DayZ server (e.g., CFtools), you have to have a file called `BEServer_x64.cfg` in the folder `battleye` (normally located under `profiles`, `config`, or in the root directory (depending on your server's configuration).
 
-<img src="https://github.com/user-attachments/assets/ecad7573-a090-4a3c-a5cb-755ef0a3692c" width="600">
+<img src="https://github.com/user-attachments/assets/ecad7573-a090-4a3c-a5cb-755ef0a3692c" width="1000">
 <br/><br/>
 
 That folder contains at least the dll called `BSEServer_x64.dll`.
 
-<img src="https://github.com/user-attachments/assets/6597d954-eb23-4072-a790-bb26cd617a46" width="600">
+<img src="https://github.com/user-attachments/assets/6597d954-eb23-4072-a790-bb26cd617a46" width="1000">
 <br/><br/>
 
 If the required file `BEServer_x64.cfg` does not exist, you have to create it:
@@ -48,11 +48,11 @@ The search-pattern is: '	<type name="Zmb*(.*)'
 
 The replacement-pattern is: '	<type name="Zmb\1\r\n		<cargo preset="Zmb_brain" />\r\n		<attachments preset="Zmb_headtorch" />'
 
-<img src="https://github.com/user-attachments/assets/c339e526-44a4-4d9d-a4ef-4d19b5b3c43e" width="600">
+<img src="https://github.com/user-attachments/assets/c339e526-44a4-4d9d-a4ef-4d19b5b3c43e" width="1000">
 <br/><br/>
-<img src="https://github.com/user-attachments/assets/7250b2c1-c59f-4ff8-8449-b1e86e4367c2" width="600">
+<img src="https://github.com/user-attachments/assets/7250b2c1-c59f-4ff8-8449-b1e86e4367c2" width="1000">
 <br/><br/>
-<img src="https://github.com/user-attachments/assets/79eadbc2-8706-428a-8c29-6df8a97ad2e3" width="600">
+<img src="https://github.com/user-attachments/assets/79eadbc2-8706-428a-8c29-6df8a97ad2e3" width="1000">
 <br/><br/>
 # XML and JSON Validator and Beautifier
 My preferred validator and beautifier for XML and JSON is: https://jsonformatter.org/xml-formatter
@@ -74,28 +74,28 @@ I would like to recommend that tiny tools (Windows, Mac, and Linux): https://www
 Rename the server to the claim-name shown, restart the server, enter the IP and query-port (not the Rcon-port).
 Afterward, rename the server again to the original name.
 
-<img src="https://user-images.githubusercontent.com/1233021/209944470-2bf6c739-9459-418e-9bdd-677528dcbef0.png" width="600">
+<img src="https://user-images.githubusercontent.com/1233021/209944470-2bf6c739-9459-418e-9bdd-677528dcbef0.png" width="1000">
 <br/><br/>
-<img src="https://user-images.githubusercontent.com/1233021/209944496-0ec55423-2e1b-425b-a7e4-6d77ab2c0f8a.png" width="600">
+<img src="https://user-images.githubusercontent.com/1233021/209944496-0ec55423-2e1b-425b-a7e4-6d77ab2c0f8a.png" width="1000">
 <br/><br/>
-<img src="https://user-images.githubusercontent.com/1233021/209944499-d4de39d1-d187-480a-b922-d964bd9cb55b.png" width="600">
+<img src="https://user-images.githubusercontent.com/1233021/209944499-d4de39d1-d187-480a-b922-d964bd9cb55b.png" width="1000">
 <br/><br/>
-<img src="https://user-images.githubusercontent.com/1233021/209944509-4c240693-57d3-428d-b54c-d3ab0f71f7cd.png" width="600">
+<img src="https://user-images.githubusercontent.com/1233021/209944509-4c240693-57d3-428d-b54c-d3ab0f71f7cd.png" width="1000">
 <br/><br/>
 ## Make your server visible in DZSAlauncher
 
 If you are running a DayZ server on Nitrado, Unlimited Hosts, etc. you have to make the server visible on the DZSAlauncher.
 To do so, open the website http://dzsalauncher.com and login at the upper right side (Login) with your Steam-account:
 
-<img src="https://github.com/user-attachments/assets/dc6bd4ce-a29f-470f-a96b-7515c3351bdb" width="600">
+<img src="https://github.com/user-attachments/assets/dc6bd4ce-a29f-470f-a96b-7515c3351bdb" width="1000">
 <br/><br/>
 Click on "Check Server", enter your server's IP address followed by the Steam Query Port:
 
-<img src="https://github.com/user-attachments/assets/da178c36-b6f0-429a-bf4a-c4d60004b37d" width="600">
+<img src="https://github.com/user-attachments/assets/da178c36-b6f0-429a-bf4a-c4d60004b37d" width="1000">
 <br/><br/>
 Press "Check Server". This will either show your server's status, or potentially missing mods.
 
-<img src="https://github.com/user-attachments/assets/8eda455a-bc1c-47fd-881e-24175d61520f" width="600">
+<img src="https://github.com/user-attachments/assets/8eda455a-bc1c-47fd-881e-24175d61520f" width="1000">
 <br/><br/>
 
 # Cloud CFtools
@@ -106,9 +106,9 @@ Setup:
 
 2. Setup your RCON password:
 
-<img src="https://github.com/user-attachments/assets/c3f5a5fb-e86e-443d-a227-97c832a8668b" width="600">
+<img src="https://github.com/user-attachments/assets/c3f5a5fb-e86e-443d-a227-97c832a8668b" width="1000">
 <br/><br/>
-<img src="https://user-images.githubusercontent.com/1233021/209944597-ff0b7622-db3e-4496-aaed-80261c0ffa1f.png" width="600">
+<img src="https://user-images.githubusercontent.com/1233021/209944597-ff0b7622-db3e-4496-aaed-80261c0ffa1f.png" width="1000">
 <br/><br/>
 
 Battleye creates a server-specific version of the BEserver_x64.cfg – in that case BEServer_x64_active_15ed.cfg. The folder holding these files is dayzstandalone/battleye
@@ -133,7 +133,7 @@ Es wird zum Abschluss des ersten Installationsdurchlaufs ein Text-Dokument geöf
 * API key
 * Kennwort
 
-<img src="https://user-images.githubusercontent.com/1233021/209944756-779527c2-3752-47ac-8c6c-f308d2259cca.png" width="600">
+<img src="https://user-images.githubusercontent.com/1233021/209944756-779527c2-3752-47ac-8c6c-f308d2259cca.png" width="1000">
 <br/><br/>
 Die Datei speichern und schließen.
 
@@ -157,7 +157,7 @@ Also required are:
 
 * rapify.exe
 
-<img src="https://user-images.githubusercontent.com/1233021/209944912-7a3ef619-57a5-4714-aa39-b6d9a48ff060.png" width="600">
+<img src="https://user-images.githubusercontent.com/1233021/209944912-7a3ef619-57a5-4714-aa39-b6d9a48ff060.png" width="1000">
 <br/><br/>
 # pbo manager
 
@@ -195,7 +195,7 @@ Use only static object (buildings, wallls, grounds, trees, etc.). Note, that wea
 
 On the first run of that workshop the folder `EditorFiles` will be created in the current mission folder:
 
-<img src="https://user-images.githubusercontent.com/1233021/219867762-5fb4f75c-26b2-4b43-b437-7282608e8771.png" width="600">
+<img src="https://user-images.githubusercontent.com/1233021/219867762-5fb4f75c-26b2-4b43-b437-7282608e8771.png" width="1000">
 <br/><br/>
 Copy&paste the `dze` files you wish to be "activated" into that folder, and restart the server. Do not forget to load workshops you may have used to build your dze files!
 
