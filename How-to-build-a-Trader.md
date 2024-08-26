@@ -25,7 +25,7 @@ Copy&paste the workshop to your server. Do not forget to copy&paste the key.
 
 Copy&paste the folder `/Trader` from the directory `/ServerProfileFolder` in the workshop to your server's profil folder:
 
-![image](https://user-images.githubusercontent.com/1233021/219882627-54851b68-c444-40c4-a394-b954e1f972d7.png)
+<img width="1000px" src="https://user-images.githubusercontent.com/1233021/219882627-54851b68-c444-40c4-a394-b954e1f972d7.png" />
 
 That folder contains the configuration files.
 
@@ -195,11 +195,11 @@ The following lines describe the choices I made on Namalsk:
 
 **Vanilla:**
 
-![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/514d543f-4850-4693-86a4-5db5cd50d324)
+<img width="1000px" src="https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/514d543f-4850-4693-86a4-5db5cd50d324.png" />
 
 **My choise:**
 
-![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/f73dbbab-533d-4cba-b1c8-c0cf5cca954d)
+<img width="1000px" src="https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/f73dbbab-533d-4cba-b1c8-c0cf5cca954d.png" />
 
 Iam using the DayZ Editor to setup the buildings, objects like tables, decoration, and to delete objects not wanted in that space.
 
@@ -213,15 +213,15 @@ I than compare the object names and the relating coordinates with findings in th
 
 The following are the buildings (with loot spawning!) I have deleted on Tara Isle/Namalsk for my trader:
 
-![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/ac8ddf1c-2451-4e30-98cd-d99eb0dabb25)
+<img width="1000px" src="https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/ac8ddf1c-2451-4e30-98cd-d99eb0dabb25.png" />
 
-![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/435e9d8e-0e07-4ee7-b200-39ab98128f54)
+<img width="1000px" src="https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/435e9d8e-0e07-4ee7-b200-39ab98128f54.png" />
 
-![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/abcc0d36-09db-41ef-bbd9-6c219b985508)
+<img width="1000px" src="https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/abcc0d36-09db-41ef-bbd9-6c219b985508.png" />
 
-![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/64b20ccb-2b93-4e43-ba44-6689c0ce5ab5)
+<img width="1000px" src="https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/64b20ccb-2b93-4e43-ba44-6689c0ce5ab5.png" />
 
-![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/41f94896-c2c9-4cdb-b6db-c3e558c5a977)
+<img width="1000px" src="https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/41f94896-c2c9-4cdb-b6db-c3e558c5a977.png" />
 
 Comparing the object names (Land_Workshop4, Land_Workshop2, Land_Shed_W6, Land_Shed_Closed, and Land_Sawmill_Illuminanttower) with the mapgrouppos.xml entries led me to the following lines:
 
@@ -243,7 +243,7 @@ Due to I know only industrial Zombies are spawning in, the search was easy: Arou
 
 That's what I found - and "deleted" by commenting it out:
 
-![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/be93c42c-09b6-4198-ae50-b45a5c2793d2)
+<img width="1000px" src="https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/be93c42c-09b6-4198-ae50-b45a5c2793d20.png" />
 
 
 ## Add the trader locations to VPPMap (if used)
