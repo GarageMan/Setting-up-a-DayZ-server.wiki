@@ -263,7 +263,7 @@ The large building blocks (called Land_Tenement_Big) do not spawn any loot - as 
 	</group>
 ```
 
-I coped/pasted the configuration out of Namalsk's `mapgroupproto.xml`, and modified the categories and usage names:
+I copied/pasted the configuration out of Namalsk's `mapgroupproto.xml`, and modified the categories and usage names:
 
 ```xml
 	<group name="Land_Tenement_Big" lootmax="32" >
