@@ -33,13 +33,6 @@ That workshop is a fork of https://github.com/fidget77/WorkshopDL by fidget77.
 # Convert PAA to PNG
 https://paa.gruppe-adler.de/ (1 to multiple files at the same time!)
 
-# DaRT
-DaRT (DayZ RCon Tool) is a graphical interface for the BattlEye RCon protocol.
-
-Author: [DomiStyle](https://github.com/DomiStyle)
-
-https://github.com/DomiStyle/DaRT
-
 # Notepad++
 My recommendation for an editor (XML, JSON, CPP, C, etc.) is the wellknown [Notepad++](https://notepad-plus-plus.org/downloads/).
 It's free of charge, but you should consider a [donation](https://notepad-plus-plus.org/donate/)to the author Don Hu.
