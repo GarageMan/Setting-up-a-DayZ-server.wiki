@@ -12,7 +12,7 @@ Github: [DayZ-Alteria-Stable](https://github.com/johnmclane666/DayZ-Alteria-Stab
 ### Alteria
 https://steamcommunity.com/sharedfiles/filedetails/?id=3296994216
 
-### @GSC Gameworld Assets (JMC Edition)
+### Required: GSC Gameworld Assets (JMC Edition)
 What is it?
 https://steamcommunity.com/sharedfiles/filedetails/?id=3154500253
 
