@@ -170,3 +170,9 @@ On the first run of that workshop the folder `EditorFiles` will be created in th
 <img src="https://user-images.githubusercontent.com/1233021/219867762-5fb4f75c-26b2-4b43-b437-7282608e8771.png" width="600">
 <br/><br/>
 Copy&paste the `dze` files you wish to be "activated" into that folder, and restart the server. Do not forget to load workshops you may have used to build your dze files!
+
+# BEC, Battleye Extended Control
+BattlEye-Extended-Controls (BEC) is a program created by nuxil/Stian Mikalsen. This utility was created for ArmA 2 and ArmA 3 to take advantage of the Rcon protocol and provide tools for game server owners and administrators. BEC while originally made for ArmA 2 and ArmA 3 still works just fine for DayZ SA since the Rcon protocol has not changed much.
+
+https://github.com/TheGamingChief/BattlEye-Extended-Controls
+
