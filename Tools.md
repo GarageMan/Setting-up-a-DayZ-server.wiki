@@ -97,8 +97,8 @@ Setup:
 
 2. Setup your RCON password:
 
-<img src="https://user-images.githubusercontent.com/1233021/209944590-c333841b-f3cf-4ceb-ab4b-04a14214edfc.png" width="600">
-<br/><br/>
+![image](https://github.com/user-attachments/assets/c3f5a5fb-e86e-443d-a227-97c832a8668b)
+
 
 <img src="https://user-images.githubusercontent.com/1233021/209944597-ff0b7622-db3e-4496-aaed-80261c0ffa1f.png" width="600">
 <br/><br/>
