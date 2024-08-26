@@ -72,7 +72,7 @@ Source: [iZurvive](https://dayz.ginfo.gg/alteria/)
 
 I added some more Land_Misc_Toilet_Dry to the map, due to there were only a few ;-)
 
-<img src="https://github.com/user-attachments/assets/d91ab2c7-ac3c-462b-8cd4-3a19304dab23" width="1000">
+<img src="https://github.com/user-attachments/assets/d91ab2c7-ac3c-462b-8cd4-3a19304dab23" width="250">
 <br/><br/>
 
 The dze-file can be found here:
@@ -130,9 +130,66 @@ Addition to the `mapgrouppos.xml`:
 	<group name="Land_Misc_Toilet_Dry" pos="3222.263428 7.121071 4237.820313" rpy="-0.000000 -0.000000 -57.676888" a="147.677"/>
 	<group name="Land_Misc_Toilet_Dry" pos="2490.976807 4.445581 5169.912598" rpy="-0.000000 -0.000000 58.322361" a="31.6776"/>
 ```
+## HeadtorchHeadgear
 
+https://steamcommunity.com/sharedfiles/filedetails/?id=2723577701
 
-## Zen Virus: Static Microscopes
+cfgrandompresets.xml:
+```xml
+<!-- added Zomby Headtorches  -->
+	<attachments chance="0.20" name="Zmb_headtorch" >
+		<item name="Headtorch_Black" chance="0.50" />
+		<item name="Headtorch_Grey" chance="0.50" />
+	</attachments>
+```
+
+## ZenVirus: Static Microscopes
+
+https://steamcommunity.com/sharedfiles/filedetails/?id=2822531337
+
+dze files and snipets: [here](https://github.com/GarageMan/Setting-up-a-DayZ-server/tree/main/DayZ%20Alteria%20Server%20Files)
+
+cfgrandompresets.xml:
+```xml
+<!-- added for Zen Virus -->
+	<cargo chance="0.01" name="Zmb_brain" >
+		<item name="Zen_Virus_Brain" chance="1.00" />
+	</cargo>
+```
+
+cfgspawnabletypes.xml:
+```xml
+	<!-- Zombies -->
+	<type name="ZmbM_NBC_Grey">
+		<cargo preset="Zmb_brain" />
+		<attachments preset="Zmb_headtorch" />
+		<cargo preset="ContaminatedCargo" />
+		<cargo chance="0.05">
+			<item name="AntiChemInjector" chance="1.0" />
+		</cargo>
+	</type>
+	<type name="ZmbM_NBC_Yellow">
+		<cargo preset="Zmb_brain" />
+		<attachments preset="Zmb_headtorch" />
+		<cargo preset="ContaminatedCargo" />
+		<cargo chance="0.05">
+			<item name="AntiChemInjector" chance="1.0" />
+		</cargo>
+	</type>
+	<type name="ZmbM_PatrolNormal_Autumn">
+		<cargo preset="Zmb_brain" />
+		<attachments preset="Zmb_headtorch" />
+		<cargo preset="foodArmy" />
+		<cargo preset="ammoArmy" />
+		<attachments preset="glassesArmy" />
+		<attachments preset="hatsArmy" />
+		<attachments preset="bagsArmy" />
+		<attachments preset="vestsArmy" />
+	</type>
+...
+
+```
+
 
 # Recommended Workshops
 
