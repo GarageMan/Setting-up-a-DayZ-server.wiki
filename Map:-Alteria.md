@@ -62,7 +62,8 @@ class CustomMission: MissionServer
 
 # Tier Map
 
-![image](https://github.com/user-attachments/assets/1686c593-eb34-4094-ba2a-a7db7ec0dfa3)
+<img src="https://github.com/user-attachments/assets/1686c593-eb34-4094-ba2a-a7db7ec0dfa3" width="1000">
+<br/><br/>
 
 Source: [iZurvive](https://dayz.ginfo.gg/alteria/)
 # Custom modifications
@@ -71,7 +72,8 @@ Source: [iZurvive](https://dayz.ginfo.gg/alteria/)
 
 I added some more Land_Misc_Toilet_Dry to the map, due to there were only a few ;-)
 
-![image](https://github.com/user-attachments/assets/d91ab2c7-ac3c-462b-8cd4-3a19304dab23)
+<img src="https://github.com/user-attachments/assets/d91ab2c7-ac3c-462b-8cd4-3a19304dab23" width="1000">
+<br/><br/>
 
 The dze-file can be found here:
 
