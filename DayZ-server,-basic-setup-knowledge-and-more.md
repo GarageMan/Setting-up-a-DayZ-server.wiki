@@ -1189,6 +1189,33 @@ An other way it to use the `DayZ Editor` to create a JSON file. Copy/paste that 
 
 Check that [video on Youtube](https://youtu.be/3FVZq4q1LqQ) about how to implement working gas pumps.
 
+
+## Language adaption for your workshops
+
+https://community.bistudio.com/wiki/Stringtable.csv
+
+Although the engine uses other files with the extension CSV, the file for missions, addons, and campaigns is `stringtable.csv` and must be located in the primary folder of the mission/addon/campaign.
+
+In point of fact, the naming convention inside a csv is such that the first three letters of any variable (more later) must begin with STR, and referenced in mission.sqm, description.ext or anywhere else as $STRsomething.
+
+The characters `STR` tell the engine to look in `stringtable.csv` as opposed to use the literal string value.
+
+```c
+	displayName = "#pda_item_name";
+	descriptionShort = "#pda_item_desc";
+	title = "#syb_homebook_name";
+```
+
+**language.csv**
+```
+Language,  English,Turkish,French
+STR_BROKEN,Broken, Bozuk,  Merde
+STR_GOOD,  Good,   İyi,    
+STR_BAD,   Bad,    Kotu,   Merde, Encore
+STR_FIXED, Fixed,  Sabit,  "Merde, Encore"
+STR_ONE,   One,    ,    Une
+```
+
 ## Server backup
 
 My recommendation is to make local backups of all your server configuration files. Nitrado make backup, but these are not based on single files, but on volumes. So, a restore will be possible only for the whole server!
