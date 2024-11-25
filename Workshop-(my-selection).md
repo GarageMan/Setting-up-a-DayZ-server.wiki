@@ -6,6 +6,39 @@ Some workshops are not listed here, but in the description of the installation&c
 
 ## Basic workshops
 
+### [BuildEverywhereV2](https://steamcommunity.com/sharedfiles/filedetails/?id=3257424504)
+Instead of using this workshop you should change the following entries in the ``cfggameplay.json``.
+
+You will only "loose" the carry "non-empty barrels", which is part of that workshop.
+
+```json
+
+	"BaseBuildingData":
+	{
+		"HologramData":
+		{
+			"disableIsCollidingBBoxCheck": true,
+			"disableIsCollidingPlayerCheck": true,
+			"disableIsClippingRoofCheck": true,
+			"disableIsBaseViableCheck": true,
+			"disableIsCollidingGPlotCheck": false,
+			"disableIsCollidingAngleCheck": true,
+			"disableIsPlacementPermittedCheck": true,
+			"disableHeightPlacementCheck": true,
+			"disableIsUnderwaterCheck": false,
+			"disableIsInTerrainCheck": true,
+			"disallowedTypesInUnderground": ["FenceKit","TerritoryFlagKit","WatchtowerKit"]
+		},
+		"ConstructionData":
+		{
+			"disablePerformRoofCheck": true,
+			"disableIsCollidingCheck": true,
+			"disableDistanceCheck": true
+		}
+	},
+
+```
+
 ### [CF Community Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=1559212036)
 
 ### [DF Dabs Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2307022759)
