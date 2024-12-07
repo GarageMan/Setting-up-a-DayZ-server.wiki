@@ -26,6 +26,10 @@
 
 [Map: Chernarus Plus](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Map:-Chernarus-Plus)
 
+[Map: Sakhal](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Map:-Sakhal)
+
+[Map: Alteria](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Map:-Alteria)
+
 [Map: Livonia Enoch](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Map:-Livonia-Enoch)
 
 [Map: Namalsk (hardcore)](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Map:-Namalsk-(hardcore))
