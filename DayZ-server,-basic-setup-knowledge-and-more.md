@@ -370,8 +370,9 @@ If using **cfggameplay.json** for object spawning, so my recommentation is to us
 
 <img width="1000px" src="https://user-images.githubusercontent.com/1233021/209949724-542c9b76-65ad-4fad-8ff3-e3271ad85320.png" />
 <br/><br/>
+
 Example from BI Studio:
-<br/><br/>
+
 ```json
 {
 	"Objects": [
