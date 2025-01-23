@@ -1,15 +1,153 @@
 # Sources of kowledge
 Discord: [JohnMcLane]([discord.gg/fXtNDZV](https://steamcommunity.com/linkfilter/?u=http%3A%2F%2Fdiscord.gg%2FfXtNDZV))
 
-Github: [DayZ-Alteria-Stable](https://github.com/johnmclane666/DayZ-Alteria-Stable) by Jonmclane666
-
 # Installation
 
 ## Server and mission files
+Copy the server files from John McLane's github to your server's missions folder: Github: [DayZ-Alteria-Stable](https://github.com/johnmclane666/DayZ-Alteria-Stable) by Jonmclane666
 
-## Workshops
+![image](https://github.com/user-attachments/assets/d7eabd10-0c58-42f5-b42b-9baad10e62d9)
 
-### Alteria
+Set the following parameters in the serverDZ.cfg file:
+
+
+```
+class Missions
+{
+    class DayZ
+    {
+        template="empty.alteria";
+    };
+};
+
+enableCfgGameplayFile = 1;	// The file 'cfggameplay.json does not exist! That file has to be copied/pasted from e.g. Chernarus!
+```
+
+Copy the file `cfggameplay.json` from a vanilla source like dayzOffline.chernarusplus to yaour Alteria server:
+
+![image](https://github.com/user-attachments/assets/f6530f29-4f47-41ea-8441-7b1139a5ee02)
+
+```json
+{
+	"version": 122,
+	"GeneralData":
+	{
+		"disableBaseDamage": false,
+		"disableContainerDamage": false,
+		"disableRespawnDialog": false,
+		"disableRespawnInUnconsciousness": false
+	},
+    "PlayerData":
+	{
+		"disablePersonalLight": true,
+		"StaminaData":
+		{
+			"sprintStaminaModifierErc": 1.0,
+			"sprintStaminaModifierCro": 1.0,
+			"staminaWeightLimitThreshold": 6000.0,
+			"staminaMax": 100.0,
+			"staminaKgToStaminaPercentPenalty": 1.75,
+			"staminaMinCap": 5.0,
+			"sprintSwimmingStaminaModifier": 1.0,
+			"sprintLadderStaminaModifier": 1.0,
+			"meleeStaminaModifier": 1.0,
+			"obstacleTraversalStaminaModifier": 1.0,
+			"holdBreathStaminaModifier": 1.0
+		},
+		"ShockHandlingData":
+		{
+			"shockRefillSpeedConscious": 5.0,
+			"shockRefillSpeedUnconscious": 1.0,
+			"allowRefillSpeedModifier": true
+		},
+		"MovementData":
+		{
+			"timeToStrafeJog": 0.1,
+			"rotationSpeedJog": 0.3,
+			"timeToSprint": 0.45,
+			"timeToStrafeSprint": 0.3,
+			"rotationSpeedSprint": 0.15,
+			"allowStaminaAffectInertia": true
+		},
+		"DrowningData":
+		{
+			"staminaDepletionSpeed": 10.0,
+			"healthDepletionSpeed": 10.0,
+			"shockDepletionSpeed": 10.0
+		}
+	},
+	"WorldsData":
+	{
+		"lightingConfig": 1,
+		"objectSpawnersArr": [],
+		"environmentMinTemps": [-6.5, -9.5, -6.5, -9.5, 2, 6, 9, 10, 6, 1, -5, -10],
+		"environmentMaxTemps": [-3, -5, -3, -5, 9, 14, 16, 17, 14, 8, 1, -3],
+		"wetnessWeightModifiers": [1.0, 1.0, 1.33, 1.66, 2.0],
+		"playerRestrictedAreaFiles": ["pra/warheadstorage.json"]
+	},
+	"BaseBuildingData":
+	{
+		"HologramData":
+		{
+			"disableIsCollidingBBoxCheck": true,
+			"disableIsCollidingPlayerCheck": true,
+			"disableIsClippingRoofCheck": true,
+			"disableIsBaseViableCheck": true,
+			"disableIsCollidingGPlotCheck": false,
+			"disableIsCollidingAngleCheck": true,
+			"disableIsPlacementPermittedCheck": true,
+			"disableHeightPlacementCheck": true,
+			"disableIsUnderwaterCheck": false,
+			"disableIsInTerrainCheck": true,
+			"disallowedTypesInUnderground": ["FenceKit","TerritoryFlagKit","WatchtowerKit"]
+		},
+		"ConstructionData":
+		{
+			"disablePerformRoofCheck": true,
+			"disableIsCollidingCheck": true,
+			"disableDistanceCheck": true
+		}
+	},
+	"UIData":
+	{
+		"use3DMap": false,
+		"HitIndicationData":
+		{
+			"hitDirectionOverrideEnabled": false,
+			"hitDirectionBehaviour": 1,
+			"hitDirectionStyle": 0,
+			"hitDirectionIndicatorColorStr": "0xffbb0a1e",
+			"hitDirectionMaxDuration": 2.0,
+			"hitDirectionBreakPointRelative": 0.2,
+			"hitDirectionScatter": 10.0,
+			"hitIndicationPostProcessEnabled": true
+		}
+	},
+	"MapData":
+	{
+		"ignoreMapOwnership": true,
+		"ignoreNavItemsOwnership": false,
+		"displayPlayerPosition": true,
+		"displayNavInfo": true
+	}
+}
+```
+## Required workshops
+If using more than a few workshops, you should set the following parameter in the serverDZ.cfg:
+
+```
+steamProtocolMaxDataSize = 2048;	// This is an important setting, if using more than a few workshops. This should avoid workshops not showing up in DayZ Launcher, because the sent protocol data crosses 1,024 bytes! (I had that problem, and that change solved it!)
+```
+
+After the installation of the workshops your server's folder structure should look like:
+
+![image](https://github.com/user-attachments/assets/455fb58f-eb92-4a95-a2ba-b212d2bca331)
+
+The key-folder should contain at least:
+
+![image](https://github.com/user-attachments/assets/70fc55cc-13fa-4351-a26a-dc503bc5d8dc)
+
+### Required: Alteria
 https://steamcommunity.com/sharedfiles/filedetails/?id=3296994216
 
 ### Required: GSC Gameworld Assets (JMC Edition)
@@ -17,6 +155,45 @@ What is it?
 https://steamcommunity.com/sharedfiles/filedetails/?id=3154500253
 
 ## cfgeconomycore.xml
+```xml
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<economycore>
+	<classes>
+		<rootclass name="DefaultWeapon" /> <!-- weapons -->
+		<rootclass name="DefaultMagazine" /> <!-- magazines -->
+		<rootclass name="Inventory_Base" /> <!-- inventory items -->
+		<rootclass name="HouseNoDestruct" reportMemoryLOD="no" /> <!-- houses, wrecks -->
+		<rootclass name="SurvivorBase" act="character" reportMemoryLOD="no" /> <!-- player characters -->
+		<rootclass name="DZ_LightAI" act="character" reportMemoryLOD="no" /> <!-- infected, animals -->
+		<rootclass name="CarScript" act="car" reportMemoryLOD="no" /> <!-- cars (sedan, hatchback, transitBus, V3S, ...) -->
+	</classes>
+	<defaults>
+		<default name="dyn_radius" value="30" />
+		<default name="dyn_smin" value="0" />
+		<default name="dyn_smax" value="0" />
+		<default name="dyn_dmin" value="1" />
+		<default name="dyn_dmax" value="5" />
+		<default name="log_ce_loop" value="false"/>
+		<default name="log_ce_dynamicevent" value="true"/>
+		<default name="log_ce_vehicle" value="false"/>
+		<default name="log_ce_lootspawn" value="false"/>
+		<default name="log_ce_lootcleanup" value="false"/>
+		<default name="log_ce_lootrespawn" value="false"/>
+		<default name="log_ce_statistics" value="true"/>
+		<default name="log_ce_zombie" value="true"/>
+		<default name="log_storageinfo" value="false"/>
+		<default name="log_hivewarning" value="true"/>
+		<default name="log_missionfilewarning" value="true"/>
+		<default name="save_events_startup" value="true"/>
+		<default name="save_types_startup" value="true"/>
+		<default name="randomloot_deloot_perevent" value="6" /> <!-- <default name="randomloot_deloot_perevent" value="2" /> -->
+	</defaults>
+	<!-- Extra Map Items -->
+	<ce folder="jmc_ce">
+		<file name="types_jmc.xml" type="types" />
+	</ce>
+</economycore>
+```
 
 ## init.c
 My (Dovecote-specific) modification:
