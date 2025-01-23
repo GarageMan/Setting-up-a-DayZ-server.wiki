@@ -1,5 +1,12 @@
 # Sources of kowledge
 Discord: [JohnMcLane]([discord.gg/fXtNDZV](https://steamcommunity.com/linkfilter/?u=http%3A%2F%2Fdiscord.gg%2FfXtNDZV))
+# Important: Issues with Frostline (DayZ 1.26)
+You will find a lot of floating elements on the map Alteria. The author is working on fixing this.
+Till a final fix, you may use the following .dze file (DayZEditor) to fix most of these issues:
+
+![image](https://github.com/user-attachments/assets/f27d1d43-3a54-46fc-9636-f098014f254a)
+
+[Alteria floating tile fix (by ARSENIC)](https://discord.com/channels/529706632003977226/979348300723527720/1298303790583250977)
 
 # Installation
 
