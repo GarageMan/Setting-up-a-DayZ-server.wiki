@@ -23,7 +23,7 @@ class Missions
 enableCfgGameplayFile = 1;	// The file 'cfggameplay.json does not exist! That file has to be copied/pasted from e.g. Chernarus!
 ```
 
-Copy the file `cfggameplay.json` from a vanilla source like dayzOffline.chernarusplus to yaour Alteria server:
+Copy the file `cfggameplay.json` from a vanilla source like dayzOffline.chernarusplus to your Alteria server:
 
 ![image](https://github.com/user-attachments/assets/f6530f29-4f47-41ea-8441-7b1139a5ee02)
 
