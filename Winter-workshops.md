@@ -1,5 +1,3 @@
-# Winter-workshops
-
 * @Winter_Banov;			[2599190826](https://steamcommunity.com/sharedfiles/filedetails/?id=2599190826)
 * @Winter_Chernarus;			[1597140327](https://steamcommunity.com/sharedfiles/filedetails/?id=1597140327)
 * @Winter_Livonia;			[1984446692](https://steamcommunity.com/sharedfiles/filedetails/?id=1984446692)
