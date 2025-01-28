@@ -1,4 +1,4 @@
-# basics
+# Basics
 
 # Spawn loadout
 Check TDcomm’s [post on Steam](https://steamcommunity.com/workshop/filedetails/discussion/1859688689/1631915072540946108/).
