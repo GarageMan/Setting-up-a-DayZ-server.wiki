@@ -6,8 +6,10 @@ Some workshops are not listed here, but in the description of the installation&c
 
 ## Basic workshops
 
-### [BuildEverywhereV2](https://steamcommunity.com/sharedfiles/filedetails/?id=3257424504)
-Instead of using this workshop you should change the following entries in the ``cfggameplay.json``.
+### BuildEverywhereV2
+[BuildEverywhereV2](https://steamcommunity.com/sharedfiles/filedetails/?id=3257424504)
+
+Instead of using this workshop you should change the following entries in the file `cfggameplay.json`:
 
 You will only "loose" the carry "non-empty barrels", which is part of that workshop.
 
@@ -39,15 +41,19 @@ You will only "loose" the carry "non-empty barrels", which is part of that works
 
 ```
 
-### [CF Community Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=1559212036)
+### CF Community Framework
+[CF Community Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=1559212036)
+Mandatory for mostly any workshop :-)
 
-### [DF Dabs Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2307022759)
+### DF Dabs Framework
+[DF Dabs Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2307022759)
+Mandatory for a lot of workshops :-)
 
-### [CFtools, Gamelabs](https://steamcommunity.com/sharedfiles/filedetails/?id=2464526692)
-
+### CFtools, Gamelabs
+[CFtools, Gamelabs](https://steamcommunity.com/sharedfiles/filedetails/?id=2464526692)
 For the installation, create a file called `gamelabs.cfg` in your profiles directory. Do not add any additional file extensions. 
-
 Inside this file, put following JSON configuration:
+
 ```json
 {
 	"debugEnabled": 0,
@@ -61,7 +67,8 @@ Replace the Server-Id and API-Key placeholders with your appropiate API informat
 
 ![image](https://user-images.githubusercontent.com/1233021/219865090-91256d6e-7475-4557-a94e-963b91264e3e.png)
 
-### [Server Information Panel](https://steamcommunity.com/sharedfiles/filedetails/?id=1680019590)
+### Server Information Panel
+[Server Information Panel](https://steamcommunity.com/sharedfiles/filedetails/?id=1680019590)
 
 Call the server panel pressing the PAUSE-key:
 ![image](https://user-images.githubusercontent.com/1233021/219865555-b2de6d1d-db85-45be-aecd-ff2778120a07.png)
@@ -164,8 +171,8 @@ Fo further information please check https://github.com/LaGTeK/Server_Information
 
 ![image](https://user-images.githubusercontent.com/1233021/219868790-e2f3cd17-0f34-4032-92f6-d81d4f3ef410.png)
 
-
-### Simple Autorun
+### Autorun
+Either us [Simple Autorun](https://steamcommunity.com/sharedfiles/filedetails/?id=2264162971), or [SIX-DayZ-Auto-Run](https://steamcommunity.com/sharedfiles/filedetails/?id=1781132597)
 
 ### Better Inspect
 
@@ -188,6 +195,25 @@ Inside the folder `/config/PermissionsFrameWork/Players` create a json file with
 | INSERT | Toggle free camera; note: This teleporst your player to the position you looked at when exiting out of it |
 | H | Teleports you to the position you are looking at |
 | END | toggles keybindings on/off |
+
+### Maps
+#### Namalsk Tourist Map
+[Namalsk Tourist Map](https://steamcommunity.com/sharedfiles/filedetails/?id=2315833790)
+#### VanillaPlusPlusMap
+[VanillaPlusPlusMap](https://steamcommunity.com/sharedfiles/filedetails/?id=1623711988)
+
+* [Tombstone V++ Map](https://steamcommunity.com/sharedfiles/filedetails/?id=2395118966)
+* [VPP Map GPS Requirement](https://steamcommunity.com/sharedfiles/filedetails/?id=2897917409)
+* [MiniMap Relocated](https://steamcommunity.com/sharedfiles/filedetails/?id=2979165671)
+* [MiniMap Gps Requirement](https://steamcommunity.com/sharedfiles/filedetails/?id=2887860968)
+
+#### Basic Map
+[Basic Map](https://steamcommunity.com/sharedfiles/filedetails/?id=2270215132)
+
+* [Tombstone Basic Map](https://steamcommunity.com/sharedfiles/filedetails/?id=2442126356)
+* [Basic Map GPS Requirement](https://steamcommunity.com/sharedfiles/filedetails/?id=3004013776)
+* [BasicMap_Markers_125fix](https://steamcommunity.com/sharedfiles/filedetails/?id=3260361825)
+* [Basic_Territories_Updated](https://steamcommunity.com/sharedfiles/filedetails/?id=2999534116)
 
 ### Heatmap
 DayZ Heatmap Visualization Tool
@@ -277,14 +303,15 @@ This is an itempack adding a plethora of new items to DayZ, all models and textu
 ## Animals and other creatures
 
 ### DayRats, Otter, Rabbits, Ravens, ...
+* [Ambient Animals Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=3114410963)
+* 
 
 ### dbo creatures
 
 ### EVR Zombies
 
 ### Designators
-
-That is one of the mods I highly recommend any real hardcore servers!
+This is one of the mods I highly recommend any real hardcore servers: [Designators](https://steamcommunity.com/sharedfiles/filedetails/?id=2097380865)
 
 The following configuration was the one I used on my Namalsk server - I am not sure, if created it, or the mod author dir.
 
@@ -1165,6 +1192,58 @@ void main()
 
 ```
 
+### Will-o'-the-Wisp
+[Will of the Wisp](https://steamcommunity.com/sharedfiles/filedetails/?id=2943755582)
+
+My configuration in the file `init.c` for Namalsk:
+```c
+// insert at the begining of the file
+void SpawnWillotheWisp()
+{
+	array<string> willowispPositions = {
+		"5207.808105 31.122814 8559.270508",
+		"5165.357910 32.630630 8456.169922",
+		"5044.796875 37.371407 8348.903320",
+		"4879.330078 49.734329 8255.538086",
+		"4743.048828 57.490669 8172.273438",
+		"4515.670898 82.439499 8303.774414",
+		"4366.520508 87.454529 8233.184570",
+		"4156.151855 91.286934 8235.656250",
+		"4065.337402 98.118912 8172.045410",
+		"4405.147461 83.327370 8189.345703",
+		"4553.633301 87.148277 8344.577148"
+	};
+	
+	Get_ab_WillowispManager().CreatePredefinedWillowispController("Sebjan", "5193.890137 31.089600 8548.589844", 500, willowispPositions );
+}
+
+...
+void main()
+{
+...
+	ab_Willowisp_Stealable_Items.Clear();
+	ab_Willowisp_Stealable_Items.Insert("CJ_NVG_TIG");
+	ab_Willowisp_Stealable_Items.Insert("CJ_NVG_ANPVS7");
+	ab_Willowisp_Stealable_Items.Insert("CJ_NVG_ANPVS14");
+	ab_Willowisp_Stealable_Items.Insert("CJ_NVG_BCNVG21");
+	ab_Willowisp_Stealable_Items.Insert("CJ_NVG_ANPVS23");
+	ab_Willowisp_Stealable_Items.Insert("CJ_NVG_GPNVG18_White");
+	ab_Willowisp_Stealable_Items.Insert("dzn_module_card");
+	ab_Willowisp_Stealable_Items.Insert("dzn_module_lantia");
+	ab_Willowisp_Stealable_Items.Insert("dzn_module_surge");
+	ab_Willowisp_Stealable_Items.Insert("dzn_module_ext");
+	ab_Willowisp_Stealable_Items.Insert("dzn_module_ext2");
+	ab_Willowisp_Stealable_Items.Insert("dzn_vega7_enzym");
+	ab_Willowisp_Stealable_Items.Insert("dzn_apsi");
+	ab_Willowisp_Stealable_Items.Insert("dzn_detector");
+	ab_Willowisp_Stealable_Items.Insert("dzn_blueprint_lehs");
+	ab_Willowisp_Stealable_Items.Insert("dzn_lehs_helmet");
+	
+	SpawnWillotheWisp();
+
+};
+
+```
 
 ## Environment
 
@@ -1172,7 +1251,13 @@ void main()
 
 ## Base Building
 
-### BBP, Base Building Plus
+### BBP, BaseBuildingPlus
+[BaseBuildingPlus](https://steamcommunity.com/sharedfiles/filedetails/?id=1710977250)
+
+* [Translation Base Building Plus](https://steamcommunity.com/sharedfiles/filedetails/?id=2209750541)
+
+#### First issue and workaround
+
 Since Dayz 1.24 BBP has a problem with constantly (each server restart) spawning in the static cement mixer (if part of the BBP
 
 Workaround:
@@ -1203,12 +1288,32 @@ Workaround:
 
 6. Restart the server
 
+#### 2nd issue and workaround
+Due to an unsolved issue in the following mod (BBP, Base Building Plus), which allows dropping things like grenades through floors, I am recommending the usage of the mod '[Wilmas BBP Item Drop Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=3395124310)' to prevent that!
+It is a very simple to install workshop (server- and client side).
 
-### Building Fortification
+### Underground Bases
+[Underground Bases](https://steamcommunity.com/sharedfiles/filedetails/?id=3029439021)
+[Underground Bases Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=3341050905)
+
+### CZ Underground Bases 2.0
+[CZ Underground Bases 2.0](https://steamcommunity.com/sharedfiles/filedetails/?id=3216309629)
+
+### RaG Base Building
+[RaG_BaseBuilding](https://steamcommunity.com/sharedfiles/filedetails/?id=2878980498)
+
+### Building Fortifications
+[Building Fortifications](https://steamcommunity.com/sharedfiles/filedetails/?id=2670506982&searchtext=building+fortification)
+
+### DayZ-Expansion-BaseBuilding
+[DayZ-Expansion-BaseBuilding](https://steamcommunity.com/sharedfiles/filedetails/?id=2792982513)
+Requires the following workshops:
+* [CF](https://steamcommunity.com/sharedfiles/filedetails/?id=1559212036)
+* [Dabs Framework](https://steamcommunity.com/sharedfiles/filedetails/?id=2545327648)
+* [DayZ-Expansion-Core](https://steamcommunity.com/sharedfiles/filedetails/?id=2291785308)
+* [DayZ-Expansion-Licensed](https://steamcommunity.com/sharedfiles/filedetails/?id=2116157322)
 
 ### Codelock
-
-### Build Anywhere
 
 ## Real Survival, Role Play
 
@@ -1220,55 +1325,64 @@ The following mods seem to be a good basic for a real survival feeling in DayZ, 
 * [Metallurgy Forging](https://steamcommunity.com/sharedfiles/filedetails/?id=2279476398)
 * [Tanning & Leather Working](https://steamcommunity.com/sharedfiles/filedetails/?id=2382476310)
 
-### [Vanilla++ Tanning & Coloring](https://steamcommunity.com/sharedfiles/filedetails/?id=2503521333)
+### Vanilla++ Tanning & Coloring
+[Vanilla++ Tanning & Coloring](https://steamcommunity.com/sharedfiles/filedetails/?id=2503521333)
 
-### [Zeroy-FishingZ](https://steamcommunity.com/sharedfiles/filedetails/?id=1850623448)
+### Zeroy-FishingZ
+[Zeroy-FishingZ](https://steamcommunity.com/sharedfiles/filedetails/?id=1850623448)
 
-### [Namalsk_Igloo](https://steamcommunity.com/sharedfiles/filedetails/?id=2306929525)
+### Namalsk_Igloo
+[Namalsk_Igloo](https://steamcommunity.com/sharedfiles/filedetails/?id=2306929525)
 
-### [Raft](https://steamcommunity.com/sharedfiles/filedetails/?id=2668520000)
+### Raft
+[Raft](https://steamcommunity.com/sharedfiles/filedetails/?id=2668520000)
 
-### [FarmingPlus 2.0](https://steamcommunity.com/sharedfiles/filedetails/?id=2728880040)
+### FarmingPlus 2.0
+[FarmingPlus 2.0](https://steamcommunity.com/sharedfiles/filedetails/?id=2728880040)
+
+### CannabisPlus
+[CannabisPlus](https://steamcommunity.com/sharedfiles/filedetails/?id=1932611410)
+That workshop does only make sense to me when implementing a (black market) [trader](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/How-to-build-a-Trader).
 
 ### Virus infection
 * [VIRUS](https://steamcommunity.com/sharedfiles/filedetails/?id=1674233729) 
-
 * [ZenVirus](https://steamcommunity.com/sharedfiles/filedetails/?id=2822531337)
 
 ### Workshops by BoomLay
 * [BoomLay's Things](https://steamcommunity.com/sharedfiles/filedetails/?id=2860643107)
 * [Boomlay's Craftables](https://steamcommunity.com/sharedfiles/filedetails/?id=2850695680)
 
-### [RaG_BeeHive](https://steamcommunity.com/sharedfiles/filedetails/?id=2879040969)
+### Workshops by RaG
+* [RaG_BeeHive](https://steamcommunity.com/sharedfiles/filedetails/?id=2879040969)
+* [RaG_Immersive_Wells](https://steamcommunity.com/sharedfiles/filedetails/?id=3406196859&searchtext=well)
+* [RaG_BaseItems](https://steamcommunity.com/sharedfiles/filedetails/?id=2878980498)
+* [DayZ-Bicycle](https://steamcommunity.com/sharedfiles/filedetails/?id=2971190303), requires [Survivor Animations](https://steamcommunity.com/sharedfiles/filedetails/?id=2918418331)
 
 ### Workshops by DZR
 * [DZR Rags by hands](https://steamcommunity.com/sharedfiles/filedetails/?id=2647375545)
-
 * [DZR Disinfect by Boiling](https://steamcommunity.com/sharedfiles/filedetails/?id=2801107536)
 
-### [SimpleMatch](https://steamcommunity.com/sharedfiles/filedetails/?id=2848676009) including a nice candle :-)
+### SimpleMatch
+[SimpleMatch](https://steamcommunity.com/sharedfiles/filedetails/?id=2848676009) including a nice candle :-)
 
 ### Workshops by Zenarchist:
 * [ZenOpenCansRock](https://steamcommunity.com/sharedfiles/filedetails/?id=2854695336)
-
 * [Zen's Persistent Trees](https://steamcommunity.com/sharedfiles/filedetails/?id=2905487932)
-
 * [Zen's Firewood Piles](https://steamcommunity.com/sharedfiles/filedetails/?id=2877877368)
-
 * [ZenVirus](https://steamcommunity.com/sharedfiles/filedetails/?id=2822531337)
-
 * [ZenLeftovers](https://steamcommunity.com/sharedfiles/filedetails/?id=2793619401)
- 
 * [ZenSleep](https://steamcommunity.com/sharedfiles/filedetails/?id=2799531123)
+* [Zens Blood Trail](https://steamcommunity.com/sharedfiles/filedetails/?id=3412155287)
+* [Zens Flint](https://steamcommunity.com/sharedfiles/filedetails/?id=3339034042)
+* [Zens Chessboard](https://steamcommunity.com/sharedfiles/filedetails/?id=3025337619)
+* [Zens Chicken Coops](https://steamcommunity.com/sharedfiles/filedetails/?id=2977262455)
 
-### [GarbageSearch](https://steamcommunity.com/sharedfiles/filedetails/?id=2208230845)
+### Garbage Search
+* [GarbageSearch](https://steamcommunity.com/sharedfiles/filedetails/?id=2208230845)
+* [GarbageSearchFix](https://steamcommunity.com/sharedfiles/filedetails/?id=3236678132&searchtext=garbage+search)
 
 ### Workshops by Hunterz
-
 * [Treasure](https://steamcommunity.com/sharedfiles/filedetails/?id=1982919196) plus [TreasurePhotos](https://steamcommunity.com/sharedfiles/filedetails/?id=2098595838)
-
-* [Search For Loot](https://steamcommunity.com/sharedfiles/filedetails/?id=2863278667)
-
+* [Search For Loot Improved](https://steamcommunity.com/sharedfiles/filedetails/?id=3200745813)
 * [SpawnerBubaku](https://steamcommunity.com/sharedfiles/filedetails/?id=2482312670) - Zombies spawning at unexpected places!!
-
-### [RaG_ChickenCoop](https://steamcommunity.com/sharedfiles/filedetails/?id=1982919196)
+* [Ambient Animals Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=3114410963)
