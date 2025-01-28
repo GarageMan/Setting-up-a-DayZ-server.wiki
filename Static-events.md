@@ -1,11 +1,9 @@
-# Static events
-
 Compared to dynamic events, which will happen per random, the static events are allways taking place.
 So, you can create spooky or contaminated zones, which will last for ever :-)
 
 Bhaalshad describes on his [Discord](https://discord.com/channels/701154567173439550/790202406171312138/790202522261258240) great basics and backgrounds, and provides some more very nice ideas.
 
-## Removal of the static contaminated areas on Livonia
+# Removal of the static contaminated areas on Livonia
 
 The static contaminated zones on Livonia are annoying for a lot of players.
 You can remove these areas easily.
@@ -32,7 +30,7 @@ Just add the coordinates blow the rubric `<event name="StaticContaminatedArea">`
 	<pos x="7500" z="6156" />
 
 ```
-## Removal of the NBC-Zombies from all the former static contaminated zones
+# Removal of the NBC-Zombies from all the former static contaminated zones
 
 Since the contaminated areas do not longer exist, the `ZmbM_NBC_grey` and `ZmbM_NBC_yellow` should not spawn any more at these locations - except for dynamic events happening.
 I just exchanged the NBC-Zombies in the file **zombie_territories.xml** with regular `InfectedMedic`:
@@ -45,7 +43,7 @@ I just exchanged the NBC-Zombies in the file **zombie_territories.xml** with reg
 	<zone name="InfectedMedic" smin="6" smax="8" dmin="1" dmax="2" x="4051.79" z="10194.6" r="80"/>
 </territory>
 ```
-## Spooky zones
+# Spooky zones
 
 To have spooky zones in some places you can define static events using `triggers` and `effects` in the file **cfgEffectedAreas.json**:
 
