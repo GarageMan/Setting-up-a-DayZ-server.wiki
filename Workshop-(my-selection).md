@@ -220,7 +220,7 @@ Inside the folder `$profile/PermissionsFrameWork/Players` create a json file wit
 ## Maps
 ### Namalsk Tourist Map
 [Namalsk Tourist Map](https://steamcommunity.com/sharedfiles/filedetails/?id=2315833790)
-#### VanillaPlusPlusMap
+### VanillaPlusPlusMap
 [VanillaPlusPlusMap](https://steamcommunity.com/sharedfiles/filedetails/?id=1623711988)
 
 * [Tombstone V++ Map](https://steamcommunity.com/sharedfiles/filedetails/?id=2395118966)
