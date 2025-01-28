@@ -46,7 +46,7 @@ Remove that line, and the error will be gone ;-)
 I have no idea what that parameter is used for, but due to no other vehicle event is using that parameter it seems to me not needed.
 ## Client and server preparations
 
-1. On Steam subscribe to the DayZ workshop Banov ([2415195639](https://steamcommunity.com/sharedfiles/filedetails/?id=2415195639))
+1. On Steam subscribe to the DayZ workshop [Banov](https://steamcommunity.com/sharedfiles/filedetails/?id=2415195639)
 
 2. Copy/Paste the workshop to your server
 
@@ -112,7 +112,7 @@ I have no idea what that parameter is used for, but due to no other vehicle even
 ## Singularity Canon Emmisive
 That is a nice workshop provided by AsorryCanadian, adding coloured singularity guns.
 
-https://steamcommunity.com/sharedfiles/filedetails/?id=2911838455
+[Banov-Singularity-Canon-Emmisive](https://steamcommunity.com/sharedfiles/filedetails/?id=2911838455)
 
 The original non-emmisive Canon is un-touched. You will have to edit your Types/Trader files.
 
@@ -164,14 +164,14 @@ To make the Zombies in harder in general, I am using the workshop [PvZmod Custom
 ## Winter on Banov
 Subscribe to the Steam workshops, and copy/paste the content AND keys to your server.
 
-1. @Winter_Banov ([2599190826](https://steamcommunity.com/sharedfiles/filedetails/?id=2599190826)), 
+1. [Winter_Banov](https://steamcommunity.com/sharedfiles/filedetails/?id=2599190826), 
 
-2. @WinterChernarus**V2** ([2981609048](https://steamcommunity.com/sharedfiles/filedetails/?id=2981609048)), and 
+2. [WinterChernarus**V2**](https://steamcommunity.com/sharedfiles/filedetails/?id=2981609048), and 
 
-3. @WinterLivonia ([1984446692](https://steamcommunity.com/sharedfiles/filedetails/?id=1984446692)).
+3. [WinterLivonia](https://steamcommunity.com/sharedfiles/filedetails/?id=1984446692).
 
 
-I have added **ColdChernarus** and **Namalsk_Survival** (plus the `types_dzn.xml` from **Namalsk (hardcore)** with some light modifications for the use on non-Namalsk servers).
+I have added [Cold Chernarus](https://steamcommunity.com/sharedfiles/filedetails/?id=2328820510) and [Namalsk_Survival](https://steamcommunity.com/sharedfiles/filedetails/?id=2289461232) (plus the `types_dzn.xml` from **Namalsk (hardcore)** with some light modifications for the use on non-Namalsk servers).
 
 **IMPORTANT**: I recommend commenting out the beginning of the EVR event with a "//". EVR storms don't work as intended on Chernarus since the assets from Namalsk are not present.
 
@@ -216,7 +216,8 @@ I changed the temperatur-settings in **cfggameplay.json**:
 		"environmentMaxTemps": [0, -2, 5, 14, 19, 24, 26, 30, 21, 12, 2, -1]
 ```
 
-### @ColdChernarus ([2328820510)](https://steamcommunity.com/sharedfiles/filedetails/?id=2328820510)
+### Cold Chernarus 
+[Cold Chernarus](https://steamcommunity.com/sharedfiles/filedetails/?id=2328820510)
 
 If you're hosting a server with WinterChernarusV2 & NamalskSurvival you need to switch the 1s to 0s in the file `WinterChernarus.json`:
 
@@ -344,4 +345,3 @@ The trader location it self will be loader by DayZEditorLoader as .dze files ([l
 ![Banov Trader - Civiilian Clothing](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/9531f7bd-a69b-4a1f-b4c9-c7440ee528a1)
 ![Banov Trader - Medic](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/1af7aba0-0d70-4b34-8a54-f37149eb7f33)
 ![Banov Trader - Airport](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/26c09f06-82d9-45be-89ef-42c20d94685c)
-
