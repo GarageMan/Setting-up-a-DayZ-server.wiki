@@ -25,10 +25,15 @@ Some workshops are not listed here, but in the description of the installation&c
 }
 ```
 
-!!!! CFG on CFcloud !!!
+To display messages send by CFtools, you have to put `[N]`in front of the text to be displayed:
 
+```
+[N]This server will restart on 01:00 AM, 07:00AM, 01:00 PM, and 07:00 PM (CEST).
+```
 
-## RestartWarner
+![image](https://github.com/user-attachments/assets/c0d7ce27-ff8f-4e3c-b92b-c45d78056b0a)
+
+## Restart Warner
 [RestartWarner](https://steamcommunity.com/sharedfiles/filedetails/?id=3369106986)
 A configuration file will be created at the first start of that mod: ´$profileRestartWarner/RestartWarner.json´:
 ```json
@@ -329,6 +334,9 @@ This is an itempack adding a plethora of new items to DayZ, all models and textu
 
 ## Weapons
 My advice: Do not use to much different weapon types and ammo types, because it will overwalm the loot (and stress players finding the right ammo and attachments to different weapons). Except you are providing a trader (which may sell standard ammo, but not .338 etc. ;-))
+
+### Better Suppressors
+[BetterSuppressors](https://steamcommunity.com/sharedfiles/filedetails/?id=1748044748)
 
 ### Suppression Mod
 [SuppressionMod](https://steamcommunity.com/sharedfiles/filedetails/?id=2934318559)
