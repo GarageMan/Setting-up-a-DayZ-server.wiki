@@ -6,6 +6,56 @@ Some workshops are not listed here, but in the description of the installation&c
 
 ## Basic workshops
 
+## Notifications
+[Notifications](https://steamcommunity.com/sharedfiles/filedetails/?id=2353998362)
+"Per popular request via this mod we have made it possible to have it send notifications when Battle Eye Messages come through:"
+```json
+{
+    "ConfigVersion": "1",
+    "EnableBattlEye": 1,    //1 = Enabled
+    "StopSpam": 1,          // 1 = Enabled
+    "BattlEyeIcon": "Notifications/gui/data/notifications.edds", // This is the path to the notification image to use
+    "BattlEyeHeading": "Server Message",                         // This is the heading for the message
+    "BattlEyeKeywords": [   // This is a list of key words that it will look for to 
+                            //  know to send the message to notification system, if the message starts with "[N]" it will remove "[N]" from the message
+        "Restart",
+        "Shutdown",
+        "[N]"
+    ]
+}
+```
+
+!!!! CFG on CFcloud !!!
+
+
+## RestartWarner
+[RestartWarner](https://steamcommunity.com/sharedfiles/filedetails/?id=3369106986)
+A configuration file will be created at the first start of that mod: ´$profileRestartWarner/RestartWarner.json´:
+```json
+{
+    "version": 2,
+    "debug_log_level": 1,
+    "environment": 1,
+    "messages": [
+        {
+            "restart_message_until_before_number": "(Global) Admin: Server is restarting in",
+            "restart_number_unit": "minutes",
+            "hide_chat_message": 0,
+            "subtract_from_restart_number_minutes": 0,
+            "start_warning_at_minute": 5,
+            "is_mod_update": 0
+        },
+        {
+            "restart_message_until_before_number": "(Global) Admin: Server is going down in",
+            "restart_number_unit": "seconds",
+            "hide_chat_message": 0,
+            "subtract_from_restart_number_minutes": 3,
+            "start_warning_at_minute": 8,
+            "is_mod_update": 1
+        }
+    ]
+}
+```
 ### BuildEverywhereV2
 [BuildEverywhereV2](https://steamcommunity.com/sharedfiles/filedetails/?id=3257424504)
 
@@ -179,7 +229,7 @@ Either us [Simple Autorun](https://steamcommunity.com/sharedfiles/filedetails/?i
 ### Unlimited Stamina
 
 ### Communmity Online Tools
-Inside the folder `/config/PermissionsFrameWork/Players` create a json file with your GUID/SteamID:
+Inside the folder `$profile/PermissionsFrameWork/Players` create a json file with your GUID/SteamID:
 
 ![image](https://user-images.githubusercontent.com/1233021/219866052-ea274a97-530c-4ee8-986e-5bbaa615942d.png) with the following content:
 
@@ -255,34 +305,57 @@ https://github.com/GarageMan/Namalsk-Map-for-workshop-Heatmap
 ### Collectable items
 
 ### NBC case
+[NBC case](https://steamcommunity.com/sharedfiles/filedetails/?id=2947657786)
 
 ### Additional Medic Supplies
+[AdditionalMedicSupplies](https://steamcommunity.com/sharedfiles/filedetails/?id=2579252958)
 
-### [Much Stuff Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1991570984)
+### Much Stuff Pack
+[Much Stuff Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1991570984)
 
 MuchStuffPack is a collection of melee weapons, furniture items, retextures and much more.
 
-The file `MSP_CodeLockConfiguration.json` will be created by the first run of the mod (directory `config/CodeLock`).
+The file `MSP_CodeLockConfiguration.json` will be created by the first run of the mod (directory `$profile/CodeLock`).
 
 ![image](https://user-images.githubusercontent.com/1233021/219865281-c32494cd-a4a4-4f83-89f6-661416579a40.png)
 
-### [Mightys Military Gear – Base Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=2789443787)
+### Mightys Military Gear – Base Storage
+[Mightys Military Gear – Base Storage](https://steamcommunity.com/sharedfiles/filedetails/?id=2789443787)
 * Requirement: [Code Lock](https://steamcommunity.com/sharedfiles/filedetails/?id=1646187754)
 
-### [Munghards Itempack](https://steamcommunity.com/sharedfiles/filedetails/?id=1734713776)
+### Munghards Itempack
+[Munghards Itempack](https://steamcommunity.com/sharedfiles/filedetails/?id=1734713776)
 This is an itempack adding a plethora of new items to DayZ, all models and textures are made by myself excluding: sizla rolling papers and the brain model.
 
 ## Weapons
+My advice: Do not use to much different weapon types and ammo types, because it will overwalm the loot (and stress players finding the right ammo and attachments to different weapons). Except you are providing a trader (which may sell standard ammo, but not .338 etc. ;-))
 
-### Immersive NVG
+### Suppression Mod
+[SuppressionMod](https://steamcommunity.com/sharedfiles/filedetails/?id=2934318559)
+>This mod focuses on the often overlooked but crucial tactic of suppressive fire and its impact on the battlefield.
+>With this mod, players will experience the true power of suppressive fire as they unleash a hail of bullets upon their enemies. The mod includes realistic visual and audio effects to create an immersive experience adding to the chaos of the battlefield.
+
+### CJ187-ImmersiveNVG
+[CJ187-ImmersiveNVG](https://steamcommunity.com/sharedfiles/filedetails/?id=2852243529)
 
 ### Ammunition Expansion
+[AmmunitionExpansion](https://steamcommunity.com/sharedfiles/filedetails/?id=2741271183)
 
 ### Advanced Weapon Scopes
+[Advanced Weapon Scopes](https://steamcommunity.com/sharedfiles/filedetails/?id=2143128974)
 
 ### EDO Weapons
+[EDO_WEAPONS](https://steamcommunity.com/sharedfiles/filedetails/?id=2780914191)
+Requires AmmunitionExpansion!
 
-### ER7 Gauss Rifle
+### SNAFU Weapons
+[SNAFU Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=2443122116)
+
+### Mortys Weapons
+[Mortys Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=2155726353)
+
+### ER7 Gauss Rifle (for Namalsk servers!)
+[GRW ER7 Gauss Rifle](https://steamcommunity.com/sharedfiles/filedetails/?id=2307022759)
 
 ## Clothing
 
@@ -290,25 +363,37 @@ This is an itempack adding a plethora of new items to DayZ, all models and textu
 
 ### Bloody Nightmare Winter Camo Sets 
 
-### LoftD Mod GR Clothes Pack
+### LoftDModGR Clothes Pack
+[LoftDModGR Clothes Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=2745352757)
+A huge mod in size (Gigabytes!) with a mass of very nice clothing!
 
 #### Fix available for Namalsk in discord (DISCORD COD: PaxmxuNyaR)
 
 ### Modular Vest System
+* [Modular Vest System](https://steamcommunity.com/sharedfiles/filedetails/?id=1962144102)
+* [Modular Vest System - Reworked](https://steamcommunity.com/sharedfiles/filedetails/?id=2629595854)
+* [Winter Camo For Modular Vest System](https://steamcommunity.com/sharedfiles/filedetails/?id=2295565562)
 
-#### MVS Winter Camo
+### My Backpacks
+[My Backpacks](https://steamcommunity.com/sharedfiles/filedetails/?id=3397511811)
 
 ### Namalsk Clothing Expansion
+[Namalsk Clothing Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=2319479581)
 
 ## Animals and other creatures
 
 ### DayRats, Otter, Rabbits, Ravens, ...
 * [Ambient Animals Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=3114410963)
-* 
 
-### dbo creatures
+### dbo_creatures
+[dbo_creatures](https://steamcommunity.com/sharedfiles/filedetails/?id=2331035245)
+The bloodsuckers for Namalsk! :-)
 
 ### EVR Zombies
+[EVR Zombies](https://steamcommunity.com/sharedfiles/filedetails/?id=2896141950)
+This mod adds a trigger for zombie spawns when the Namalsk EVR sequence occurs.
+
+This mod is free to be repacked. The author Shroom may will remove this mod in the future and aproves to repack!
 
 ### Designators
 This is one of the mods I highly recommend any real hardcore servers: [Designators](https://steamcommunity.com/sharedfiles/filedetails/?id=2097380865)
@@ -1337,12 +1422,40 @@ The following mods seem to be a good basic for a real survival feeling in DayZ, 
 ### Raft
 [Raft](https://steamcommunity.com/sharedfiles/filedetails/?id=2668520000)
 
+### New Toilet (RELIFE)
+[New Toilet (RELIFE)](https://steamcommunity.com/sharedfiles/filedetails/?id=2951364242)
+
+>This mod replaces the model of all toilets on the map with a new one, and that's it.
+Repacking is allowed, do whatever.
+
+Updated data for the file cfgmapgrouproto.xml`:
+```xml
+	<group name="Land_Misc_Toilet_Dry" lootmax="1">
+		<usage name="Farm" />
+		<usage name="Village" />
+		<container name="lootshelves" lootmax="1">
+			<category name="tools" />
+			<category name="weapons" />
+			<category name="books" />
+			<tag name="shelves" />
+			<point pos="0.217285 -0.786583 -0.442139" range="0.287598" height="0.718994" />
+			<point pos="0.176758 -0.786583 0.495117" range="0.16875" height="0.421875" />
+		</container>
+	</group>
+```
+
 ### FarmingPlus 2.0
 [FarmingPlus 2.0](https://steamcommunity.com/sharedfiles/filedetails/?id=2728880040)
 
 ### CannabisPlus
 [CannabisPlus](https://steamcommunity.com/sharedfiles/filedetails/?id=1932611410)
-That workshop does only make sense to me when implementing a (black market) [trader](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/How-to-build-a-Trader).
+That workshop does only make sense to me to be used when implementing a (black market) [trader](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/How-to-build-a-Trader) at the same time :-)
+
+### mushigarden
+[mushigarden](https://steamcommunity.com/sharedfiles/filedetails/?id=3312566053)
+
+### Bitcoin-Mining-Farm (Official)
+[Bitcoin-Mining-Farm ([Official)](https://steamcommunity.com/sharedfiles/filedetails/?id=2935355326)
 
 ### Virus infection
 * [VIRUS](https://steamcommunity.com/sharedfiles/filedetails/?id=1674233729) 
