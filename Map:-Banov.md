@@ -18,7 +18,7 @@ Check out Scalespeeder's video on [Youtube](https://youtu.be/nDo7fBfiQ-g).
 <img width="500px"
      src="https://user-images.githubusercontent.com/1233021/210234203-0c100f42-dc94-4338-96dd-1a219ba0d562.png" />
 
-3. Edit the serverDZ.cfg file:
+3. Edit the file `serverDZ.cfg`:
 ```
 class Missions
 {
@@ -34,7 +34,7 @@ class Missions
 <img width="500px"
      src="https://user-images.githubusercontent.com/1233021/210232902-23c492fa-1ff1-4383-b25e-7999059980ae.png" />
 
-### Error in events.xml file
+### Error in file `events.xml`:
 
 The config lines for the event "Sedan02" is using a configuration which causes an xml pharsing error.
 Remove that line, and the error will be gone ;-)
@@ -114,7 +114,7 @@ That is a nice workshop provided by AsorryCanadian, adding coloured singularity 
 
 [Banov-Singularity-Canon-Emmisive](https://steamcommunity.com/sharedfiles/filedetails/?id=2911838455)
 
-The original non-emmisive Canon is un-touched. You will have to edit your Types/Trader files.
+The original non-emmisive Canon is un-touched. You will have to edit your types/trader files.
 
 <img width="500px"
      src="https://user-images.githubusercontent.com/1233021/213763024-da2bf3ea-7150-45e6-b042-30ee5033f035.png" />
@@ -256,7 +256,7 @@ DO NOT COPY/PASTE THE KEY TO THE KEY FOLDER!!! THIS IS A SERVER SIDE-ONLY MOD!!!
 BUT!!! You have to modify a few files to get the missions running on the specific map (Banov in this case):
 
 1. In the workhop directory, open the folder `serverfiles`.
-2.1. Copy/paste the subfolder `SurvivorMissions` from the folder `profile` to your server's config folder (`config`)
+2.1. Copy/paste the subfolder `SurvivorMissions` from the folder `profile` to your server's config folder ($profile)
 
 ![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/c4d2b6d5-68ba-401a-a46b-e21b083b9fba)
 
