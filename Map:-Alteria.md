@@ -1313,198 +1313,138 @@ Some of them are controlled via the following json file. If you do not use :-) t
 			<item name="MMG_tactical_pouch_black" 	chance="0.20" />
 			<item name="MMG_Holster_black" 		chance="0.20" />
 			<item name="MMG_tactical_pouch_black" 	chance="0.20" />
-			<item name="MMG_carbine_red" 		chance="0.05" />
-			<item name="MMG_carbine_blue" 		chance="0.05" />
-			<item name="MMG_carbine_green" 		chance="0.05" />
-			<item name="MMG_carbine_black" 		chance="0.05" />
-			<item name="MMG_carbine_grey" 		chance="0.05" />
-		    	<item name="MMG_carbine_orange" 	chance="0.05" />
 			<item name="MMG_Epinephrine" 		chance="0.10" />
 			<item name="MMG_Morphine" 		chance="0.10" />
 			<item name="MMG_sheath_black" 		chance="0.20" />
 			<item name="MMG_nbc_pouch" 		chance="0.05" />	
 		</attachments>
+		<attachments preset="add_a_carbine" />
 	</type>
 	<type name="MMG_falcon_b1_belt_olive">
 		<attachments chance="1.00">
 			<item name="MMG_Med_Pouch_olive" 	chance="0.20" />
 			<item name="MMG_tactical_pouch_green" 	chance="0.20" />
 			<item name="MMG_Holster_green" 		chance="0.20" />
-			<item name="MMG_carbine_red" 		chance="0.05" />
-			<item name="MMG_carbine_blue" 		chance="0.05" />
-			<item name="MMG_carbine_green" 		chance="0.05" />
-			<item name="MMG_carbine_black" 		chance="0.05" />
-			<item name="MMG_carbine_grey" 		chance="0.05" />
-		   	<item name="MMG_carbine_orange" 	chance="0.05" />
 			<item name="MMG_Epinephrine" 		chance="0.10" />
 			<item name="MMG_Morphine" 		chance="0.10" />
 			<item name="MMG_sheath_olive" 		chance="0.20" />
 			<item name="MMG_nbc_pouch" 		chance="0.05" />	
 		</attachments>
+		<attachments preset="add_a_carbine" />
 	</type>
 	<type name="MMG_falcon_b1_belt_tan">
 		<attachments chance="1.00">
 			<item name="MMG_Med_Pouch_tan" 		chance="0.20" />
 			<item name="MMG_tactical_pouch_tan" 	chance="0.20" />
 			<item name="MMG_Holster_tan" 		chance="0.20" />
-			<item name="MMG_carbine_red" 		chance="0.05" />
-			<item name="MMG_carbine_blue" 		chance="0.05" />
-			<item name="MMG_carbine_green" 		chance="0.05" />
-			<item name="MMG_carbine_black" 		chance="0.50" />
-			<item name="MMG_carbine_grey" 		chance="0.50" />
-		    	<item name="MMG_carbine_orange" 	chance="0.50" />
 			<item name="MMG_Epinephrine" 		chance="0.10" />
 			<item name="MMG_Morphine" 		chance="0.10" />
 			<item name="MMG_sheath_tan" 		chance="0.20" />
 			<item name="MMG_nbc_pouch" 		chance="0.05" />	
 		</attachments>
+		<attachments preset="add_a_carbine" />
 	</type>
 	<type name="MMG_falcon_b1_belt_multicam">
 		<attachments chance="1.00">
 			<item name="MMG_Med_Pouch_multicam" 		chance="0.20" />
 			<item name="MMG_tactical_pouch_multicam" 	chance="0.20" />
-			<item name="MMG_Holster_multicam" 		chance="0.20" />
-			<item name="MMG_carbine_red" 			chance="0.05" />
-			<item name="MMG_carbine_blue" 			chance="0.05" />
-			<item name="MMG_carbine_green" 			chance="0.05" />
-			<item name="MMG_carbine_black" 			chance="0.05" />
-			<item name="MMG_carbine_grey" 			chance="0.05" />
-		 	<item name="MMG_carbine_orange" 		chance="0.05" />
+			<item name="MMG_Holster_multicam" 
 			<item name="MMG_Epinephrine" 			chance="0.10" />
 			<item name="MMG_Morphine" 			chance="0.10" />
 			<item name="MMG_sheath_multicam" 		chance="0.20" />
 			<item name="MMG_nbc_pouch" 			chance="0.05" />	
 		</attachments>
+		<attachments preset="add_a_carbine" />
 	</type>
 	<type name="MMG_falcon_b1_belt_multicamblack">
 		<attachments chance="1.00">
 			<item name="MMG_Med_Pouch_multicamblack" 	chance="0.20" />
 			<item name="MMG_tactical_pouch_multicamblack" 	chance="0.20" />
 			<item name="MMG_Holster_multicamblack" 		chance="0.20" />
-			<item name="MMG_carbine_red" 			chance="0.05" />
-			<item name="MMG_carbine_blue" 			chance="0.05" />
-			<item name="MMG_carbine_green" 			chance="0.05" />
-			<item name="MMG_carbine_black" 			chance="0.05" />
-			<item name="MMG_carbine_grey" 			chance="0.05" />
-			<item name="MMG_carbine_orange" 		chance="0.05" />
 			<item name="MMG_Epinephrine" 			chance="0.10" />
 			<item name="MMG_Morphine" 			chance="0.10" />
 			<item name="MMG_sheath_multicamblack" 		chance="0.20" />
 			<item name="MMG_nbc_pouch" 			chance="0.05" />	
 		</attachments>
+		<attachments preset="add_a_carbine" />
 	</type>
 	<type name="MMG_falcon_b1_belt_dark_woodland">
 		<attachments chance="1.00">
 			<item name="MMG_Med_Pouch_dark_woodland" 	chance="0.20" />
 			<item name="MMG_tactical_pouch_dark_woodland" 	chance="0.20" />
 			<item name="MMG_Holster_dark_woodland" 		chance="0.20" />
-			<item name="MMG_carbine_red" 			chance="0.05" />
-			<item name="MMG_carbine_blue" 			chance="0.05" />
-			<item name="MMG_carbine_green" 			chance="0.05" />
-			<item name="MMG_carbine_black" 			chance="0.05" />
-			<item name="MMG_carbine_grey" 			chance="0.05" />
-			<item name="MMG_carbine_orange" 		chance="0.05" />
 			<item name="MMG_Epinephrine" 			chance="0.10" />
 			<item name="MMG_Morphine" 			chance="0.10" />
 			<item name="MMG_sheath_dark_woodland" 		chance="0.20" />
 			<item name="MMG_nbc_pouch" 			chance="0.05" />	
 		</attachments>
+		<attachments preset="add_a_carbine" />
 	</type>
 	<type name="MMG_falcon_b1_belt_erdl">
 		<attachments chance="1.00">
 			<item name="MMG_Med_Pouch_erdl" 		chance="0.20" />
 			<item name="MMG_tactical_pouch_erdl" 		chance="0.20" />
 			<item name="MMG_Holster_erdl" 			chance="0.20" />
-			<item name="MMG_carbine_red" 			chance="0.05" />
-			<item name="MMG_carbine_blue" 			chance="0.05" />
-			<item name="MMG_carbine_green" 			chance="0.05" />
-			<item name="MMG_carbine_black" 			chance="0.05" />
-			<item name="MMG_carbine_grey" 			chance="0.05" />
-			<item name="MMG_carbine_orange" 		chance="0.05" />
 			<item name="MMG_Epinephrine" 			chance="0.10" />
 			<item name="MMG_Morphine" 			chance="0.10" />
 			<item name="MMG_sheath_erdl" 			chance="0.20" />
 			<item name="MMG_nbc_pouch" 			chance="0.05" />	
 		</attachments>
+		<attachments preset="add_a_carbine" />
 	</type>
 	<type name="MMG_falcon_b1_belt_alpine">
 		<attachments chance="1.00">
 			<item name="MMG_Med_Pouch_alpine" 		chance="0.20" />
 			<item name="MMG_tactical_pouch_alpine" 		chance="0.20" />
 			<item name="MMG_Holster_alpine" 		chance="0.20" />
-			<item name="MMG_carbine_red" 			chance="0.05" />
-			<item name="MMG_carbine_blue" 			chance="0.05" />
-			<item name="MMG_carbine_green" 			chance="0.05" />
-			<item name="MMG_carbine_black" 			chance="0.05" />
-			<item name="MMG_carbine_grey" 			chance="0.05" />
-			<item name="MMG_carbine_orange" 		chance="0.05" />
-			<item name="MMG_Epinephrine" 			chance="0.10" />
 			<item name="MMG_Morphine" 			chance="0.10" />
 			<item name="MMG_sheath_alpine" 			chance="0.20" />
 			<item name="MMG_nbc_pouch" 			chance="0.05" />	
 		</attachments>
+		<attachments preset="add_a_carbine" />
 	</type>
 	<type name="MMG_falcon_b1_belt_ucp">
 		<attachments chance="1.00">
 			<item name="MMG_Med_Pouch_ucp" 			chance="0.20" />
 			<item name="MMG_tactical_pouch_ucp" 		chance="0.20" />
 			<item name="MMG_Holster_ucp" 			chance="0.20" />
-			<item name="MMG_carbine_red" 			chance="0.05" />
-			<item name="MMG_carbine_blue" 			chance="0.05" />
-			<item name="MMG_carbine_green" 			chance="0.05" />
-			<item name="MMG_carbine_black" 			chance="0.05" />
-			<item name="MMG_carbine_grey" 			chance="0.05" />
-			<item name="MMG_carbine_orange" 		chance="0.05" />
 			<item name="MMG_Epinephrine" 			chance="0.10" />
 			<item name="MMG_Morphine" 			chance="0.10" />
 			<item name="MMG_sheath_ucp" 			chance="0.20" />
 			<item name="MMG_nbc_pouch" 			chance="0.05" />	
 		</attachments>
+		<attachments preset="add_a_carbine" />
 	</type>
 	<type name="MMG_falcon_b1_belt_multicam_tropic">
 		<attachments chance="1.00">
 			<item name="MMG_Med_Pouch_multicam_tropic" 	chance="0.20" />
 			<item name="MMG_tactical_pouch_multicam_tropic" chance="0.20" />
 			<item name="MMG_Holster_multicam_tropic" 	chance="0.20" />
-			<item name="MMG_carbine_red" 			chance="0.05" />
-			<item name="MMG_carbine_blue" 			chance="0.05" />
-			<item name="MMG_carbine_green" 			chance="0.05" />
-			<item name="MMG_carbine_black" 			chance="0.05" />
-			<item name="MMG_carbine_grey" 			chance="0.05" />
-			<item name="MMG_carbine_orange" 		chance="0.05" />
 			<item name="MMG_Epinephrine" 			chance="0.10" />
 			<item name="MMG_Morphine" 			chance="0.10" />
 			<item name="MMG_sheath_multicam_tropic" 	chance="0.20" />
 			<item name="MMG_nbc_pouch" 			chance="0.05" />	
 		</attachments>
+		<attachments preset="add_a_carbine" />
 	</type>
 	<type name="MMG_falcon_b1_belt_atacs">
 		<attachments chance="1.00">
 			<item name="MMG_Med_Pouch_atacs" 	chance="0.20" />
 			<item name="MMG_tactical_pouch_atacs" 	chance="0.20" />
 			<item name="MMG_Holster_atacs" 		chance="0.20" />
-			<item name="MMG_carbine_red" 		chance="0.05" />
-			<item name="MMG_carbine_blue" 		chance="0.05" />
-			<item name="MMG_carbine_green" 		chance="0.05" />
-			<item name="MMG_carbine_black" 		chance="0.05" />
-			<item name="MMG_carbine_grey" 		chance="0.05" />
-			<item name="MMG_carbine_orange" 	chance="0.05" />
 			<item name="MMG_Epinephrine" 		chance="0.10" />
 			<item name="MMG_Morphine" 		chance="0.10" />
 			<item name="MMG_sheath_atacs" 		chance="0.20" />
 			<item name="MMG_nbc_pouch" 		chance="0.05" />	
 		</attachments>
+		<attachments preset="add_a_carbine" />
 	</type>
 <!-- MMG CARRIER PACK -->
 	<type name="MMG_carrier_backpack_black">
 		<attachments chance="1.00">
 			<item name="PersonalRadio" 		chance="0.33" />
-			<item name="Chemlight_Blue" 		chance="0.05" />
-			<item name="Chemlight_Green" 		chance="0.05" />
-			<item name="Chemlight_Red" 		chance="0.05" />
-			<item name="Chemlight_White" 		chance="0.05" />
-			<item name="Chemlight_yellow" 		chance="0.05" />
 		</attachments>
+		<attachments preset="add_a_chemlight" />
 		<cargo preset="mixArmy" />
 		<cargo preset="mixArmy" />
 		<cargo preset="foodVillage" />
@@ -2571,6 +2511,25 @@ Some of them are controlled via the following json file. If you do not use :-) t
 </spawnabletypes>
 ```
 
+### cfgrandompresets.xml
+```xml
+<!-- MMG -->
+	<attachments chance="0.25" name="add_a_chemlight" >
+		<item name="Chemlight_White"		chance="0.20" />
+		<item name="Chemlight_Blue"		chance="0.20" />
+		<item name="Chemlight_Green"		chance="0.20" />
+		<item name="Chemlight_Yellow"		chance="0.20" />
+		<item name="Chemlight_Red"		chance="0.20" />
+	</attachments>
+	<attachments chance="0.25" name="add_a_carbine" >
+		<item name="MMG_carbine_red" 		chance="0.167" />
+		<item name="MMG_carbine_blue" 		chance="0.167" />
+		<item name="MMG_carbine_green" 		chance="0.167" />
+		<item name="MMG_carbine_black" 		chance="0.167" />
+		<item name="MMG_carbine_grey" 		chance="0.167 />
+		<item name="MMG_carbine_orange" 	chance="0.167" />
+	</attachments>
+```
 ## Much Stuff Pack
 [MuchStuffPack](https://steamcommunity.com/sharedfiles/filedetails/?id=1991570984)
 
