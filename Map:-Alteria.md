@@ -781,7 +781,7 @@ Some of them are controlled via the following json file. If you do not use :-) t
 			<item name="MMG_ammo_pouch_black" 		chance="0.20" />
 			<item name="MMG_bottle_black" 			chance="0.20" />
 			<item name="MMG_sheath_black" 			chance="0.20" />
-			<item name="MMG_nbc_pouch" 				chance="0.05" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 	</type>
 	<type name="MMG_JPC_Vest_olive">
@@ -791,7 +791,7 @@ Some of them are controlled via the following json file. If you do not use :-) t
 			<item name="MMG_ammo_pouch_olive" 		chance="0.20" />
 			<item name="MMG_bottle_olive" 			chance="0.20" />
 			<item name="MMG_sheath_olive" 			chance="0.20" />
-			<item name="MMG_nbc_pouch" 				chance="0.05" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 	</type>
 	<type name="MMG_JPC_Vest_tan">
@@ -801,17 +801,17 @@ Some of them are controlled via the following json file. If you do not use :-) t
 			<item name="MMG_ammo_pouch_tan" 		chance="0.20" />
 			<item name="MMG_bottle_tan" 			chance="0.20" />
 			<item name="MMG_sheath_tan" 			chance="0.20" />
-			<item name="MMG_nbc_pouch" 				chance="0.05" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 	</type>
 	<type name="MMG_JPC_Vest_multicam">
 		<attachments chance="1.00">
-			<item name="MMG_Mag_Pouch_multicam" 	chance="0.20" />
-			<item name="MMG_Med_Pouch_multicam" 	chance="0.20" />
-			<item name="MMG_ammo_pouch_multicam" 	chance="0.20" />
+			<item name="MMG_Mag_Pouch_multicam" 		chance="0.20" />
+			<item name="MMG_Med_Pouch_multicam" 		chance="0.20" />
+			<item name="MMG_ammo_pouch_multicam" 		chance="0.20" />
 			<item name="MMG_bottle_multicam" 		chance="0.20" />
 			<item name="MMG_sheath_multicam" 		chance="0.20" />
-			<item name="MMG_nbc_pouch" 				chance="0.05" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 	</type>
 	<type name="MMG_JPC_Vest_multicamblack">
@@ -821,7 +821,7 @@ Some of them are controlled via the following json file. If you do not use :-) t
 			<item name="MMG_ammo_pouch_multicamblack" 	chance="0.20" />
 			<item name="MMG_bottle_multicamblack" 		chance="0.20" />
 			<item name="MMG_sheath_multicamblack" 		chance="0.20" />
-			<item name="MMG_nbc_pouch" 					chance="0.05" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 	</type>
 	<type name="MMG_JPC_Vest_dark_woodland">
@@ -831,47 +831,47 @@ Some of them are controlled via the following json file. If you do not use :-) t
 			<item name="MMG_ammo_pouch_dark_woodland" 	chance="0.20" />
 			<item name="MMG_bottle_dark_woodland" 		chance="0.20" />
 			<item name="MMG_sheath_dark_woodland" 		chance="0.20" />
-			<item name="MMG_nbc_pouch" 					chance="0.05" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 	</type>
 	<type name="MMG_JPC_Vest_erdl">
 		<attachments chance="1.00">
-			<item name="MMG_Mag_Pouch_erdl" 	chance="0.20" />
-			<item name="MMG_Med_Pouch_erdl" 	chance="0.20" />
-			<item name="MMG_ammo_pouch_erdl" 	chance="0.20" />
-			<item name="MMG_bottle_erdl" 		chance="0.20" />
-			<item name="MMG_sheath_erdl" 		chance="0.20" />
+			<item name="MMG_Mag_Pouch_erdl" 		chance="0.20" />
+			<item name="MMG_Med_Pouch_erdl" 		chance="0.20" />
+			<item name="MMG_ammo_pouch_erdl" 		chance="0.20" />
+			<item name="MMG_bottle_erdl" 			chance="0.20" />
+			<item name="MMG_sheath_erdl" 			chance="0.20" />
 			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 	</type>
 	<type name="MMG_JPC_Vest_alpine">
 		<attachments chance="1.00">
-			<item name="MMG_Mag_Pouch_alpine" 	chance="0.20" />
-			<item name="MMG_Med_Pouch_alpine" 	chance="0.20" />
-			<item name="MMG_ammo_pouch_alpine" 	chance="0.20" />
-			<item name="MMG_bottle_alpine" 		chance="0.20" />
-			<item name="MMG_sheath_alpine" 		chance="0.20" />
+			<item name="MMG_Mag_Pouch_alpine" 		chance="0.20" />
+			<item name="MMG_Med_Pouch_alpine" 		chance="0.20" />
+			<item name="MMG_ammo_pouch_alpine" 		chance="0.20" />
+			<item name="MMG_bottle_alpine" 			chance="0.20" />
+			<item name="MMG_sheath_alpine" 			chance="0.20" />
 			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 	</type>
 	<type name="MMG_JPC_Vest_ucp">
 		<attachments chance="1.00">
-			<item name="MMG_Mag_Pouch_ucp" 		chance="0.20" />
-			<item name="MMG_Med_Pouch_ucp" 		chance="0.20" />
-			<item name="MMG_ammo_pouch_ucp"		chance="0.20" />
-			<item name="MMG_bottle_ucp" 		chance="0.20" />
-			<item name="MMG_sheath_ucp" 		chance="0.20" />
+			<item name="MMG_Mag_Pouch_ucp" 			chance="0.20" />
+			<item name="MMG_Med_Pouch_ucp" 			chance="0.20" />
+			<item name="MMG_ammo_pouch_ucp"			chance="0.20" />
+			<item name="MMG_bottle_ucp" 			chance="0.20" />
+			<item name="MMG_sheath_ucp" 			chance="0.20" />
 			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 	</type>
 	<type name="MMG_JPC_Vest_multicam_tropic">
 		<attachments chance="1.00">
-			<item name="MMG_Mag_Pouch_multicam_tropic" 		chance="0.20" />
-			<item name="MMG_Med_Pouch_multicam_tropic" 		chance="0.20" />
-			<item name="MMG_ammo_pouch_multicam_tropic"		chance="0.20" />
-			<item name="MMG_bottle_multicam_tropic" 		chance="0.20" />
-			<item name="MMG_sheath_multicam_tropic" 		chance="0.20" />
-			<item name="MMG_nbc_pouch" 						chance="0.05" />
+			<item name="MMG_Mag_Pouch_multicam_tropic" 	chance="0.20" />
+			<item name="MMG_Med_Pouch_multicam_tropic" 	chance="0.20" />
+			<item name="MMG_ammo_pouch_multicam_tropic"	chance="0.20" />
+			<item name="MMG_bottle_multicam_tropic" 	chance="0.20" />
+			<item name="MMG_sheath_multicam_tropic" 	chance="0.20" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 	</type>
 	<type name="MMG_JPC_Vest_atacs">
@@ -881,7 +881,7 @@ Some of them are controlled via the following json file. If you do not use :-) t
 			<item name="MMG_ammo_pouch_atacs"		chance="0.20" />
 			<item name="MMG_bottle_atacs" 			chance="0.20" />
 			<item name="MMG_sheath_atacs" 			chance="0.20" />
-			<item name="MMG_nbc_pouch" 				chance="0.05" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 	</type>
 <!-- TT-VEST --> 
@@ -889,30 +889,30 @@ Some of them are controlled via the following json file. If you do not use :-) t
 		<attachments chance="1.00">
 			<item name="MMG_double_magpouch_black" 		chance="0.20" />
 			<item name="MMG_double_magpouch_black" 		chance="0.20" />
-			<item name="MMG_Med_Pouch_black" 			chance="0.20" />
-			<item name="MMG_ammo_Pouch_black" 			chance="0.20" />
-			<item name="MMG_bottle_black" 				chance="0.20" />
-			<item name="MMG_nbc_pouch" 					chance="0.05" />
+			<item name="MMG_Med_Pouch_black" 		chance="0.20" />
+			<item name="MMG_ammo_Pouch_black" 		chance="0.20" />
+			<item name="MMG_bottle_black" 			chance="0.20" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 		</type>
 	<type name="MMG_tt_vest_olive">
 		<attachments chance="1.00">
 			<item name="MMG_double_magpouch_green" 		chance="0.20" />
 			<item name="MMG_double_magpouch_green" 		chance="0.20" />
-			<item name="MMG_Med_Pouch_olive" 			chance="0.20" />
-			<item name="MMG_ammo_Pouch_olive" 			chance="0.20" />
-			<item name="MMG_bottle_olive" 				chance="0.20" />
-			<item name="MMG_nbc_pouch" 					chance="0.05" />
+			<item name="MMG_Med_Pouch_olive" 		chance="0.20" />
+			<item name="MMG_ammo_Pouch_olive" 		chance="0.20" />
+			<item name="MMG_bottle_olive" 			chance="0.20" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 	</type>
 	<type name="MMG_tt_vest_tan">
 		<attachments chance="1.00">
-			<item name="MMG_double_magpouch_tan" 	chance="0.20" />
-			<item name="MMG_double_magpouch_tan" 	chance="0.20" />
+			<item name="MMG_double_magpouch_tan" 		chance="0.20" />
+			<item name="MMG_double_magpouch_tan" 		chance="0.20" />
 			<item name="MMG_Med_Pouch_tan" 			chance="0.20" />
 			<item name="MMG_ammo_Pouch_tan" 		chance="0.20" />
 			<item name="MMG_bottle_tan" 			chance="0.20" />
-			<item name="MMG_nbc_pouch" 				chance="0.05" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 	</type>
 	<type name="MMG_tt_vest_multicam">
@@ -921,88 +921,88 @@ Some of them are controlled via the following json file. If you do not use :-) t
 			<item name="MMG_double_magpouch_multicam" 	chance="0.20" />
 			<item name="MMG_Med_Pouch_multicam" 		chance="0.20" />
 			<item name="MMG_ammo_Pouch_multicam" 		chance="0.20" />
-			<item name="MMG_bottle_multicam" 			chance="0.20" />
-			<item name="MMG_nbc_pouch" 					chance="0.05" />
+			<item name="MMG_bottle_multicam" 		chance="0.20" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 	</type>
 	<type name="MMG_tt_vest_multicamblack">
 		<attachments chance="1.00">
-			<item name="MMG_double_magpouch_multicamblack" 		chance="0.20" />
-			<item name="MMG_double_magpouch_multicamblack" 		chance="0.20" />
-			<item name="MMG_Med_Pouch_multicamblack" 			chance="0.20" />
-			<item name="MMG_ammo_Pouch_multicamblack" 			chance="0.20" />
-			<item name="MMG_bottle_multicamblack" 				chance="0.20" />
-			<item name="MMG_nbc_pouch" 							chance="0.05" />
+			<item name="MMG_double_magpouch_multicamblack" 	chance="0.20" />
+			<item name="MMG_double_magpouch_multicamblack" 	chance="0.20" />
+			<item name="MMG_Med_Pouch_multicamblack" 	chance="0.20" />
+			<item name="MMG_ammo_Pouch_multicamblack" 	chance="0.20" />
+			<item name="MMG_bottle_multicamblack" 		chance="0.20" />
+			<item name="MMG_nbc_pouch" 				chance="0.05" />
 		</attachments>
 	</type>
 	<type name="MMG_tt_vest_dark_woodland">
 		<attachments chance="1.00">
-			<item name="MMG_double_magpouch_dark_woodland" 		chance="0.20" />
-			<item name="MMG_double_magpouch_dark_woodland" 		chance="0.20" />
-			<item name="MMG_Med_Pouch_dark_woodland" 			chance="0.20" />
-			<item name="MMG_ammo_Pouch_dark_woodland" 			chance="0.20" />
-			<item name="MMG_bottle_dark_woodland" 				chance="0.20" />
-			<item name="MMG_nbc_pouch" 							chance="0.05" />
+			<item name="MMG_double_magpouch_dark_woodland" 	chance="0.20" />
+			<item name="MMG_double_magpouch_dark_woodland" 	chance="0.20" />
+			<item name="MMG_Med_Pouch_dark_woodland" 	chance="0.20" />
+			<item name="MMG_ammo_Pouch_dark_woodland" 	chance="0.20" />
+			<item name="MMG_bottle_dark_woodland" 		chance="0.20" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 	</type>
 	<type name="MMG_tt_vest_erdl">
 		<attachments chance="1.00">
 			<item name="MMG_double_magpouch_erdl" 		chance="0.20" />
 			<item name="MMG_double_magpouch_erdl" 		chance="0.20" />
-			<item name="MMG_Med_Pouch_erdl" 			chance="0.20" />
-			<item name="MMG_ammo_Pouch_erdl" 			chance="0.20" />
-			<item name="MMG_bottle_erdl" 				chance="0.20" />
-			<item name="MMG_nbc_pouch" 					chance="0.05" />
+			<item name="MMG_Med_Pouch_erdl" 		chance="0.20" />
+			<item name="MMG_ammo_Pouch_erdl" 		chance="0.20" />
+			<item name="MMG_bottle_erdl" 			chance="0.20" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 	</type>
 	<type name="MMG_tt_vest_alpine">
 		<attachments chance="1.00">
 			<item name="MMG_double_magpouch_alpine" 	chance="0.20" />
 			<item name="MMG_double_magpouch_alpine" 	chance="0.20" />
-			<item name="MMG_Med_Pouch_alpine" 			chance="0.20" />
-			<item name="MMG_ammo_Pouch_alpine" 			chance="0.20" />
-			<item name="MMG_bottle_alpine" 				chance="0.20" />
-			<item name="MMG_nbc_pouch" 					chance="0.05" />
+			<item name="MMG_Med_Pouch_alpine" 		chance="0.20" />
+			<item name="MMG_ammo_Pouch_alpine" 		chance="0.20" />
+			<item name="MMG_bottle_alpine" 			chance="0.20" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 	</type>
 	<type name="MMG_tt_vest_ucp">
 		<attachments chance="1.00">
-			<item name="MMG_double_magpouch_ucp" 	chance="0.20" />
-			<item name="MMG_double_magpouch_ucp" 	chance="0.20" />
+			<item name="MMG_double_magpouch_ucp" 		chance="0.20" />
+			<item name="MMG_double_magpouch_ucp" 		chance="0.20" />
 			<item name="MMG_Med_Pouch_ucp" 			chance="0.20" />
 			<item name="MMG_ammo_Pouch_ucp" 		chance="0.20" />
 			<item name="MMG_bottle_ucp" 			chance="0.20" />
-			<item name="MMG_nbc_pouch" 				chance="0.05" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 	</type>
 	<type name="MMG_tt_vest_multicam_tropic">
 		<attachments chance="1.00">
-			<item name="MMG_double_magpouch_multicam_tropic" 	chance="0.20" />
-			<item name="MMG_double_magpouch_multicam_tropic" 	chance="0.20" />
-			<item name="MMG_Med_Pouch_multicam_tropic" 			chance="0.20" />
-			<item name="MMG_ammo_Pouch_multicam_tropic" 		chance="0.20" />
-			<item name="MMG_bottle_multicam_tropic" 			chance="0.20" />
-			<item name="MMG_nbc_pouch" 							chance="0.05" />
+			<item name="MMG_double_magpouch_multicam_tropic" chance="0.20" />
+			<item name="MMG_double_magpouch_multicam_tropic" chance="0.20" />
+			<item name="MMG_Med_Pouch_multicam_tropic" 	chance="0.20" />
+			<item name="MMG_ammo_Pouch_multicam_tropic" 	chance="0.20" />
+			<item name="MMG_bottle_multicam_tropic" 	chance="0.20" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 	</type>
 	<type name="MMG_tt_vest_atacs">
 		<attachments chance="1.00">
-			<item name="MMG_double_magpouch_atacs" 	chance="0.20" />
-			<item name="MMG_double_magpouch_atacs" 	chance="0.20" />
+			<item name="MMG_double_magpouch_atacs" 		chance="0.20" />
+			<item name="MMG_double_magpouch_atacs" 		chance="0.20" />
 			<item name="MMG_Med_Pouch_atacs" 		chance="0.20" />
 			<item name="MMG_ammo_Pouch_atacs" 		chance="0.20" />
 			<item name="MMG_bottle_atacs" 			chance="0.20" />
-			<item name="MMG_nbc_pouch" 				chance="0.05" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 	</type>
 <!-- CHESTRIG --> 
 	<type name="MMG_chestrig_black">
 		<attachments chance="1.00">
 			<item name="MMG_Med_Pouch_black" 		chance="0.20" />
-			<item name="MMG_double_magpouch_black" 	chance="0.20" />
+			<item name="MMG_double_magpouch_black" 		chance="0.20" />
 			<item name="MMG_bottle_black" 			chance="0.20" />
 			<item name="MMG_sheath_black" 			chance="0.20" />
-			<item name="MMG_nbc_pouch" 				chance="0.05" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 	</type>
 	<type name="MMG_chestrig_green">
@@ -1011,25 +1011,25 @@ Some of them are controlled via the following json file. If you do not use :-) t
 			<item name="MMG_ammo_pouch_olive" 		chance="0.20" />
 			<item name="MMG_bottle_olive" 			chance="0.20" />
 			<item name="MMG_sheath_olive" 			chance="0.20" />
-			<item name="MMG_nbc_pouch" 				chance="0.05" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 	</type>
 	<type name="MMG_chestrig_tan">
 		<attachments chance="1.00">
 			<item name="MMG_Med_Pouch_tan" 			chance="0.20" />
-			<item name="MMG_double_magpouch_tan" 	chance="0.20" />
+			<item name="MMG_double_magpouch_tan" 		chance="0.20" />
 			<item name="MMG_bottle_tan" 			chance="0.20" />
 			<item name="MMG_sheath_tan" 			chance="0.20" />
-			<item name="MMG_nbc_pouch" 				chance="0.05" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 	</type>
 	<type name="MMG_chestrig_multicam">
 		<attachments chance="1.00">
-			<item name="MMG_Med_Pouch_multicam" 	chance="0.20" />
-			<item name="MMG_ammo_pouch_multicam" 	chance="0.20" />
+			<item name="MMG_Med_Pouch_multicam" 		chance="0.20" />
+			<item name="MMG_ammo_pouch_multicam" 		chance="0.20" />
 			<item name="MMG_bottle_multicam" 		chance="0.20" />
 			<item name="MMG_sheath_multicam" 		chance="0.20" />
-			<item name="MMG_nbc_pouch" 				chance="0.05" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 	</type>
 	<type name="MMG_chestrig_multicamblack">
@@ -1038,7 +1038,7 @@ Some of them are controlled via the following json file. If you do not use :-) t
 			<item name="MMG_ammo_pouch_multicamblack" 	chance="0.20" />
 			<item name="MMG_bottle_multicamblack" 		chance="0.20" />
 			<item name="MMG_sheath_multicamblack" 		chance="0.20" />
-			<item name="MMG_nbc_pouch" 					chance="0.05" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 	</type>
 	<type name="MMG_chestrig_dark_woodland">
@@ -1047,43 +1047,43 @@ Some of them are controlled via the following json file. If you do not use :-) t
 			<item name="MMG_ammo_pouch_dark_woodland" 	chance="0.20" />
 			<item name="MMG_bottle_dark_woodland" 		chance="0.20" />
 			<item name="MMG_sheath_dark_woodland" 		chance="0.20" />
-			<item name="MMG_nbc_pouch" 					chance="0.05" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 	</type>
 	<type name="MMG_chestrig_erdl">
 		<attachments chance="1.00">
-			<item name="MMG_Med_Pouch_erdl" 	chance="0.20" />
-			<item name="MMG_ammo_pouch_erdl" 	chance="0.20" />
-			<item name="MMG_bottle_erdl" 		chance="0.20" />
-			<item name="MMG_sheath_erdl" 		chance="0.20" />
+			<item name="MMG_Med_Pouch_erdl" 		chance="0.20" />
+			<item name="MMG_ammo_pouch_erdl" 		chance="0.20" />
+			<item name="MMG_bottle_erdl" 			chance="0.20" />
+			<item name="MMG_sheath_erdl" 			chance="0.20" />
 			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 	</type>
 	<type name="MMG_chestrig_alpine">
 		<attachments chance="1.00">
-			<item name="MMG_Med_Pouch_alpine" 	chance="0.20" />
-			<item name="MMG_ammo_pouch_alpine" 	chance="0.20" />
-			<item name="MMG_bottle_alpine" 		chance="0.20" />
-			<item name="MMG_sheath_alpine" 		chance="0.20" />
+			<item name="MMG_Med_Pouch_alpine" 		chance="0.20" />
+			<item name="MMG_ammo_pouch_alpine" 		chance="0.20" />
+			<item name="MMG_bottle_alpine" 			chance="0.20" />
+			<item name="MMG_sheath_alpine" 			chance="0.20" />
 			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 	</type>
 	<type name="MMG_chestrig_ucp">
 		<attachments chance="1.00">
-			<item name="MMG_Med_Pouch_ucp" 		chance="0.20" />
-			<item name="MMG_ammo_pouch_ucp"		chance="0.20" />
-			<item name="MMG_bottle_ucp" 		chance="0.20" />
-			<item name="MMG_sheath_ucp" 		chance="0.20" />
+			<item name="MMG_Med_Pouch_ucp" 			chance="0.20" />
+			<item name="MMG_ammo_pouch_ucp"			chance="0.20" />
+			<item name="MMG_bottle_ucp" 			chance="0.20" />
+			<item name="MMG_sheath_ucp" 			chance="0.20" />
 			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 	</type>
 	<type name="mmg_chestrig_multicam_tropic">
 		<attachments chance="1.00">
-			<item name="MMG_Med_Pouch_multicam_tropic" 		chance="0.20" />
-			<item name="MMG_ammo_pouch_multicam_tropic"		chance="0.20" />
-			<item name="MMG_bottle_multicam_tropic" 		chance="0.20" />
-			<item name="MMG_sheath_multicam_tropic" 		chance="0.20" />
-			<item name="MMG_nbc_pouch" 						chance="0.05" />
+			<item name="MMG_Med_Pouch_multicam_tropic" 	chance="0.20" />
+			<item name="MMG_ammo_pouch_multicam_tropic"	chance="0.20" />
+			<item name="MMG_bottle_multicam_tropic" 	chance="0.20" />
+			<item name="MMG_sheath_multicam_tropic" 	chance="0.20" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 	</type>
 	<type name="mmg_chestrig_atacs">
@@ -1092,35 +1092,35 @@ Some of them are controlled via the following json file. If you do not use :-) t
 			<item name="MMG_ammo_pouch_atacs"		chance="0.20" />
 			<item name="MMG_bottle_atacs" 			chance="0.20" />
 			<item name="MMG_sheath_atacs" 			chance="0.20" />
-			<item name="MMG_nbc_pouch" 				chance="0.05" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 	</type>
 <!-- MK III VEST -->
 	<type name="MMG_MK_III_Armor_black">
 		<attachments chance="1.00">
-			<item name="MMG_single_magpouch_black" 	chance="0.20" />
-			<item name="MMG_double_magpouch_black" 	chance="0.20" />
+			<item name="MMG_single_magpouch_black" 		chance="0.20" />
+			<item name="MMG_double_magpouch_black" 		chance="0.20" />
 			<item name="MMG_Med_Pouch_black" 		chance="0.20" />
-			<item name="MMG_tactical_pouch_black" 	chance="0.20" />
-			<item name="MMG_nbc_pouch" 				chance="0.05" />
+			<item name="MMG_tactical_pouch_black" 		chance="0.20" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 	</type>
 	<type name="MMG_MK_III_Armor_green">
 		<attachments chance="1.00">
-			<item name="MMG_single_magpouch_green"	chance="0.20" />
-			<item name="MMG_double_magpouch_green" 	chance="0.20" />
+			<item name="MMG_single_magpouch_green"		chance="0.20" />
+			<item name="MMG_double_magpouch_green" 		chance="0.20" />
 			<item name="MMG_Med_Pouch_olive" 		chance="0.20" />
-			<item name="MMG_tactical_pouch_green"	chance="0.20" />
-			<item name="MMG_nbc_pouch"				chance="0.05" />
+			<item name="MMG_tactical_pouch_green"		chance="0.20" />
+			<item name="MMG_nbc_pouch"			chance="0.05" />
 		</attachments>
 	</type>
 	<type name="MMG_MK_III_Armor_tan">
 		<attachments chance="1.00">
-			<item name="MMG_single_magpouch_tan"	chance="0.20" />
-			<item name="MMG_double_magpouch_tan" 	chance="0.20" />
+			<item name="MMG_single_magpouch_tan"		chance="0.20" />
+			<item name="MMG_double_magpouch_tan" 		chance="0.20" />
 			<item name="MMG_Med_Pouch_tan" 			chance="0.20" />
-			<item name="MMG_tactical_pouch_tan" 	chance="0.20" />
-			<item name="MMG_nbc_pouch" 				chance="0.05" />
+			<item name="MMG_tactical_pouch_tan" 		chance="0.20" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 	</type>
 	<type name="MMG_MK_III_Armor_multicam">
@@ -1129,381 +1129,381 @@ Some of them are controlled via the following json file. If you do not use :-) t
 			<item name="MMG_double_magpouch_multicam" 	chance="0.20" />
 			<item name="MMG_Med_Pouch_multicam" 		chance="0.20" />
 			<item name="MMG_tactical_pouch_multicam" 	chance="0.20" />
-			<item name="MMG_nbc_pouch" 					chance="0.05" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 	</type>
 	<type name="MMG_MK_III_Armor_multicamblack">
 		<attachments chance="1.00">
 			<item name="MMG_single_magpouch_multicamblack" 	chance="0.20" />
 			<item name="MMG_double_magpouch_multicamblack" 	chance="0.20" />
-			<item name="MMG_Med_Pouch_multicamblack" 		chance="0.20" />
+			<item name="MMG_Med_Pouch_multicamblack" 	chance="0.20" />
 			<item name="MMG_tactical_pouch_multicamblack" 	chance="0.20" />
-			<item name="MMG_nbc_pouch" 						chance="0.05" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 	</type>
 	<type name="MMG_MK_III_Armor_dark_woodland">
 		<attachments chance="1.00">
-			<item name="MMG_single_magpouch_woodland" 		chance="0.20" />
+			<item name="MMG_single_magpouch_woodland" 	chance="0.20" />
 			<item name="MMG_double_magpouch_dark_woodland" 	chance="0.20" />
-			<item name="MMG_Med_Pouch_dark_woodland" 		chance="0.20" />
+			<item name="MMG_Med_Pouch_dark_woodland" 	chance="0.20" />
 			<item name="MMG_tactical_pouch_dark_woodland" 	chance="0.20" />
-			<item name="MMG_nbc_pouch" 						chance="0.05" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 	</type>
 	<type name="MMG_MK_III_Armor_erdl">
 		<attachments chance="1.00">
-			<item name="MMG_single_magpouch_erdl" 	chance="0.20" />
-			<item name="MMG_double_magpouch_erdl" 	chance="0.20" />
+			<item name="MMG_single_magpouch_erdl" 		chance="0.20" />
+			<item name="MMG_double_magpouch_erdl" 		chance="0.20" />
 			<item name="MMG_Med_Pouch_erdl" 		chance="0.20" />
-			<item name="MMG_tactical_pouch_erdl" 	chance="0.20" />
-			<item name="MMG_nbc_pouch" 				chance="0.05" />
+			<item name="MMG_tactical_pouch_erdl" 		chance="0.20" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 	</type>
 	<type name="MMG_MK_III_Armor_alpine">
 		<attachments chance="1.00">
 			<item name="MMG_single_magpouch_alpine" 	chance="0.20" />
 			<item name="MMG_double_magpouch_alpine" 	chance="0.20" />
-			<item name="MMG_Med_Pouch_alpine" 			chance="0.20" />
+			<item name="MMG_Med_Pouch_alpine" 		chance="0.20" />
 			<item name="MMG_tactical_pouch_alpine" 		chance="0.20" />
-			<item name="MMG_nbc_pouch" 					chance="0.05" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 	</type>
 	<type name="MMG_MK_III_Armor_ucp">
 		<attachments chance="1.00">
-			<item name="MMG_single_magpouch_ucp" 	chance="0.20" />
-			<item name="MMG_double_magpouch_ucp" 	chance="0.20" />
+			<item name="MMG_single_magpouch_ucp" 		chance="0.20" />
+			<item name="MMG_double_magpouch_ucp" 		chance="0.20" />
 			<item name="MMG_Med_Pouch_ucp" 			chance="0.20" />
-			<item name="MMG_tactical_pouch_ucp" 	chance="0.20" />
-			<item name="MMG_nbc_pouch" 				chance="0.05" />
+			<item name="MMG_tactical_pouch_ucp" 		chance="0.20" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 	</type>
 	<type name="MMG_MK_III_Armor_multicam_tropic">
 		<attachments chance="1.00">
-			<item name="MMG_single_magpouch_multicam_tropic" 	chance="0.20" />
-			<item name="MMG_double_magpouch_multicam_tropic" 	chance="0.20" />
-			<item name="MMG_Med_Pouch_multicam_tropic" 			chance="0.20" />
+			<item name="MMG_single_magpouch_multicam_tropic"	chance="0.20" />
+			<item name="MMG_double_magpouch_multicam_tropic"	chance="0.20" />
+			<item name="MMG_Med_Pouch_multicam_tropic"		chance="0.20" />
 			<item name="MMG_tactical_pouch_multicam_tropic" 	chance="0.20" />
-			<item name="MMG_nbc_pouch" 							chance="0.05" />
+			<item name="MMG_nbc_pouch" 				chance="0.05" />
 		</attachments>
 	</type>
 	<type name="MMG_MK_III_Armor_atacs">
 		<attachments chance="1.00">
 			<item name="MMG_single_magpouch_atacs" 		chance="0.20" />
 			<item name="MMG_double_magpouch_atacs" 		chance="0.20" />
-			<item name="MMG_Med_Pouch_atacs" 			chance="0.20" />
+			<item name="MMG_Med_Pouch_atacs" 		chance="0.20" />
 			<item name="MMG_tactical_pouch_atacs" 		chance="0.20" />
-			<item name="MMG_nbc_pouch" 					chance="0.05" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 	</type>
 <!-- MK-V VEST -->
 	<type name="MMG_MK_V_Armor_black">
 		<attachments chance="1.00">
-			<item name="MMG_Holster_black" 				chance="0.20" />
+			<item name="MMG_Holster_black" 			chance="0.20" />
 			<item name="MMG_double_magpouch_black" 		chance="0.20" />
 			<item name="MMG_double_magpouch_black" 		chance="0.20" />
 			<item name="MMG_mk5_utility_pouch_black" 	chance="0.20" />
 			<item name="MMG_mk_V_grenade_pouch_black" 	chance="0.20" />
-			<item name="MMG_sheath_black" 				chance="0.20" />
+			<item name="MMG_sheath_black" 			chance="0.20" />
 		</attachments>
 	</type>
 	<type name="MMG_MK_V_Armor_green">
 		<attachments chance="1.00">
-			<item name="MMG_Holster_green" 				chance="0.20" />
+			<item name="MMG_Holster_green" 			chance="0.20" />
 			<item name="MMG_double_magpouch_green" 		chance="0.20" />
 			<item name="MMG_double_magpouch_green" 		chance="0.20" />
 			<item name="MMG_mk5_utility_pouch_green" 	chance="0.20" />
 			<item name="MMG_mk_V_grenade_pouch_green" 	chance="0.20" />
-			<item name="MMG_sheath_olive" 				chance="0.20" />
+			<item name="MMG_sheath_olive" 			chance="0.20" />
 		</attachments>
 	</type>
 	<type name="MMG_MK_V_Armor_tan">
 		<attachments chance="1.00">
-			<item name="MMG_Holster_tan" 				chance="0.20" />
+			<item name="MMG_Holster_tan" 			chance="0.20" />
 			<item name="MMG_double_magpouch_tan" 		chance="0.20" />
 			<item name="MMG_double_magpouch_tan" 		chance="0.20" />
 			<item name="MMG_mk5_utility_pouch_tan" 		chance="0.20" />
 			<item name="MMG_mk_V_grenade_pouch_tan" 	chance="0.20" />
-			<item name="MMG_sheath_tan"					chance="0.20" />
+			<item name="MMG_sheath_tan"			chance="0.20" />
 		</attachments>
 	</type>
 	<type name="MMG_MK_V_Armor_multicam">
 		<attachments chance="1.00">
-			<item name="MMG_Holster_multicam" 				chance="0.20" />
-			<item name="MMG_double_magpouch_multicam" 		chance="0.20" />
-			<item name="MMG_double_magpouch_multicam" 		chance="0.20" />
+			<item name="MMG_Holster_multicam" 		chance="0.20" />
+			<item name="MMG_double_magpouch_multicam" 	chance="0.20" />
+			<item name="MMG_double_magpouch_multicam" 	chance="0.20" />
 			<item name="MMG_mk5_utility_pouch_multicam" 	chance="0.20" />
 			<item name="MMG_mk_V_grenade_pouch_multicam" 	chance="0.20" />
-			<item name="MMG_sheath_multicam" 				chance="0.20" />
+			<item name="MMG_sheath_multicam" 		chance="0.20" />
 		</attachments>
 	</type>
 	<type name="MMG_MK_V_Armor_multicamblack">
 		<attachments chance="1.00">
-			<item name="MMG_Holster_multicamblack" 				chance="0.20" />
+			<item name="MMG_Holster_multicamblack" 			chance="0.20" />
 			<item name="MMG_double_magpouch_multicamblack" 		chance="0.20" />
 			<item name="MMG_double_magpouch_multicamblack" 		chance="0.20" />
 			<item name="MMG_mk5_utility_pouch_multicamblack" 	chance="0.20" />
-			<item name="MMG_mk_V_grenade_pouch_multicamblack" 	chance="0.20" />
-			<item name="MMG_sheath_multicamblack" 				chance="0.20" />
+			<item name="MMG_mk_V_grenade_pouch_multicamblack"	chance="0.20" />
+			<item name="MMG_sheath_multicamblack" 			chance="0.20" />
 		</attachments>
 	</type>
 	<type name="MMG_MK_V_Armor_dark_woodland">
 		<attachments chance="1.00">
-			<item name="MMG_Holster_dark_woodland" 				chance="0.20" />
+			<item name="MMG_Holster_dark_woodland" 			chance="0.20" />
 			<item name="MMG_double_magpouch_dark_woodland" 		chance="0.20" />
 			<item name="MMG_double_magpouch_dark_woodland" 		chance="0.20" />
 			<item name="MMG_mk5_utility_pouch_dark_woodland" 	chance="0.20" />
 			<item name="MMG_mk_V_grenade_pouch_dark_woodland" 	chance="0.20" />
-			<item name="MMG_sheath_dark_woodland" 				chance="0.20" />
+			<item name="MMG_sheath_dark_woodland" 			chance="0.20" />
 		</attachments>
 	</type>
 	<type name="MMG_MK_V_Armor_erdl">
 		<attachments chance="1.00">
-			<item name="MMG_Holster_erdl" 				chance="0.20" />
+			<item name="MMG_Holster_erdl" 			chance="0.20" />
 			<item name="MMG_double_magpouch_erdl" 		chance="0.20" />
 			<item name="MMG_double_magpouch_erdl" 		chance="0.20" />
 			<item name="MMG_mk5_utility_pouch_erdl" 	chance="0.20" />
 			<item name="MMG_mk_V_grenade_pouch_erdl" 	chance="0.20" />
-			<item name="MMG_sheath_erdl" 				chance="0.20" />
+			<item name="MMG_sheath_erdl" 			chance="0.20" />
 		</attachments>
 	</type>
 	<type name="MMG_MK_V_Armor_alpine">
 		<attachments chance="1.00">
-			<item name="MMG_Holster_alpine" 			chance="0.20" />
+			<item name="MMG_Holster_alpine" 		chance="0.20" />
 			<item name="MMG_double_magpouch_alpine" 	chance="0.20" />
 			<item name="MMG_double_magpouch_alpine" 	chance="0.20" />
 			<item name="MMG_mk5_utility_pouch_alpine" 	chance="0.20" />
 			<item name="MMG_mk_V_grenade_pouch_alpine" 	chance="0.20" />
-			<item name="MMG_sheath_alpine" 				chance="0.20" />
+			<item name="MMG_sheath_alpine" 			chance="0.20" />
 		</attachments>
 	</type>
 	<type name="MMG_MK_V_Armor_ucp">
 		<attachments chance="1.00">
-			<item name="MMG_Holster_ucp" 				chance="0.20" />
+			<item name="MMG_Holster_ucp" 			chance="0.20" />
 			<item name="MMG_double_magpouch_ucp" 		chance="0.20" />
 			<item name="MMG_double_magpouch_ucp" 		chance="0.20" />
 			<item name="MMG_mk5_utility_pouch_ucp" 		chance="0.20" />
 			<item name="MMG_mk_V_grenade_pouch_ucp" 	chance="0.20" />
-			<item name="MMG_sheath_ucp" 				chance="0.20" />
+			<item name="MMG_sheath_ucp" 			chance="0.20" />
 		</attachments>
 	</type>
 	<type name="MMG_MK_V_Armor_multicam_tropic">
 		<attachments chance="1.00">
-			<item name="MMG_Holster_multicam_tropic" 				chance="0.20" />
-			<item name="MMG_double_magpouch_multicam_tropic" 		chance="0.20" />
-			<item name="MMG_double_magpouch_multicam_tropic" 		chance="0.20" />
-			<item name="MMG_mk5_utility_pouch_multicam_tropic" 		chance="0.20" />
+			<item name="MMG_Holster_multicam_tropic" 		chance="0.20" />
+			<item name="MMG_double_magpouch_multicam_tropic" 	chance="0.20" />
+			<item name="MMG_double_magpouch_multicam_tropic" 	chance="0.20" />
+			<item name="MMG_mk5_utility_pouch_multicam_tropic" 	chance="0.20" />
 			<item name="MMG_mk_V_grenade_pouch_multicam_tropic" 	chance="0.20" />
-			<item name="MMG_sheath_multicam_tropic" 				chance="0.20" />
+			<item name="MMG_sheath_multicam_tropic" 		chance="0.20" />
 		</attachments>
 	</type>
 	<type name="MMG_MK_V_Armor_atacs">
 		<attachments chance="1.00">
-			<item name="MMG_Holster_atacs" 				chance="0.20" />
+			<item name="MMG_Holster_atacs" 			chance="0.20" />
 			<item name="MMG_double_magpouch_atacs" 		chance="0.20" />
 			<item name="MMG_double_magpouch_atacs" 		chance="0.20" />
 			<item name="MMG_mk5_utility_pouch_atacs" 	chance="0.20" />
 			<item name="MMG_mk_V_grenade_pouch_atacs" 	chance="0.20" />
-			<item name="MMG_sheath_atacs" 				chance="0.20" />
+			<item name="MMG_sheath_atacs" 			chance="0.20" />
 		</attachments>
 	</type>
 <!-- BELT -->
 	<type name="MMG_falcon_b1_belt_black">
 		<attachments chance="1.00">
-			<item name="MMG_Med_Pouch_black" 		chance="0.20" />
+			<item name="MMG_Med_Pouch_black" 	chance="0.20" />
 			<item name="MMG_tactical_pouch_black" 	chance="0.20" />
-			<item name="MMG_Holster_black" 			chance="0.20" />
+			<item name="MMG_Holster_black" 		chance="0.20" />
 			<item name="MMG_tactical_pouch_black" 	chance="0.20" />
-			<item name="MMG_carbine_red" 			chance="0.05" />
-			<item name="MMG_carbine_blue" 			chance="0.05" />
-			<item name="MMG_carbine_green" 			chance="0.05" />
-			<item name="MMG_carbine_black" 			chance="0.05" />
-			<item name="MMG_carbine_grey" 			chance="0.05" />
-		    <item name="MMG_carbine_orange" 		chance="0.05" />
-			<item name="MMG_Epinephrine" 			chance="0.10" />
-			<item name="MMG_Morphine" 				chance="0.10" />
-			<item name="MMG_sheath_black" 			chance="0.20" />
-			<item name="MMG_nbc_pouch" 				chance="0.05" />	
+			<item name="MMG_carbine_red" 		chance="0.05" />
+			<item name="MMG_carbine_blue" 		chance="0.05" />
+			<item name="MMG_carbine_green" 		chance="0.05" />
+			<item name="MMG_carbine_black" 		chance="0.05" />
+			<item name="MMG_carbine_grey" 		chance="0.05" />
+		    	<item name="MMG_carbine_orange" 	chance="0.05" />
+			<item name="MMG_Epinephrine" 		chance="0.10" />
+			<item name="MMG_Morphine" 		chance="0.10" />
+			<item name="MMG_sheath_black" 		chance="0.20" />
+			<item name="MMG_nbc_pouch" 		chance="0.05" />	
 		</attachments>
 	</type>
 	<type name="MMG_falcon_b1_belt_olive">
 		<attachments chance="1.00">
-			<item name="MMG_Med_Pouch_olive" 		chance="0.20" />
+			<item name="MMG_Med_Pouch_olive" 	chance="0.20" />
 			<item name="MMG_tactical_pouch_green" 	chance="0.20" />
-			<item name="MMG_Holster_green" 			chance="0.20" />
-			<item name="MMG_carbine_red" 			chance="0.05" />
-			<item name="MMG_carbine_blue" 			chance="0.05" />
-			<item name="MMG_carbine_green" 			chance="0.05" />
-			<item name="MMG_carbine_black" 			chance="0.05" />
-			<item name="MMG_carbine_grey" 			chance="0.05" />
-		    <item name="MMG_carbine_orange" 		chance="0.05" />
-			<item name="MMG_Epinephrine" 			chance="0.10" />
-			<item name="MMG_Morphine" 				chance="0.10" />
-			<item name="MMG_sheath_olive" 			chance="0.20" />
-			<item name="MMG_nbc_pouch" 				chance="0.05" />	
+			<item name="MMG_Holster_green" 		chance="0.20" />
+			<item name="MMG_carbine_red" 		chance="0.05" />
+			<item name="MMG_carbine_blue" 		chance="0.05" />
+			<item name="MMG_carbine_green" 		chance="0.05" />
+			<item name="MMG_carbine_black" 		chance="0.05" />
+			<item name="MMG_carbine_grey" 		chance="0.05" />
+		   	<item name="MMG_carbine_orange" 	chance="0.05" />
+			<item name="MMG_Epinephrine" 		chance="0.10" />
+			<item name="MMG_Morphine" 		chance="0.10" />
+			<item name="MMG_sheath_olive" 		chance="0.20" />
+			<item name="MMG_nbc_pouch" 		chance="0.05" />	
 		</attachments>
 	</type>
 	<type name="MMG_falcon_b1_belt_tan">
 		<attachments chance="1.00">
-			<item name="MMG_Med_Pouch_tan" 			chance="0.20" />
+			<item name="MMG_Med_Pouch_tan" 		chance="0.20" />
 			<item name="MMG_tactical_pouch_tan" 	chance="0.20" />
-			<item name="MMG_Holster_tan" 			chance="0.20" />
-			<item name="MMG_carbine_red" 			chance="0.05" />
-			<item name="MMG_carbine_blue" 			chance="0.05" />
-			<item name="MMG_carbine_green" 			chance="0.05" />
-			<item name="MMG_carbine_black" 			chance="0.50" />
-			<item name="MMG_carbine_grey" 			chance="0.50" />
-		    <item name="MMG_carbine_orange" 		chance="0.50" />
-			<item name="MMG_Epinephrine" 			chance="0.10" />
-			<item name="MMG_Morphine" 				chance="0.10" />
-			<item name="MMG_sheath_tan" 			chance="0.20" />
-			<item name="MMG_nbc_pouch" 				chance="0.05" />	
+			<item name="MMG_Holster_tan" 		chance="0.20" />
+			<item name="MMG_carbine_red" 		chance="0.05" />
+			<item name="MMG_carbine_blue" 		chance="0.05" />
+			<item name="MMG_carbine_green" 		chance="0.05" />
+			<item name="MMG_carbine_black" 		chance="0.50" />
+			<item name="MMG_carbine_grey" 		chance="0.50" />
+		    	<item name="MMG_carbine_orange" 	chance="0.50" />
+			<item name="MMG_Epinephrine" 		chance="0.10" />
+			<item name="MMG_Morphine" 		chance="0.10" />
+			<item name="MMG_sheath_tan" 		chance="0.20" />
+			<item name="MMG_nbc_pouch" 		chance="0.05" />	
 		</attachments>
 	</type>
 	<type name="MMG_falcon_b1_belt_multicam">
 		<attachments chance="1.00">
 			<item name="MMG_Med_Pouch_multicam" 		chance="0.20" />
 			<item name="MMG_tactical_pouch_multicam" 	chance="0.20" />
-			<item name="MMG_Holster_multicam" 			chance="0.20" />
-			<item name="MMG_carbine_red" 				chance="0.05" />
-			<item name="MMG_carbine_blue" 				chance="0.05" />
-			<item name="MMG_carbine_green" 				chance="0.05" />
-			<item name="MMG_carbine_black" 				chance="0.05" />
-			<item name="MMG_carbine_grey" 				chance="0.05" />
-		    <item name="MMG_carbine_orange" 			chance="0.05" />
-			<item name="MMG_Epinephrine" 				chance="0.10" />
-			<item name="MMG_Morphine" 					chance="0.10" />
-			<item name="MMG_sheath_multicam" 			chance="0.20" />
-			<item name="MMG_nbc_pouch" 					chance="0.05" />	
+			<item name="MMG_Holster_multicam" 		chance="0.20" />
+			<item name="MMG_carbine_red" 			chance="0.05" />
+			<item name="MMG_carbine_blue" 			chance="0.05" />
+			<item name="MMG_carbine_green" 			chance="0.05" />
+			<item name="MMG_carbine_black" 			chance="0.05" />
+			<item name="MMG_carbine_grey" 			chance="0.05" />
+		 	<item name="MMG_carbine_orange" 		chance="0.05" />
+			<item name="MMG_Epinephrine" 			chance="0.10" />
+			<item name="MMG_Morphine" 			chance="0.10" />
+			<item name="MMG_sheath_multicam" 		chance="0.20" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />	
 		</attachments>
 	</type>
 	<type name="MMG_falcon_b1_belt_multicamblack">
 		<attachments chance="1.00">
-			<item name="MMG_Med_Pouch_multicamblack" 		chance="0.20" />
+			<item name="MMG_Med_Pouch_multicamblack" 	chance="0.20" />
 			<item name="MMG_tactical_pouch_multicamblack" 	chance="0.20" />
-			<item name="MMG_Holster_multicamblack" 			chance="0.20" />
-			<item name="MMG_carbine_red" 					chance="0.05" />
-			<item name="MMG_carbine_blue" 					chance="0.05" />
-			<item name="MMG_carbine_green" 					chance="0.05" />
-			<item name="MMG_carbine_black" 					chance="0.05" />
-			<item name="MMG_carbine_grey" 					chance="0.05" />
-		    <item name="MMG_carbine_orange" 				chance="0.05" />
-			<item name="MMG_Epinephrine" 					chance="0.10" />
-			<item name="MMG_Morphine" 						chance="0.10" />
-			<item name="MMG_sheath_multicamblack" 			chance="0.20" />
-			<item name="MMG_nbc_pouch" 						chance="0.05" />	
+			<item name="MMG_Holster_multicamblack" 		chance="0.20" />
+			<item name="MMG_carbine_red" 			chance="0.05" />
+			<item name="MMG_carbine_blue" 			chance="0.05" />
+			<item name="MMG_carbine_green" 			chance="0.05" />
+			<item name="MMG_carbine_black" 			chance="0.05" />
+			<item name="MMG_carbine_grey" 			chance="0.05" />
+			<item name="MMG_carbine_orange" 		chance="0.05" />
+			<item name="MMG_Epinephrine" 			chance="0.10" />
+			<item name="MMG_Morphine" 			chance="0.10" />
+			<item name="MMG_sheath_multicamblack" 		chance="0.20" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />	
 		</attachments>
 	</type>
 	<type name="MMG_falcon_b1_belt_dark_woodland">
 		<attachments chance="1.00">
-			<item name="MMG_Med_Pouch_dark_woodland" 			chance="0.20" />
-			<item name="MMG_tactical_pouch_dark_woodland" 		chance="0.20" />
-			<item name="MMG_Holster_dark_woodland" 				chance="0.20" />
-			<item name="MMG_carbine_red" 						chance="0.05" />
-			<item name="MMG_carbine_blue" 						chance="0.05" />
-			<item name="MMG_carbine_green" 						chance="0.05" />
-			<item name="MMG_carbine_black" 						chance="0.05" />
-			<item name="MMG_carbine_grey" 						chance="0.05" />
-		    <item name="MMG_carbine_orange" 					chance="0.05" />
-			<item name="MMG_Epinephrine" 						chance="0.10" />
-			<item name="MMG_Morphine" 							chance="0.10" />
-			<item name="MMG_sheath_dark_woodland" 				chance="0.20" />
-			<item name="MMG_nbc_pouch" 							chance="0.05" />	
+			<item name="MMG_Med_Pouch_dark_woodland" 	chance="0.20" />
+			<item name="MMG_tactical_pouch_dark_woodland" 	chance="0.20" />
+			<item name="MMG_Holster_dark_woodland" 		chance="0.20" />
+			<item name="MMG_carbine_red" 			chance="0.05" />
+			<item name="MMG_carbine_blue" 			chance="0.05" />
+			<item name="MMG_carbine_green" 			chance="0.05" />
+			<item name="MMG_carbine_black" 			chance="0.05" />
+			<item name="MMG_carbine_grey" 			chance="0.05" />
+			<item name="MMG_carbine_orange" 		chance="0.05" />
+			<item name="MMG_Epinephrine" 			chance="0.10" />
+			<item name="MMG_Morphine" 			chance="0.10" />
+			<item name="MMG_sheath_dark_woodland" 		chance="0.20" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />	
 		</attachments>
 	</type>
 	<type name="MMG_falcon_b1_belt_erdl">
 		<attachments chance="1.00">
-			<item name="MMG_Med_Pouch_erdl" 					chance="0.20" />
-			<item name="MMG_tactical_pouch_erdl" 				chance="0.20" />
-			<item name="MMG_Holster_erdl" 						chance="0.20" />
-			<item name="MMG_carbine_red" 						chance="0.05" />
-			<item name="MMG_carbine_blue" 						chance="0.05" />
-			<item name="MMG_carbine_green" 						chance="0.05" />
-			<item name="MMG_carbine_black" 						chance="0.05" />
-			<item name="MMG_carbine_grey" 						chance="0.05" />
-		    <item name="MMG_carbine_orange" 					chance="0.05" />
-			<item name="MMG_Epinephrine" 						chance="0.10" />
-			<item name="MMG_Morphine" 							chance="0.10" />
-			<item name="MMG_sheath_erdl" 						chance="0.20" />
-			<item name="MMG_nbc_pouch" 							chance="0.05" />	
+			<item name="MMG_Med_Pouch_erdl" 		chance="0.20" />
+			<item name="MMG_tactical_pouch_erdl" 		chance="0.20" />
+			<item name="MMG_Holster_erdl" 			chance="0.20" />
+			<item name="MMG_carbine_red" 			chance="0.05" />
+			<item name="MMG_carbine_blue" 			chance="0.05" />
+			<item name="MMG_carbine_green" 			chance="0.05" />
+			<item name="MMG_carbine_black" 			chance="0.05" />
+			<item name="MMG_carbine_grey" 			chance="0.05" />
+			<item name="MMG_carbine_orange" 		chance="0.05" />
+			<item name="MMG_Epinephrine" 			chance="0.10" />
+			<item name="MMG_Morphine" 			chance="0.10" />
+			<item name="MMG_sheath_erdl" 			chance="0.20" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />	
 		</attachments>
 	</type>
 	<type name="MMG_falcon_b1_belt_alpine">
 		<attachments chance="1.00">
-			<item name="MMG_Med_Pouch_alpine" 			chance="0.20" />
+			<item name="MMG_Med_Pouch_alpine" 		chance="0.20" />
 			<item name="MMG_tactical_pouch_alpine" 		chance="0.20" />
-			<item name="MMG_Holster_alpine" 			chance="0.20" />
-			<item name="MMG_carbine_red" 				chance="0.05" />
-			<item name="MMG_carbine_blue" 				chance="0.05" />
-			<item name="MMG_carbine_green" 				chance="0.05" />
-			<item name="MMG_carbine_black" 				chance="0.05" />
-			<item name="MMG_carbine_grey" 				chance="0.05" />
-		    <item name="MMG_carbine_orange" 			chance="0.05" />
-			<item name="MMG_Epinephrine" 				chance="0.10" />
-			<item name="MMG_Morphine" 					chance="0.10" />
-			<item name="MMG_sheath_alpine" 				chance="0.20" />
-			<item name="MMG_nbc_pouch" 					chance="0.05" />	
+			<item name="MMG_Holster_alpine" 		chance="0.20" />
+			<item name="MMG_carbine_red" 			chance="0.05" />
+			<item name="MMG_carbine_blue" 			chance="0.05" />
+			<item name="MMG_carbine_green" 			chance="0.05" />
+			<item name="MMG_carbine_black" 			chance="0.05" />
+			<item name="MMG_carbine_grey" 			chance="0.05" />
+			<item name="MMG_carbine_orange" 		chance="0.05" />
+			<item name="MMG_Epinephrine" 			chance="0.10" />
+			<item name="MMG_Morphine" 			chance="0.10" />
+			<item name="MMG_sheath_alpine" 			chance="0.20" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />	
 		</attachments>
 	</type>
 	<type name="MMG_falcon_b1_belt_ucp">
 		<attachments chance="1.00">
-			<item name="MMG_Med_Pouch_ucp" 				chance="0.20" />
+			<item name="MMG_Med_Pouch_ucp" 			chance="0.20" />
 			<item name="MMG_tactical_pouch_ucp" 		chance="0.20" />
-			<item name="MMG_Holster_ucp" 				chance="0.20" />
-			<item name="MMG_carbine_red" 				chance="0.05" />
-			<item name="MMG_carbine_blue" 				chance="0.05" />
-			<item name="MMG_carbine_green" 				chance="0.05" />
-			<item name="MMG_carbine_black" 				chance="0.05" />
-			<item name="MMG_carbine_grey" 				chance="0.05" />
-		    <item name="MMG_carbine_orange" 			chance="0.05" />
-			<item name="MMG_Epinephrine" 				chance="0.10" />
-			<item name="MMG_Morphine" 					chance="0.10" />
-			<item name="MMG_sheath_ucp" 				chance="0.20" />
-			<item name="MMG_nbc_pouch" 					chance="0.05" />	
+			<item name="MMG_Holster_ucp" 			chance="0.20" />
+			<item name="MMG_carbine_red" 			chance="0.05" />
+			<item name="MMG_carbine_blue" 			chance="0.05" />
+			<item name="MMG_carbine_green" 			chance="0.05" />
+			<item name="MMG_carbine_black" 			chance="0.05" />
+			<item name="MMG_carbine_grey" 			chance="0.05" />
+			<item name="MMG_carbine_orange" 		chance="0.05" />
+			<item name="MMG_Epinephrine" 			chance="0.10" />
+			<item name="MMG_Morphine" 			chance="0.10" />
+			<item name="MMG_sheath_ucp" 			chance="0.20" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />	
 		</attachments>
 	</type>
 	<type name="MMG_falcon_b1_belt_multicam_tropic">
 		<attachments chance="1.00">
-			<item name="MMG_Med_Pouch_multicam_tropic" 		chance="0.20" />
+			<item name="MMG_Med_Pouch_multicam_tropic" 	chance="0.20" />
 			<item name="MMG_tactical_pouch_multicam_tropic" chance="0.20" />
-			<item name="MMG_Holster_multicam_tropic" 		chance="0.20" />
-			<item name="MMG_carbine_red" 					chance="0.05" />
-			<item name="MMG_carbine_blue" 					chance="0.05" />
-			<item name="MMG_carbine_green" 					chance="0.05" />
-			<item name="MMG_carbine_black" 					chance="0.05" />
-			<item name="MMG_carbine_grey" 					chance="0.05" />
-		    <item name="MMG_carbine_orange" 				chance="0.05" />
-			<item name="MMG_Epinephrine" 					chance="0.10" />
-			<item name="MMG_Morphine" 						chance="0.10" />
-			<item name="MMG_sheath_multicam_tropic" 		chance="0.20" />
-			<item name="MMG_nbc_pouch" 						chance="0.05" />	
+			<item name="MMG_Holster_multicam_tropic" 	chance="0.20" />
+			<item name="MMG_carbine_red" 			chance="0.05" />
+			<item name="MMG_carbine_blue" 			chance="0.05" />
+			<item name="MMG_carbine_green" 			chance="0.05" />
+			<item name="MMG_carbine_black" 			chance="0.05" />
+			<item name="MMG_carbine_grey" 			chance="0.05" />
+			<item name="MMG_carbine_orange" 		chance="0.05" />
+			<item name="MMG_Epinephrine" 			chance="0.10" />
+			<item name="MMG_Morphine" 			chance="0.10" />
+			<item name="MMG_sheath_multicam_tropic" 	chance="0.20" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />	
 		</attachments>
 	</type>
 	<type name="MMG_falcon_b1_belt_atacs">
 		<attachments chance="1.00">
-			<item name="MMG_Med_Pouch_atacs" 			chance="0.20" />
-			<item name="MMG_tactical_pouch_atacs" 		chance="0.20" />
-			<item name="MMG_Holster_atacs" 				chance="0.20" />
-			<item name="MMG_carbine_red" 				chance="0.05" />
-			<item name="MMG_carbine_blue" 				chance="0.05" />
-			<item name="MMG_carbine_green" 				chance="0.05" />
-			<item name="MMG_carbine_black" 				chance="0.05" />
-			<item name="MMG_carbine_grey" 				chance="0.05" />
-		    <item name="MMG_carbine_orange" 			chance="0.05" />
-			<item name="MMG_Epinephrine" 				chance="0.10" />
-			<item name="MMG_Morphine" 					chance="0.10" />
-			<item name="MMG_sheath_atacs" 				chance="0.20" />
-			<item name="MMG_nbc_pouch" 					chance="0.05" />	
+			<item name="MMG_Med_Pouch_atacs" 	chance="0.20" />
+			<item name="MMG_tactical_pouch_atacs" 	chance="0.20" />
+			<item name="MMG_Holster_atacs" 		chance="0.20" />
+			<item name="MMG_carbine_red" 		chance="0.05" />
+			<item name="MMG_carbine_blue" 		chance="0.05" />
+			<item name="MMG_carbine_green" 		chance="0.05" />
+			<item name="MMG_carbine_black" 		chance="0.05" />
+			<item name="MMG_carbine_grey" 		chance="0.05" />
+			<item name="MMG_carbine_orange" 	chance="0.05" />
+			<item name="MMG_Epinephrine" 		chance="0.10" />
+			<item name="MMG_Morphine" 		chance="0.10" />
+			<item name="MMG_sheath_atacs" 		chance="0.20" />
+			<item name="MMG_nbc_pouch" 		chance="0.05" />	
 		</attachments>
 	</type>
 <!-- MMG CARRIER PACK -->
 	<type name="MMG_carrier_backpack_black">
 		<attachments chance="1.00">
 			<item name="PersonalRadio" 		chance="0.33" />
-			<item name="Chemlight_Blue" 	chance="0.05" />
-			<item name="Chemlight_Green" 	chance="0.05" />
+			<item name="Chemlight_Blue" 		chance="0.05" />
+			<item name="Chemlight_Green" 		chance="0.05" />
 			<item name="Chemlight_Red" 		chance="0.05" />
-			<item name="Chemlight_White" 	chance="0.05" />
-			<item name="Chemlight_yellow" 	chance="0.05" />
+			<item name="Chemlight_White" 		chance="0.05" />
+			<item name="Chemlight_yellow" 		chance="0.05" />
 		</attachments>
 		<cargo preset="mixArmy" />
 		<cargo preset="mixArmy" />
@@ -1793,10 +1793,10 @@ Some of them are controlled via the following json file. If you do not use :-) t
 <!-- MMG CAMELBACK -->
 	<type name="MMG_camelback_black">
 		<attachments chance="1.00">
-			<item name="PersonalRadio" 			chance="0.33" />
+			<item name="PersonalRadio" 		chance="0.33" />
 			<item name="MMG_Med_Pouch_black" 	chance="0.20" />
 			<item name="MMG_bottle_black" 		chance="0.20" />
-			<item name="MMG_nbc_pouch" 			chance="0.05" />
+			<item name="MMG_nbc_pouch" 		chance="0.05" />
 		</attachments>
 		<attachments preset="add_a_chemlight" />
 		<cargo preset="mixArmy" />
@@ -1805,10 +1805,10 @@ Some of them are controlled via the following json file. If you do not use :-) t
 	</type>
 	<type name="MMG_camelback_green">
 		<attachments chance="1.00">
-			<item name="PersonalRadio" 			chance="0.33" />
+			<item name="PersonalRadio" 		chance="0.33" />
 			<item name="MMG_Med_Pouch_olive" 	chance="0.20" />
 			<item name="MMG_bottle_olive" 		chance="0.20" />
-			<item name="MMG_nbc_pouch" 			chance="0.05" />
+			<item name="MMG_nbc_pouch" 		chance="0.05" />
 		</attachments>
 		<attachments preset="add_a_chemlight" />
 		<cargo preset="mixArmy" />
@@ -1817,10 +1817,10 @@ Some of them are controlled via the following json file. If you do not use :-) t
 	</type>
 	<type name="MMG_camelback_multicam">
 		<attachments chance="1.00">
-			<item name="PersonalRadio" 			chance="0.33" />
-			<item name="MMG_Med_Pouch_multicam" chance="0.20" />
+			<item name="PersonalRadio" 		chance="0.33" />
+			<item name="MMG_Med_Pouch_multicam" 	chance="0.20" />
 			<item name="MMG_bottle_multicam" 	chance="0.20" />
-			<item name="MMG_nbc_pouch" 			chance="0.05" />
+			<item name="MMG_nbc_pouch" 		chance="0.05" />
 		</attachments>
 		<attachments preset="add_a_chemlight" />
 		<cargo preset="mixArmy" />
@@ -1829,10 +1829,10 @@ Some of them are controlled via the following json file. If you do not use :-) t
 	</type>
 	<type name="MMG_camelback_multicamblack">
 		<attachments chance="1.00">
-			<item name="PersonalRadio" 							chance="0.33" />
-			<item name="MMG_Med_Pouch_multicamblack" 			chance="0.20" />
-			<item name="MMG_bottle_multicamblack"		 		chance="0.20" />
-			<item name="MMG_nbc_pouch" 							chance="0.05" />
+			<item name="PersonalRadio" 			chance="0.33" />
+			<item name="MMG_Med_Pouch_multicamblack" 	chance="0.20" />
+			<item name="MMG_bottle_multicamblack"		chance="0.20" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 		<attachments preset="add_a_chemlight" />
 		<cargo preset="mixArmy" />
@@ -1842,8 +1842,8 @@ Some of them are controlled via the following json file. If you do not use :-) t
 	<type name="MMG_camelback_tan">
 		<attachments chance="1.00">
 			<item name="PersonalRadio" 		chance="0.33" />
-			<item name="MMG_Med_Pouch_tan" 	chance="0.20" />
-			<item name="MMG_bottle_tan" 	chance="0.20" />
+			<item name="MMG_Med_Pouch_tan" 		chance="0.20" />
+			<item name="MMG_bottle_tan" 		chance="0.20" />
 			<item name="MMG_nbc_pouch" 		chance="0.05" />
 		</attachments>
 		<attachments preset="add_a_chemlight" />
@@ -1853,10 +1853,10 @@ Some of them are controlled via the following json file. If you do not use :-) t
 	</type>
 	<type name="MMG_camelback_dark_woodland">
 		<attachments chance="1.00">
-			<item name="PersonalRadio" 					chance="0.33" />
+			<item name="PersonalRadio" 			chance="0.33" />
 			<item name="MMG_Med_Pouch_dark_woodland" 	chance="0.20" />
 			<item name="MMG_bottle_dark_woodland" 		chance="0.20" />
-			<item name="MMG_nbc_pouch" 					chance="0.05" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 		<attachments preset="add_a_chemlight" />
 		<cargo preset="mixArmy" />
@@ -1865,10 +1865,10 @@ Some of them are controlled via the following json file. If you do not use :-) t
 	</type>
 	<type name="MMG_camelback_erdl">
 		<attachments chance="1.00">
-			<item name="PersonalRadio" 			chance="0.33" />
+			<item name="PersonalRadio" 		chance="0.33" />
 			<item name="MMG_Med_Pouch_erdl" 	chance="0.20" />
 			<item name="MMG_bottle_erdl" 		chance="0.20" />
-			<item name="MMG_nbc_pouch" 			chance="0.05" />
+			<item name="MMG_nbc_pouch" 		chance="0.05" />
 		</attachments>
 		<attachments preset="add_a_chemlight" />
 		<cargo preset="mixArmy" />
@@ -1877,10 +1877,10 @@ Some of them are controlled via the following json file. If you do not use :-) t
 	</type>
 	<type name="MMG_camelback_alpine">
 		<attachments chance="1.00">
-			<item name="PersonalRadio" 			chance="0.33" />
+			<item name="PersonalRadio" 		chance="0.33" />
 			<item name="MMG_Med_Pouch_alpine" 	chance="0.20" />
 			<item name="MMG_bottle_alpine" 		chance="0.20" />
-			<item name="MMG_nbc_pouch" 			chance="0.05" />
+			<item name="MMG_nbc_pouch" 		chance="0.05" />
 		</attachments>
 		<attachments preset="add_a_chemlight" />
 		<cargo preset="mixArmy" />
@@ -1890,8 +1890,8 @@ Some of them are controlled via the following json file. If you do not use :-) t
 	<type name="MMG_camelback_ucp">
 		<attachments chance="1.00">
 			<item name="PersonalRadio" 		chance="0.33" />
-			<item name="MMG_Med_Pouch_ucp" 	chance="0.20" />
-			<item name="MMG_bottle_ucp" 	chance="0.20" />
+			<item name="MMG_Med_Pouch_ucp" 		chance="0.20" />
+			<item name="MMG_bottle_ucp" 		chance="0.20" />
 			<item name="MMG_nbc_pouch" 		chance="0.05" />
 		</attachments>
 		<attachments preset="add_a_chemlight" />
@@ -1901,10 +1901,10 @@ Some of them are controlled via the following json file. If you do not use :-) t
 	</type>
 	<type name="MMG_camelback_multicam_tropic">
 		<attachments chance="1.00">
-			<item name="PersonalRadio" 		chance="0.33" />
+			<item name="PersonalRadio" 			chance="0.33" />
 			<item name="MMG_Med_Pouch_multicam_tropic" 	chance="0.20" />
 			<item name="MMG_bottle_multicam_tropic" 	chance="0.20" />
-			<item name="MMG_nbc_pouch" 		chance="0.05" />
+			<item name="MMG_nbc_pouch" 			chance="0.05" />
 		</attachments>
 		<attachments preset="add_a_chemlight" />
 		<cargo preset="mixArmy" />
@@ -1915,7 +1915,7 @@ Some of them are controlled via the following json file. If you do not use :-) t
 		<attachments chance="1.00">
 			<item name="PersonalRadio" 		chance="0.33" />
 			<item name="MMG_Med_Pouch_atacs" 	chance="0.20" />
-			<item name="MMG_bottle_atacs" 	chance="0.20" />
+			<item name="MMG_bottle_atacs" 		chance="0.20" />
 			<item name="MMG_nbc_pouch" 		chance="0.05" />
 		</attachments>
 		<attachments preset="add_a_chemlight" />
@@ -2403,169 +2403,169 @@ Some of them are controlled via the following json file. If you do not use :-) t
 <!-- MMG TACTICAL HELMET -->
 	<type name="MMG_tactical_helmet_black">
 		<attachments chance="1.00">
-			<item name="MMG_headphones_black" 			chance="0.20" />
-			<item name="mmg_gp_nvg_black" 				chance="0.05" />
-			<item name="NVGoggles" 						chance="0.05" />
-			<item name="UniversalLight" 				chance="0.15" />
+			<item name="MMG_headphones_black" 	chance="0.20" />
+			<item name="mmg_gp_nvg_black" 		chance="0.05" />
+			<item name="NVGoggles" 			chance="0.05" />
+			<item name="UniversalLight" 		chance="0.15" />
 		</attachments>
 	</type>
 	<type name="MMG_tactical_helmet_green">
 		<attachments chance="1.00">
-			<item name="MMG_headphones_green" 			chance="0.20" />
-			<item name="mmg_gp_nvg_green" 				chance="0.05" />
-			<item name="NVGoggles" 						chance="0.05" />
-			<item name="UniversalLight" 				chance="0.15" />
+			<item name="MMG_headphones_green" 	chance="0.20" />
+			<item name="mmg_gp_nvg_green" 		chance="0.05" />
+			<item name="NVGoggles" 			chance="0.05" />
+			<item name="UniversalLight" 		chance="0.15" />
 		</attachments>
 	</type>
 	<type name="MMG_tactical_helmet_tan">
 		<attachments chance="1.00">
-			<item name="MMG_headphones_tan" 			chance="0.20" />
-			<item name="mmg_gp_nvg_tan" 				chance="0.05" />
-			<item name="NVGoggles" 						chance="0.05" />
-			<item name="UniversalLight" 				chance="0.15" />
+			<item name="MMG_headphones_tan" 	chance="0.20" />
+			<item name="mmg_gp_nvg_tan" 		chance="0.05" />
+			<item name="NVGoggles" 			chance="0.05" />
+			<item name="UniversalLight" 		chance="0.15" />
 		</attachments>
 	</type>
 	<type name="MMG_tactical_helmet_multicam">
 		<attachments chance="1.00">
-			<item name="MMG_headphones_tan" 			chance="0.20" />
-			<item name="mmg_gp_nvg_tan" 				chance="0.05" />
-			<item name="NVGoggles" 						chance="0.05" />
-			<item name="UniversalLight" 				chance="0.15" />
+			<item name="MMG_headphones_tan" 	chance="0.20" />
+			<item name="mmg_gp_nvg_tan" 		chance="0.05" />
+			<item name="NVGoggles" 			chance="0.05" />
+			<item name="UniversalLight" 		chance="0.15" />
 		</attachments>
 	</type>
 	<type name="MMG_tactical_helmet_multicamblack">
 		<attachments chance="1.00">
-			<item name="MMG_headphones_green" 			chance="0.20" />
-			<item name="mmg_gp_nvg_green" 				chance="0.05" />
-			<item name="NVGoggles" 						chance="0.05" />
-			<item name="UniversalLight" 				chance="0.15" />
+			<item name="MMG_headphones_green" 	chance="0.20" />
+			<item name="mmg_gp_nvg_green" 		chance="0.05" />
+			<item name="NVGoggles" 			chance="0.05" />
+			<item name="UniversalLight" 		chance="0.15" />
 		</attachments>
 	</type>
 	<type name="MMG_tactical_helmet_erdl">
 		<attachments chance="1.00">
-			<item name="MMG_headphones_green" 			chance="0.20" />
-			<item name="mmg_gp_nvg_green" 				chance="0.05" />
-			<item name="NVGoggles" 						chance="0.05" />
-			<item name="UniversalLight" 				chance="0.15" />
+			<item name="MMG_headphones_green" 	chance="0.20" />
+			<item name="mmg_gp_nvg_green" 		chance="0.05" />
+			<item name="NVGoggles" 			chance="0.05" />
+			<item name="UniversalLight" 		chance="0.15" />
 		</attachments>
 	</type>
 	<type name="MMG_tactical_helmet_alpine">
 		<attachments chance="1.00">
-			<item name="MMG_headphones_gren" 			chance="0.20" />
-			<item name="mmg_gp_nvg_grey" 				chance="0.05" />
-			<item name="NVGoggles" 						chance="0.05" />
-			<item name="UniversalLight" 				chance="0.15" />
+			<item name="MMG_headphones_gren" 	chance="0.20" />
+			<item name="mmg_gp_nvg_grey" 		chance="0.05" />
+			<item name="NVGoggles" 			chance="0.05" />
+			<item name="UniversalLight" 		chance="0.15" />
 		</attachments>
 	</type>
 	<type name="MMG_tactical_helmet_dark_woodland">
 		<attachments chance="1.00">
-			<item name="MMG_headphones_black" 			chance="0.20" />
-			<item name="mmg_gp_nvg_black" 				chance="0.05" />
-			<item name="NVGoggles" 						chance="0.05" />
-			<item name="UniversalLight" 				chance="0.15" />
+			<item name="MMG_headphones_black" 	chance="0.20" />
+			<item name="mmg_gp_nvg_black" 		chance="0.05" />
+			<item name="NVGoggles" 			chance="0.05" />
+			<item name="UniversalLight" 		chance="0.15" />
 		</attachments>
 	</type>
 	<type name="MMG_tactical_helmet_ucp">
 		<attachments chance="1.00">
-			<item name="MMG_headphones_ucp" 			chance="0.20" />
-			<item name="mmg_gp_nvg_green" 				chance="0.05" />
-			<item name="NVGoggles" 						chance="0.05" />
-			<item name="UniversalLight" 				chance="0.15" />
+			<item name="MMG_headphones_ucp" 	chance="0.20" />
+			<item name="mmg_gp_nvg_green" 		chance="0.05" />
+			<item name="NVGoggles" 			chance="0.05" />
+			<item name="UniversalLight" 		chance="0.15" />
 		</attachments>
 	</type>
 	<type name="MMG_tactical_helmet_multicam_tropic">
 		<attachments chance="1.00">
-			<item name="MMG_headphones_green" 			chance="0.20" />
-			<item name="mmg_gp_nvg_green" 				chance="0.05" />
-			<item name="NVGoggles" 						chance="0.05" />
-			<item name="UniversalLight" 				chance="0.15" />
+			<item name="MMG_headphones_green" 	chance="0.20" />
+			<item name="mmg_gp_nvg_green" 		chance="0.05" />
+			<item name="NVGoggles" 			chance="0.05" />
+			<item name="UniversalLight" 		chance="0.15" />
 		</attachments>
 	</type>
 	<type name="MMG_tactical_helmet_atacs">
 		<attachments chance="1.00">
-			<item name="MMG_headphones_green" 			chance="0.20" />
-			<item name="mmg_gp_nvg_green" 				chance="0.05" />
-			<item name="NVGoggles" 						chance="0.05" />
-			<item name="UniversalLight" 				chance="0.15" />
+			<item name="MMG_headphones_green" 	chance="0.20" />
+			<item name="mmg_gp_nvg_green" 		chance="0.05" />
+			<item name="NVGoggles" 			chance="0.05" />
+			<item name="UniversalLight" 		chance="0.15" />
 		</attachments>
 	</type>
 	
 <!-- MMG STRIKER HELMET -->
 	<type name="MMG_striker_helmet_black">
 		<attachments chance="1.00">
-			<item name="mmg_gp_nvg_black" 				chance="0.05" />
-			<item name="NVGoggles" 						chance="0.05" />
-			<item name="UniversalLight" 				chance="0.15" />
+			<item name="mmg_gp_nvg_black" 		chance="0.05" />
+			<item name="NVGoggles" 			chance="0.05" />
+			<item name="UniversalLight" 		chance="0.15" />
 		</attachments>
 	</type>
 	<type name="MMG_striker_helmet_green">
 		<attachments chance="1.00">
-			<item name="mmg_gp_nvg_green" 				chance="0.05" />
-			<item name="NVGoggles" 						chance="0.05" />
-			<item name="UniversalLight" 				chance="0.15" />
+			<item name="mmg_gp_nvg_green" 		chance="0.05" />
+			<item name="NVGoggles" 			chance="0.05" />
+			<item name="UniversalLight" 		chance="0.15" />
 		</attachments>
 	</type>
 	<type name="MMG_striker_helmet_tan">
 		<attachments chance="1.00">
-			<item name="mmg_gp_nvg_tan" 				chance="0.05" />
-			<item name="NVGoggles" 						chance="0.05" />
-			<item name="UniversalLight" 				chance="0.15" />
+			<item name="mmg_gp_nvg_tan" 		chance="0.05" />
+			<item name="NVGoggles" 			chance="0.05" />
+			<item name="UniversalLight" 		chance="0.15" />
 		</attachments>
 	</type>
 	<type name="MMG_striker_helmet_multicam">
 		<attachments chance="1.00">
-			<item name="mmg_gp_nvg_green" 				chance="0.05" />
-			<item name="NVGoggles" 						chance="0.05" />
-			<item name="UniversalLight" 				chance="0.15" />
+			<item name="mmg_gp_nvg_green" 		chance="0.05" />
+			<item name="NVGoggles" 			chance="0.05" />
+			<item name="UniversalLight" 		chance="0.15" />
 		</attachments>
 	</type>
 	<type name="MMG_striker_helmet_ucp">
 		<attachments chance="1.00">
-			<item name="mmg_gp_nvg_grey" 				chance="0.05" />
-			<item name="NVGoggles" 						chance="0.05" />
-			<item name="UniversalLight" 				chance="0.15" />
+			<item name="mmg_gp_nvg_grey" 		chance="0.05" />
+			<item name="NVGoggles" 			chance="0.05" />
+			<item name="UniversalLight" 		chance="0.15" />
 		</attachments>
 	</type>
 	<type name="MMG_striker_helmet_multicamblack">
 		<attachments chance="1.00">
-			<item name="mmg_gp_nvg_green" 				chance="0.05" />
-			<item name="NVGoggles" 						chance="0.05" />
-			<item name="UniversalLight" 				chance="0.15" />
+			<item name="mmg_gp_nvg_green" 		chance="0.05" />
+			<item name="NVGoggles" 			chance="0.05" />
+			<item name="UniversalLight" 		chance="0.15" />
 		</attachments>
 	</type>
 	<type name="MMG_striker_helmet_erdl">
 		<attachments chance="1.00">
-			<item name="mmg_gp_nvg_green" 				chance="0.05" />
-			<item name="NVGoggles" 						chance="0.05" />
-			<item name="UniversalLight" 				chance="0.15" />
+			<item name="mmg_gp_nvg_green" 		chance="0.05" />
+			<item name="NVGoggles" 			chance="0.05" />
+			<item name="UniversalLight" 		chance="0.15" />
 		</attachments>
 	</type>
 	<type name="MMG_striker_helmet_alpine">
 		<attachments chance="1.00">
-			<item name="mmg_gp_nvg_grey" 				chance="0.05" />
-			<item name="NVGoggles" 						chance="0.05" />
-			<item name="UniversalLight" 				chance="0.15" />
+			<item name="mmg_gp_nvg_grey" 		chance="0.05" />
+			<item name="NVGoggles" 			chance="0.05" />
+			<item name="UniversalLight" 		chance="0.15" />
 		</attachments>
 	</type>
 	<type name="MMG_striker_helmet_dark_woodland">
 		<attachments chance="1.00">
-			<item name="mmg_gp_nvg_black" 				chance="0.05" />
-			<item name="NVGoggles" 						chance="0.05" />
-			<item name="UniversalLight" 				chance="0.15" />
+			<item name="mmg_gp_nvg_black" 		chance="0.05" />
+			<item name="NVGoggles" 			chance="0.05" />
+			<item name="UniversalLight" 		chance="0.15" />
 		</attachments>
 	</type>
 	<type name="MMG_striker_helmet_multicam_tropic">
 		<attachments chance="1.00">
-			<item name="mmg_gp_nvg_black" 				chance="0.05" />
-			<item name="NVGoggles" 						chance="0.05" />
-			<item name="UniversalLight" 				chance="0.15" />
+			<item name="mmg_gp_nvg_black" 		chance="0.05" />
+			<item name="NVGoggles" 			chance="0.05" />
+			<item name="UniversalLight" 		chance="0.15" />
 		</attachments>
 	</type>
 	<type name="MMG_striker_helmet_atacs">
 		<attachments chance="1.00">
-			<item name="mmg_gp_nvg_black" 				chance="0.05" />
-			<item name="NVGoggles" 						chance="0.05" />
-			<item name="UniversalLight" 				chance="0.15" />
+			<item name="mmg_gp_nvg_black" 		chance="0.05" />
+			<item name="NVGoggles" 			chance="0.05" />
+			<item name="UniversalLight" 		chance="0.15" />
 		</attachments>
 	</type>
 </spawnabletypes>
@@ -2609,13 +2609,7 @@ Some of them are controlled via the following json file. If you do not use :-) t
 		<attachments chance="0.50">
 			<item name="Flashlight" chance="0.50" />
 		</attachments>
-		<attachments chance="0.50">
-			<item name="Chemlight_Blue" chance="0.50" />
-			<item name="Chemlight_Green" chance="0.50" />
-			<item name="Chemlight_Red" chance="0.50" />
-			<item name="Chemlight_White" chance="0.50" />
-			<item name="Chemlight_Yellow" chance="0.50" />
-		</attachments>
+		<attachments preset="add_a_chemlight" />
 		<attachments chance="0.50">
 			<item name="Pot" chance="0.50" />
 		</attachments>
@@ -2630,13 +2624,7 @@ Some of them are controlled via the following json file. If you do not use :-) t
 		<attachments chance="0.50">
 			<item name="Flashlight" chance="0.50" />
 		</attachments>
-		<attachments chance="0.50">
-			<item name="Chemlight_Blue" chance="0.50" />
-			<item name="Chemlight_Green" chance="0.50" />
-			<item name="Chemlight_Red" chance="0.50" />
-			<item name="Chemlight_White" chance="0.50" />
-			<item name="Chemlight_Yellow" chance="0.50" />
-		</attachments>
+		<attachments preset="add_a_chemlight" />
 		<attachments chance="0.50">
 			<item name="Pot" chance="0.50" />
 		</attachments>
@@ -2651,13 +2639,7 @@ Some of them are controlled via the following json file. If you do not use :-) t
 		<attachments chance="0.50">
 			<item name="Flashlight" chance="0.50" />
 		</attachments>
-		<attachments chance="0.50">
-			<item name="Chemlight_Blue" chance="0.50" />
-			<item name="Chemlight_Green" chance="0.50" />
-			<item name="Chemlight_Red" chance="0.50" />
-			<item name="Chemlight_White" chance="0.50" />
-			<item name="Chemlight_Yellow" chance="0.50" />
-		</attachments>
+		<attachments preset="add_a_chemlight" />
 		<attachments chance="0.50">
 			<item name="Pot" chance="0.50" />
 		</attachments>
@@ -2672,13 +2654,7 @@ Some of them are controlled via the following json file. If you do not use :-) t
 		<attachments chance="0.50">
 			<item name="Flashlight" chance="0.50" />
 		</attachments>
-		<attachments chance="0.50">
-			<item name="Chemlight_Blue" chance="0.50" />
-			<item name="Chemlight_Green" chance="0.50" />
-			<item name="Chemlight_Red" chance="0.50" />
-			<item name="Chemlight_White" chance="0.50" />
-			<item name="Chemlight_Yellow" chance="0.50" />
-		</attachments>
+		<attachments preset="add_a_chemlight" />
 		<attachments chance="0.50">
 			<item name="Pot" chance="0.50" />
 		</attachments>
@@ -2693,13 +2669,7 @@ Some of them are controlled via the following json file. If you do not use :-) t
 		<attachments chance="0.50">
 			<item name="Flashlight" chance="0.50" />
 		</attachments>
-		<attachments chance="0.50">
-			<item name="Chemlight_Blue" chance="0.50" />
-			<item name="Chemlight_Green" chance="0.50" />
-			<item name="Chemlight_Red" chance="0.50" />
-			<item name="Chemlight_White" chance="0.50" />
-			<item name="Chemlight_Yellow" chance="0.50" />
-		</attachments>
+		<attachments preset="add_a_chemlight" />
 		<attachments chance="0.50">
 			<item name="Pot" chance="0.50" />
 		</attachments>
@@ -2714,13 +2684,7 @@ Some of them are controlled via the following json file. If you do not use :-) t
 		<attachments chance="0.50">
 			<item name="Flashlight" chance="0.50" />
 		</attachments>
-		<attachments chance="0.50">
-			<item name="Chemlight_Blue" chance="0.50" />
-			<item name="Chemlight_Green" chance="0.50" />
-			<item name="Chemlight_Red" chance="0.50" />
-			<item name="Chemlight_White" chance="0.50" />
-			<item name="Chemlight_Yellow" chance="0.50" />
-		</attachments>
+		<attachments preset="add_a_chemlight" />
 		<attachments chance="0.50">
 			<item name="Pot" chance="0.50" />
 		</attachments>
@@ -2735,13 +2699,7 @@ Some of them are controlled via the following json file. If you do not use :-) t
 		<attachments chance="0.50">
 			<item name="Flashlight" chance="0.50" />
 		</attachments>
-		<attachments chance="0.50">
-			<item name="Chemlight_Blue" chance="0.50" />
-			<item name="Chemlight_Green" chance="0.50" />
-			<item name="Chemlight_Red" chance="0.50" />
-			<item name="Chemlight_White" chance="0.50" />
-			<item name="Chemlight_Yellow" chance="0.50" />
-		</attachments>
+		<attachments preset="add_a_chemlight" />
 		<attachments chance="0.50">
 			<item name="Pot" chance="0.50" />
 		</attachments>
@@ -2756,13 +2714,7 @@ Some of them are controlled via the following json file. If you do not use :-) t
 		<attachments chance="0.50">
 			<item name="Flashlight" chance="0.50" />
 		</attachments>
-		<attachments chance="0.50">
-			<item name="Chemlight_Blue" chance="0.50" />
-			<item name="Chemlight_Green" chance="0.50" />
-			<item name="Chemlight_Red" chance="0.50" />
-			<item name="Chemlight_White" chance="0.50" />
-			<item name="Chemlight_Yellow" chance="0.50" />
-		</attachments>
+		<attachments preset="add_a_chemlight" />
 		<attachments chance="0.50">
 			<item name="Pot" chance="0.50" />
 		</attachments>
@@ -2777,13 +2729,7 @@ Some of them are controlled via the following json file. If you do not use :-) t
 		<attachments chance="0.50">
 			<item name="Flashlight" chance="0.50" />
 		</attachments>
-		<attachments chance="0.50">
-			<item name="Chemlight_Blue" chance="0.50" />
-			<item name="Chemlight_Green" chance="0.50" />
-			<item name="Chemlight_Red" chance="0.50" />
-			<item name="Chemlight_White" chance="0.50" />
-			<item name="Chemlight_Yellow" chance="0.50" />
-		</attachments>
+		<attachments preset="add_a_chemlight" />
 		<attachments chance="0.50">
 			<item name="AmmoBox" chance="0.50" />
 		</attachments>
@@ -2801,13 +2747,7 @@ Some of them are controlled via the following json file. If you do not use :-) t
 		<attachments chance="0.50">
 			<item name="Flashlight" chance="0.50" />
 		</attachments>
-		<attachments chance="0.50">
-			<item name="Chemlight_Blue" chance="0.50" />
-			<item name="Chemlight_Green" chance="0.50" />
-			<item name="Chemlight_Red" chance="0.50" />
-			<item name="Chemlight_White" chance="0.50" />
-			<item name="Chemlight_Yellow" chance="0.50" />
-		</attachments>
+		<attachments preset="add_a_chemlight" />
 		<attachments chance="0.50">
 			<item name="AmmoBox" chance="0.50" />
 		</attachments>
@@ -2825,13 +2765,7 @@ Some of them are controlled via the following json file. If you do not use :-) t
 		<attachments chance="0.50">
 			<item name="Flashlight" chance="0.50" />
 		</attachments>
-		<attachments chance="0.50">
-			<item name="Chemlight_Blue" chance="0.50" />
-			<item name="Chemlight_Green" chance="0.50" />
-			<item name="Chemlight_Red" chance="0.50" />
-			<item name="Chemlight_White" chance="0.50" />
-			<item name="Chemlight_Yellow" chance="0.50" />
-		</attachments>
+		<attachments preset="add_a_chemlight" />
 		<attachments chance="0.50">
 			<item name="AmmoBox" chance="0.50" />
 		</attachments>
@@ -2849,13 +2783,7 @@ Some of them are controlled via the following json file. If you do not use :-) t
 		<attachments chance="0.50">
 			<item name="Flashlight" chance="0.50" />
 		</attachments>
-		<attachments chance="0.50">
-			<item name="Chemlight_Blue" chance="0.50" />
-			<item name="Chemlight_Green" chance="0.50" />
-			<item name="Chemlight_Red" chance="0.50" />
-			<item name="Chemlight_White" chance="0.50" />
-			<item name="Chemlight_Yellow" chance="0.50" />
-		</attachments>
+		<attachments preset="add_a_chemlight" />
 		<attachments chance="0.50">
 			<item name="AmmoBox" chance="0.50" />
 		</attachments>
@@ -2873,13 +2801,7 @@ Some of them are controlled via the following json file. If you do not use :-) t
 		<attachments chance="0.50">
 			<item name="Flashlight" chance="0.50" />
 		</attachments>
-		<attachments chance="0.50">
-			<item name="Chemlight_Blue" chance="0.50" />
-			<item name="Chemlight_Green" chance="0.50" />
-			<item name="Chemlight_Red" chance="0.50" />
-			<item name="Chemlight_White" chance="0.50" />
-			<item name="Chemlight_Yellow" chance="0.50" />
-		</attachments>
+		<attachments preset="add_a_chemlight" />
 		<attachments chance="0.50">
 			<item name="MediumTent" chance="0.50" />
 			<item name="MediumTent_Green" chance="0.50" />
@@ -2929,13 +2851,7 @@ Some of them are controlled via the following json file. If you do not use :-) t
 		<attachments chance="0.50">
 			<item name="Flashlight" chance="0.50" />
 		</attachments>
-		<attachments chance="0.50">
-			<item name="Chemlight_Blue" chance="0.50" />
-			<item name="Chemlight_Green" chance="0.50" />
-			<item name="Chemlight_Red" chance="0.50" />
-			<item name="Chemlight_White" chance="0.50" />
-			<item name="Chemlight_Yellow" chance="0.50" />
-		</attachments>
+		<attachments preset="add_a_chemlight" />
 		<attachments chance="0.50">
 			<item name="MediumTent" chance="0.50" />
 			<item name="MediumTent_Green" chance="0.50" />
@@ -2985,12 +2901,7 @@ Some of them are controlled via the following json file. If you do not use :-) t
 		<attachments chance="0.50">
 			<item name="Flashlight" chance="0.50" />
 		</attachments>
-		<attachments chance="0.50">
-			<item name="Chemlight_Blue" chance="0.50" />
-			<item name="Chemlight_Green" chance="0.50" />
-			<item name="Chemlight_Red" chance="0.50" />
-			<item name="Chemlight_White" chance="0.50" />
-			<item name="Chemlight_Yellow" chance="0.50" />
+		<attachments preset="add_a_chemlight" />me="Chemlight_Yellow" chance="0.50" />
 		</attachments>
 		<attachments chance="0.50">
 			<item name="MediumTent" chance="0.50" />
@@ -3041,13 +2952,7 @@ Some of them are controlled via the following json file. If you do not use :-) t
 		<attachments chance="0.50">
 			<item name="Flashlight" chance="0.50" />
 		</attachments>
-		<attachments chance="0.50">
-			<item name="Chemlight_Blue" chance="0.50" />
-			<item name="Chemlight_Green" chance="0.50" />
-			<item name="Chemlight_Red" chance="0.50" />
-			<item name="Chemlight_White" chance="0.50" />
-			<item name="Chemlight_Yellow" chance="0.50" />
-		</attachments>
+		<attachments preset="add_a_chemlight" />
 		<attachments chance="0.50">
 			<item name="MediumTent" chance="0.50" />
 			<item name="MediumTent_Green" chance="0.50" />
@@ -3097,13 +3002,7 @@ Some of them are controlled via the following json file. If you do not use :-) t
 		<attachments chance="0.50">
 			<item name="Flashlight" chance="0.50" />
 		</attachments>
-		<attachments chance="0.50">
-			<item name="Chemlight_Blue" chance="0.50" />
-			<item name="Chemlight_Green" chance="0.50" />
-			<item name="Chemlight_Red" chance="0.50" />
-			<item name="Chemlight_White" chance="0.50" />
-			<item name="Chemlight_Yellow" chance="0.50" />
-		</attachments>
+		<attachments preset="add_a_chemlight" />
 		<attachments chance="0.50">
 			<item name="MediumTent" chance="0.50" />
 			<item name="MediumTent_Green" chance="0.50" />
@@ -3153,13 +3052,7 @@ Some of them are controlled via the following json file. If you do not use :-) t
 		<attachments chance="0.50">
 			<item name="Flashlight" chance="0.50" />
 		</attachments>
-		<attachments chance="0.50">
-			<item name="Chemlight_Blue" chance="0.50" />
-			<item name="Chemlight_Green" chance="0.50" />
-			<item name="Chemlight_Red" chance="0.50" />
-			<item name="Chemlight_White" chance="0.50" />
-			<item name="Chemlight_Yellow" chance="0.50" />
-		</attachments>
+		<attachments preset="add_a_chemlight" />
 		<attachments chance="0.50">
 			<item name="MediumTent" chance="0.50" />
 			<item name="MediumTent_Green" chance="0.50" />
@@ -3209,13 +3102,7 @@ Some of them are controlled via the following json file. If you do not use :-) t
 		<attachments chance="0.50">
 			<item name="Flashlight" chance="0.50" />
 		</attachments>
-		<attachments chance="0.50">
-			<item name="Chemlight_Blue" chance="0.50" />
-			<item name="Chemlight_Green" chance="0.50" />
-			<item name="Chemlight_Red" chance="0.50" />
-			<item name="Chemlight_White" chance="0.50" />
-			<item name="Chemlight_Yellow" chance="0.50" />
-		</attachments>
+		<attachments preset="add_a_chemlight" />
 		<attachments chance="0.50">
 			<item name="MediumTent" chance="0.50" />
 			<item name="MediumTent_Green" chance="0.50" />
@@ -3265,13 +3152,7 @@ Some of them are controlled via the following json file. If you do not use :-) t
 		<attachments chance="0.50">
 			<item name="Flashlight" chance="0.50" />
 		</attachments>
-		<attachments chance="0.50">
-			<item name="Chemlight_Blue" chance="0.50" />
-			<item name="Chemlight_Green" chance="0.50" />
-			<item name="Chemlight_Red" chance="0.50" />
-			<item name="Chemlight_White" chance="0.50" />
-			<item name="Chemlight_Yellow" chance="0.50" />
-		</attachments>
+		<attachments preset="add_a_chemlight" />
 		<attachments chance="0.50">
 			<item name="MediumTent" chance="0.50" />
 			<item name="MediumTent_Green" chance="0.50" />
@@ -3295,19 +3176,19 @@ Some of them are controlled via the following json file. If you do not use :-) t
 			<item name="Binoculars" chance="0.50" />
 		</attachments>
 		<attachments chance="0.50">
-			<item name="oillamp_mung" chance="0.50" />
-			<item name="PortableGasLamp" chance="0.50" />
-			<item name="PortableGasStove" chance="0.50" />
+			<item name="oillamp_mung" 	chance="0.50" />
+			<item name="PortableGasLamp" 	chance="0.50" />
+			<item name="PortableGasStove" 	chance="0.50" />
 		</attachments>
 		<attachments chance="0.50">
-			<item name="WaterproofBag_Green" chance="0.50" />
-			<item name="WaterproofBag_Orange" chance="0.50" />
-			<item name="WaterproofBag_Yellow" chance="0.50" />
+			<item name="WaterproofBag_Green" 	chance="0.50" />
+			<item name="WaterproofBag_Orange" 	chance="0.50" />
+			<item name="WaterproofBag_Yellow" 	chance="0.50" />
 		</attachments>
 		<cargo chance="0.50">
-			<item name="LargeGasCanister" chance="0.50" />
-			<item name="MediumGasCanister" chance="0.50" />
-			<item name="SmallGasCanister" chance="0.50" />
+			<item name="LargeGasCanister"	chance="0.50" />
+			<item name="MediumGasCanister" 	chance="0.50" />
+			<item name="SmallGasCanister" 	chance="0.50" />
 			<item name="kv5_mung" chance="0.50" />
 		</cargo>
 	</type>
@@ -3321,17 +3202,11 @@ Some of them are controlled via the following json file. If you do not use :-) t
 		<attachments chance="0.50">
 			<item name="Flashlight" chance="0.50" />
 		</attachments>
+		<attachments preset="add_a_chemlight" />
 		<attachments chance="0.50">
-			<item name="Chemlight_Blue" chance="0.50" />
-			<item name="Chemlight_Green" chance="0.50" />
-			<item name="Chemlight_Red" chance="0.50" />
-			<item name="Chemlight_White" chance="0.50" />
-			<item name="Chemlight_Yellow" chance="0.50" />
-		</attachments>
-		<attachments chance="0.50">
-			<item name="MediumTent" chance="0.50" />
-			<item name="MediumTent_Green" chance="0.50" />
-			<item name="MediumTent_Orange" chance="0.50" />
+			<item name="MediumTent" 	chance="0.50" />
+			<item name="MediumTent_Green" 	chance="0.50" />
+			<item name="MediumTent_Orange" 	chance="0.50" />
 			<item name="Camonet" chance="0.50" />
 		</attachments>
 		<attachments chance="0.50">
@@ -3351,19 +3226,19 @@ Some of them are controlled via the following json file. If you do not use :-) t
 			<item name="Binoculars" chance="0.50" />
 		</attachments>
 		<attachments chance="0.50">
-			<item name="oillamp_mung" chance="0.50" />
-			<item name="PortableGasLamp" chance="0.50" />
-			<item name="PortableGasStove" chance="0.50" />
+			<item name="oillamp_mung" 	chance="0.50" />
+			<item name="PortableGasLamp" 	chance="0.50" />
+			<item name="PortableGasStove" 	chance="0.50" />
 		</attachments>
 		<attachments chance="0.50">
-			<item name="WaterproofBag_Green" chance="0.50" />
-			<item name="WaterproofBag_Orange" chance="0.50" />
-			<item name="WaterproofBag_Yellow" chance="0.50" />
+			<item name="WaterproofBag_Green" 	chance="0.50" />
+			<item name="WaterproofBag_Orange" 	chance="0.50" />
+			<item name="WaterproofBag_Yellow" 	chance="0.50" />
 		</attachments>
 		<cargo chance="0.50">
-			<item name="LargeGasCanister" chance="0.50" />
-			<item name="MediumGasCanister" chance="0.50" />
-			<item name="SmallGasCanister" chance="0.50" />
+			<item name="LargeGasCanister" 	chance="0.50" />
+			<item name="MediumGasCanister" 	chance="0.50" />
+			<item name="SmallGasCanister" 	chance="0.50" />
 			<item name="kv5_mung" chance="0.50" />
 		</cargo>
 	</type>
@@ -3377,17 +3252,11 @@ Some of them are controlled via the following json file. If you do not use :-) t
 		<attachments chance="0.50">
 			<item name="Flashlight" chance="0.50" />
 		</attachments>
+		<attachments preset="add_a_chemlight" />
 		<attachments chance="0.50">
-			<item name="Chemlight_Blue" chance="0.50" />
-			<item name="Chemlight_Green" chance="0.50" />
-			<item name="Chemlight_Red" chance="0.50" />
-			<item name="Chemlight_White" chance="0.50" />
-			<item name="Chemlight_Yellow" chance="0.50" />
-		</attachments>
-		<attachments chance="0.50">
-			<item name="MediumTent" chance="0.50" />
-			<item name="MediumTent_Green" chance="0.50" />
-			<item name="MediumTent_Orange" chance="0.50" />
+			<item name="MediumTent" 	chance="0.50" />
+			<item name="MediumTent_Green" 	chance="0.50" />
+			<item name="MediumTent_Orange" 	chance="0.50" />
 			<item name="Camonet" chance="0.50" />
 		</attachments>
 		<attachments chance="0.50">
@@ -3407,19 +3276,19 @@ Some of them are controlled via the following json file. If you do not use :-) t
 			<item name="Binoculars" chance="0.50" />
 		</attachments>
 		<attachments chance="0.50">
-			<item name="oillamp_mung" chance="0.50" />
-			<item name="PortableGasLamp" chance="0.50" />
-			<item name="PortableGasStove" chance="0.50" />
+			<item name="oillamp_mung" 	chance="0.50" />
+			<item name="PortableGasLamp" 	chance="0.50" />
+			<item name="PortableGasStove" 	chance="0.50" />
 		</attachments>
 		<attachments chance="0.50">
-			<item name="WaterproofBag_Green" chance="0.50" />
-			<item name="WaterproofBag_Orange" chance="0.50" />
-			<item name="WaterproofBag_Yellow" chance="0.50" />
+			<item name="WaterproofBag_Green" 	chance="0.50" />
+			<item name="WaterproofBag_Orange" 	chance="0.50" />
+			<item name="WaterproofBag_Yellow" 	chance="0.50" />
 		</attachments>
 		<cargo chance="0.50">
-			<item name="LargeGasCanister" chance="0.50" />
-			<item name="MediumGasCanister" chance="0.50" />
-			<item name="SmallGasCanister" chance="0.50" />
+			<item name="LargeGasCanister" 	chance="0.50" />
+			<item name="MediumGasCanister" 	chance="0.50" />
+			<item name="SmallGasCanister" 	chance="0.50" />
 			<item name="kv5_mung" chance="0.50" />
 		</cargo>
 	</type>
@@ -3431,18 +3300,18 @@ Some of them are controlled via the following json file. If you do not use :-) t
 			<item name="Flashlight" chance="0.50" />
 		</attachments>
 		<attachments chance="0.50">
-			<item name="WaterproofBag_Green" chance="0.50" />
-			<item name="WaterproofBag_Orange" chance="0.50" />
-			<item name="WaterproofBag_Yellow" chance="0.50" />
+			<item name="WaterproofBag_Green" 	chance="0.50" />
+			<item name="WaterproofBag_Orange" 	chance="0.50" />
+			<item name="WaterproofBag_Yellow" 	chance="0.50" />
 		</attachments>
 		<attachments chance="0.50">
 			<item name="SmallProtectorCase" chance="0.50" />
 		</attachments>
 		<attachments chance="0.50">
-			<item name="Bear_Beige" chance="0.50" />
-			<item name="Bear_Dark" chance="0.50" />
-			<item name="Bear_Pink" chance="0.50" />
-			<item name="Bear_White" chance="0.50" />
+			<item name="Bear_Beige" 	chance="0.50" />
+			<item name="Bear_Dark" 		chance="0.50" />
+			<item name="Bear_Pink" 		hance="0.50" />
+			<item name="Bear_White" 	chance="0.50" />
 		</attachments>
 	</type>
 	<type name="simplebackpack_camoblack_mung">
@@ -3453,18 +3322,18 @@ Some of them are controlled via the following json file. If you do not use :-) t
 			<item name="Flashlight" chance="0.50" />
 		</attachments>
 		<attachments chance="0.50">
-			<item name="WaterproofBag_Green" chance="0.50" />
-			<item name="WaterproofBag_Orange" chance="0.50" />
-			<item name="WaterproofBag_Yellow" chance="0.50" />
+			<item name="WaterproofBag_Green" 	chance="0.50" />
+			<item name="WaterproofBag_Orange" 	chance="0.50" />
+			<item name="WaterproofBag_Yellow" 	chance="0.50" />
 		</attachments>
 		<attachments chance="0.50">
 			<item name="SmallProtectorCase" chance="0.50" />
 		</attachments>
 		<attachments chance="0.50">
-			<item name="Bear_Beige" chance="0.50" />
-			<item name="Bear_Dark" chance="0.50" />
-			<item name="Bear_Pink" chance="0.50" />
-			<item name="Bear_White" chance="0.50" />
+			<item name="Bear_Beige" 	chance="0.50" />
+			<item name="Bear_Dark" 		chance="0.50" />
+			<item name="Bear_Pink" 		chance="0.50" />
+			<item name="Bear_White" 	chance="0.50" />
 		</attachments>
 	</type>
 	<type name="simplebackpack_green_mung">
@@ -3475,18 +3344,18 @@ Some of them are controlled via the following json file. If you do not use :-) t
 			<item name="Flashlight" chance="0.50" />
 		</attachments>
 		<attachments chance="0.50">
-			<item name="WaterproofBag_Green" chance="0.50" />
-			<item name="WaterproofBag_Orange" chance="0.50" />
-			<item name="WaterproofBag_Yellow" chance="0.50" />
+			<item name="WaterproofBag_Green" 	chance="0.50" />
+			<item name="WaterproofBag_Orange" 	chance="0.50" />
+			<item name="WaterproofBag_Yellow" 	chance="0.50" />
 		</attachments>
 		<attachments chance="0.50">
 			<item name="SmallProtectorCase" chance="0.50" />
 		</attachments>
 		<attachments chance="0.50">
-			<item name="Bear_Beige" chance="0.50" />
-			<item name="Bear_Dark" chance="0.50" />
-			<item name="Bear_Pink" chance="0.50" />
-			<item name="Bear_White" chance="0.50" />
+			<item name="Bear_Beige" 	chance="0.50" />
+			<item name="Bear_Dark" 		chance="0.50" />
+			<item name="Bear_Pink" 		chance="0.50" />
+			<item name="Bear_White" 	chance="0.50" />
 		</attachments>
 	</type>
 	<type name="simplebackpack_redpink_mung">
@@ -3497,18 +3366,18 @@ Some of them are controlled via the following json file. If you do not use :-) t
 			<item name="Flashlight" chance="0.50" />
 		</attachments>
 		<attachments chance="0.50">
-			<item name="WaterproofBag_Green" chance="0.50" />
-			<item name="WaterproofBag_Orange" chance="0.50" />
-			<item name="WaterproofBag_Yellow" chance="0.50" />
+			<item name="WaterproofBag_Green" 	chance="0.50" />
+			<item name="WaterproofBag_Orange" 	chance="0.50" />
+			<item name="WaterproofBag_Yellow" 	chance="0.50" />
 		</attachments>
 		<attachments chance="0.50">
 			<item name="SmallProtectorCase" chance="0.50" />
 		</attachments>
 		<attachments chance="0.50">
-			<item name="Bear_Beige" chance="0.50" />
-			<item name="Bear_Dark" chance="0.50" />
-			<item name="Bear_Pink" chance="0.50" />
-			<item name="Bear_White" chance="0.50" />
+			<item name="Bear_Beige" 	chance="0.50" />
+			<item name="Bear_Dark" 		chance="0.50" />
+			<item name="Bear_Pink" 		chance="0.50" />
+			<item name="Bear_White" 	chance="0.50" />
 		</attachments>
 	</type>
 	<type name="simplebackpack_redyellow_mung">
@@ -3519,18 +3388,18 @@ Some of them are controlled via the following json file. If you do not use :-) t
 			<item name="Flashlight" chance="0.50" />
 		</attachments>
 		<attachments chance="0.50">
-			<item name="WaterproofBag_Green" chance="0.50" />
-			<item name="WaterproofBag_Orange" chance="0.50" />
-			<item name="WaterproofBag_Yellow" chance="0.50" />
+			<item name="WaterproofBag_Green" 	chance="0.50" />
+			<item name="WaterproofBag_Orange" 	chance="0.50" />
+			<item name="WaterproofBag_Yellow" 	chance="0.50" />
 		</attachments>
 		<attachments chance="0.50">
 			<item name="SmallProtectorCase" chance="0.50" />
 		</attachments>
 		<attachments chance="0.50">
-			<item name="Bear_Beige" chance="0.50" />
-			<item name="Bear_Dark" chance="0.50" />
-			<item name="Bear_Pink" chance="0.50" />
-			<item name="Bear_White" chance="0.50" />
+			<item name="Bear_Beige" 	chance="0.50" />
+			<item name="Bear_Dark" 		chance="0.50" />
+			<item name="Bear_Pink" 		chance="0.50" />
+			<item name="Bear_White" 	chance="0.50" />
 		</attachments>
 	</type>
 	<type name="fannypack_pink_mung">
