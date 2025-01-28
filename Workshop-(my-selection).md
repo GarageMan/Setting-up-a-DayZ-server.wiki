@@ -6,7 +6,7 @@ Some workshops are not listed here, but in the description of the installation&c
 
 ## Basic workshops
 
-## Notifications
+### Notifications
 [Notifications](https://steamcommunity.com/sharedfiles/filedetails/?id=2353998362)
 "Per popular request via this mod we have made it possible to have it send notifications when Battle Eye Messages come through:"
 ```json
@@ -33,7 +33,7 @@ To display messages send by CFtools, you have to put `[N]`in front of the text t
 
 ![image](https://github.com/user-attachments/assets/c0d7ce27-ff8f-4e3c-b92b-c45d78056b0a)
 
-## Restart Warner
+### Restart Warner
 [RestartWarner](https://steamcommunity.com/sharedfiles/filedetails/?id=3369106986)
 A configuration file will be created at the first start of that mod: ´$profileRestartWarner/RestartWarner.json´:
 ```json
@@ -60,40 +60,6 @@ A configuration file will be created at the first start of that mod: ´$profileR
         }
     ]
 }
-```
-### BuildEverywhereV2
-[BuildEverywhereV2](https://steamcommunity.com/sharedfiles/filedetails/?id=3257424504)
-
-Instead of using this workshop you should change the following entries in the file `cfggameplay.json`:
-
-You will only "loose" the carry "non-empty barrels", which is part of that workshop.
-
-```json
-
-	"BaseBuildingData":
-	{
-		"HologramData":
-		{
-			"disableIsCollidingBBoxCheck": true,
-			"disableIsCollidingPlayerCheck": true,
-			"disableIsClippingRoofCheck": true,
-			"disableIsBaseViableCheck": true,
-			"disableIsCollidingGPlotCheck": false,
-			"disableIsCollidingAngleCheck": true,
-			"disableIsPlacementPermittedCheck": true,
-			"disableHeightPlacementCheck": true,
-			"disableIsUnderwaterCheck": false,
-			"disableIsInTerrainCheck": true,
-			"disallowedTypesInUnderground": ["FenceKit","TerritoryFlagKit","WatchtowerKit"]
-		},
-		"ConstructionData":
-		{
-			"disablePerformRoofCheck": true,
-			"disableIsCollidingCheck": true,
-			"disableDistanceCheck": true
-		}
-	},
-
 ```
 
 ### CF Community Framework
@@ -251,8 +217,8 @@ Inside the folder `$profile/PermissionsFrameWork/Players` create a json file wit
 | H | Teleports you to the position you are looking at |
 | END | toggles keybindings on/off |
 
-### Maps
-#### Namalsk Tourist Map
+## Maps
+### Namalsk Tourist Map
 [Namalsk Tourist Map](https://steamcommunity.com/sharedfiles/filedetails/?id=2315833790)
 #### VanillaPlusPlusMap
 [VanillaPlusPlusMap](https://steamcommunity.com/sharedfiles/filedetails/?id=1623711988)
@@ -262,7 +228,7 @@ Inside the folder `$profile/PermissionsFrameWork/Players` create a json file wit
 * [MiniMap Relocated](https://steamcommunity.com/sharedfiles/filedetails/?id=2979165671)
 * [MiniMap Gps Requirement](https://steamcommunity.com/sharedfiles/filedetails/?id=2887860968)
 
-#### Basic Map
+### Basic Map
 [Basic Map](https://steamcommunity.com/sharedfiles/filedetails/?id=2270215132)
 
 * [Tombstone Basic Map](https://steamcommunity.com/sharedfiles/filedetails/?id=2442126356)
@@ -279,7 +245,7 @@ At first server start a folder called Heatmap is created in your server profiles
 In this folder the movement data is saved at server shutdown.
 How to use:
 
-1. Open the index.html
+1. Open the file `index.html`
 
 2. Select the map at the top of the page.
 
@@ -1343,6 +1309,41 @@ void main()
 ### dbo surface Namalsk
 
 ## Base Building
+
+### BuildEverywhereV2
+[BuildEverywhereV2](https://steamcommunity.com/sharedfiles/filedetails/?id=3257424504)
+
+Instead of using this workshop you should change the following entries in the file `cfggameplay.json`:
+
+You will only "loose" the carry "non-empty barrels", which is part of that workshop.
+
+```json
+
+	"BaseBuildingData":
+	{
+		"HologramData":
+		{
+			"disableIsCollidingBBoxCheck": true,
+			"disableIsCollidingPlayerCheck": true,
+			"disableIsClippingRoofCheck": true,
+			"disableIsBaseViableCheck": true,
+			"disableIsCollidingGPlotCheck": false,
+			"disableIsCollidingAngleCheck": true,
+			"disableIsPlacementPermittedCheck": true,
+			"disableHeightPlacementCheck": true,
+			"disableIsUnderwaterCheck": false,
+			"disableIsInTerrainCheck": true,
+			"disallowedTypesInUnderground": ["FenceKit","TerritoryFlagKit","WatchtowerKit"]
+		},
+		"ConstructionData":
+		{
+			"disablePerformRoofCheck": true,
+			"disableIsCollidingCheck": true,
+			"disableDistanceCheck": true
+		}
+	},
+
+```
 
 ### BBP, BaseBuildingPlus
 [BaseBuildingPlus](https://steamcommunity.com/sharedfiles/filedetails/?id=1710977250)
