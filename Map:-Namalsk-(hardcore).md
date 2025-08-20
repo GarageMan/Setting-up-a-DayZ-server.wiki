@@ -186,6 +186,20 @@ Change the logon/logoff time
 # Tier Areas on Namalsk
 ![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/7c61ab84-1ea9-4d40-9500-333cba313ac2)
 
+# Tier zones on Namals (w/o Tier 7 and the planet Lathina)
+
+![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/a30922de-5c0d-4fe4-9003-34dd36e96296)
+
+# Namalsk unique items
+
+![namalsk](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/0a767766-f5dc-4b4f-9975-d96465c8c1f4)
+Source: https://cdn.discordapp.com/attachments/785222119889698837/1154190852839714836/namalsk.png
+
+# To get to Lanthia (and get back healthy), you will need:
+![image](https://github.com/user-attachments/assets/606fb2a0-c3f4-4a31-b0f5-e506409fcca7)
+
+(Image screen shot from [SurvivingChaos on Youtube](https://youtu.be/_kDdBFgiTn8).)
+
 # The types_dzn.types
 
 The file `types_dzn.xml`adds Namalsk-specifiz objects:
@@ -1634,16 +1648,6 @@ I added the following required typpes from Chernarus to Namalsk hardcore types.x
 		<usage name="Industrial"/>
 	</type>
 ```
-
-# Tier zones on Namals (w/o Tier 7 and the planet Lathina)
-
-![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/a30922de-5c0d-4fe4-9003-34dd36e96296)
-
-# Namalsk unique items
-
-![namalsk](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/0a767766-f5dc-4b4f-9975-d96465c8c1f4)
-
-Source: https://cdn.discordapp.com/attachments/785222119889698837/1154190852839714836/namalsk.png
 
 # Traders
 
