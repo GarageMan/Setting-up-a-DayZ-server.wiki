@@ -183,9 +183,6 @@ Change the logon/logoff time
 ## value name =
 	Does not exist on Namalsk!
 
-# Tier Areas on Namalsk
-![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/7c61ab84-1ea9-4d40-9500-333cba313ac2)
-
 # Tier zones on Namals (w/o Tier 7 and the planet Lathina)
 
 ![image](https://github.com/GarageMan/Setting-up-a-DayZ-server/assets/1233021/a30922de-5c0d-4fe4-9003-34dd36e96296)
