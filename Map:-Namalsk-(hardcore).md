@@ -195,7 +195,13 @@ Source: https://cdn.discordapp.com/attachments/785222119889698837/11541908528397
 # To get to Lanthia (and get back healthy), you will need:
 ![image](https://github.com/user-attachments/assets/606fb2a0-c3f4-4a31-b0f5-e506409fcca7)
 
-(Image screen shot from [SurvivingChaos on Youtube](https://youtu.be/_kDdBFgiTn8).)
+![image](https://github.com/user-attachments/assets/b7f06377-3deb-49d0-9a2e-0c8ed22561fd)
+
+To print the Lehs Mk3 suite, but these items into the 3D-printer:
+
+![image](https://github.com/user-attachments/assets/a382938b-01b7-4dc3-8dbd-3db37b11e61e)
+
+(Screen shots are taken from [SurvivingChaos on Youtube](https://youtu.be/_kDdBFgiTn8).)
 
 # The types_dzn.types
 
