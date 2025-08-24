@@ -34,7 +34,7 @@ Basics workshops:
 
 Stuff:
 
-[BMC Case](https://steamcommunity.com/sharedfiles/filedetails/?id=2947657786)
+[NBC Case](https://steamcommunity.com/sharedfiles/filedetails/?id=2947657786)
 
 [AdditionalMedicSupply](https://steamcommunity.com/sharedfiles/filedetails/?id=2579252958)
 
