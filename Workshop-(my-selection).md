@@ -1,3 +1,56 @@
+***
+Basics workshops:
+
+[Notifications](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Workshop-(my-selection)#notifications)
+
+[Restart Warner](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Workshop-(my-selection)#restart-warner)
+
+[CFtools Gamelabs](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Workshop-(my-selection)#cftools-gamelabs)
+
+[Server Information Panel](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Workshop-(my-selection)#server-information-panel)
+
+[Community Online Tools](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Workshop-(my-selection)#communmity-online-tools)
+
+
+[VanillaPlusPlus Map](https://steamcommunity.com/sharedfiles/filedetails/?id=1623711988)
+
+[Tombstone V++ Map](https://steamcommunity.com/sharedfiles/filedetails/?id=2395118966)
+
+[VPP Map GPS Required](https://steamcommunity.com/sharedfiles/filedetails/?id=2897917409)
+
+[MiniMao Relocated](https://steamcommunity.com/sharedfiles/filedetails/?id=2979165671)
+
+[MiniMap GPS Requirement](https://steamcommunity.com/sharedfiles/filedetails/?id=2887860968)
+
+[Basic Map](https://steamcommunity.com/sharedfiles/filedetails/?id=2270215132)
+
+[Tombstone Basic Map](https://steamcommunity.com/sharedfiles/filedetails/?id=2442126356)
+
+[Basic Map GPS Requirement](https://steamcommunity.com/sharedfiles/filedetails/?id=3004013776)
+
+[BasicMap_Markers_125fix](https://steamcommunity.com/sharedfiles/filedetails/?id=3260361825)
+
+[Basic_Territories_Updated](https://steamcommunity.com/sharedfiles/filedetails/?id=2999534116)
+
+Stuff:
+
+[BMC Case](https://steamcommunity.com/sharedfiles/filedetails/?id=2947657786)
+
+[AdditionalMedicSupply](https://steamcommunity.com/sharedfiles/filedetails/?id=2579252958)
+
+[Much Stuff Pack](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Workshop-(my-selection)#much-stuff-pack)
+
+[Mightys Military Gear - Base Storage](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Workshop-(my-selection)#mightys-military-gear--base-storage)
+
+[Munghards Itempack](https://github.com/GarageMan/Setting-up-a-DayZ-server/wiki/Workshop-(my-selection)#munghards-itempack)
+
+[placeholder]()
+
+
+
+
+***
+
 # A selection of workshops I am using or I have tested on different maps
 
 This is a unsorted list of workshops I have at least tested (see "Outtakes" for the ones causing issues/trouble on my servers).
